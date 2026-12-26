@@ -1,0 +1,190 @@
+{
+ "total": 2541,
+ "total_mb": 312.7,
+ "indexed": 1898,
+ "unindexed": 643,
+ "dup": 639,
+ "uniq": 4,
+ "dup_mb": 23.9,
+ "requested": 232,
+ "cats": {
+  "宣传/图片": {
+   "total": 83,
+   "mb": 3.3347721099853516,
+   "indexed": 82,
+   "dup": 1,
+   "uniq": 0,
+   "requested": 0
+  },
+  "角色皮肤 aXXXXXX": {
+   "total": 142,
+   "mb": 4.537152290344238,
+   "indexed": 70,
+   "dup": 72,
+   "uniq": 0,
+   "requested": 9
+  },
+  "其他 SWF": {
+   "total": 576,
+   "mb": 136.7368869781494,
+   "indexed": 279,
+   "dup": 294,
+   "uniq": 3,
+   "requested": 106
+  },
+  "界面资源 UI/res": {
+   "total": 106,
+   "mb": 9.897120475769043,
+   "indexed": 85,
+   "dup": 20,
+   "uniq": 1,
+   "requested": 24
+  },
+  "音频 music/sound": {
+   "total": 5,
+   "mb": 2.813939094543457,
+   "indexed": 2,
+   "dup": 3,
+   "uniq": 0,
+   "requested": 2
+  },
+  "技能/特效 effect": {
+   "total": 12,
+   "mb": 1.334395408630371,
+   "indexed": 12,
+   "dup": 0,
+   "uniq": 0,
+   "requested": 3
+  },
+  "宠物战斗/图鉴 petXXX": {
+   "total": 433,
+   "mb": 88.68199062347412,
+   "indexed": 432,
+   "dup": 1,
+   "uniq": 0,
+   "requested": 9
+  },
+  "宠物头像 peticon": {
+   "total": 380,
+   "mb": 1.681884765625,
+   "indexed": 190,
+   "dup": 190,
+   "uniq": 0,
+   "requested": 4
+  },
+  "宠物战斗包 .pkg": {
+   "total": 143,
+   "mb": 22.19068145751953,
+   "indexed": 143,
+   "dup": 0,
+   "uniq": 0,
+   "requested": 3
+  },
+  "NPC npc/": {
+   "total": 170,
+   "mb": 12.05300235748291,
+   "indexed": 145,
+   "dup": 25,
+   "uniq": 0,
+   "requested": 1
+  },
+  "任务 task/": {
+   "total": 229,
+   "mb": 17.294395446777344,
+   "indexed": 197,
+   "dup": 32,
+   "uniq": 0,
+   "requested": 11
+  },
+  "其他 others/": {
+   "total": 23,
+   "mb": 0.22674274444580078,
+   "indexed": 23,
+   "dup": 0,
+   "uniq": 0,
+   "requested": 0
+  },
+  "地图 map/": {
+   "total": 239,
+   "mb": 11.957444190979004,
+   "indexed": 238,
+   "dup": 1,
+   "uniq": 0,
+   "requested": 13
+  }
+ },
+ "dup_src": [
+  [
+   "(root)",
+   579
+  ],
+  [
+   "npc",
+   25
+  ],
+  [
+   "task\\task",
+   21
+  ],
+  [
+   "task\\mv",
+   7
+  ],
+  [
+   "task\\res",
+   4
+  ],
+  [
+   "2（1）.pkg",
+   1
+  ],
+  [
+   "others\\a0",
+   1
+  ],
+  [
+   "map\\school",
+   1
+  ]
+ ],
+ "dup_tgt": [
+  [
+   "peticon",
+   190
+  ],
+  [
+   "others\\a0",
+   72
+  ],
+  [
+   "map\\park",
+   66
+  ],
+  [
+   "npc",
+   50
+  ],
+  [
+   "task\\task",
+   40
+  ],
+  [
+   "map\\school",
+   35
+  ],
+  [
+   "map\\businessstr",
+   29
+  ],
+  [
+   "others\\b0",
+   23
+  ]
+ ],
+ "uniq_files": [
+  "BusinessStreet_dalishi_res[1].swf",
+  "FairyMountain_Shandawang[1].swf",
+  "FairyMountain_Taierxianren[1].swf",
+  "Park_event_afraid[1].swf"
+ ]
+}

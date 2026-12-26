@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f1a">
+<title>超凡巴迪龙 H5 测试</title>
+<style>
+  html,body{margin:0;padding:0;width:100%;height:100%;background:#0b0f1a;overflow:hidden;
+            -webkit-user-select:none;user-select:none;touch-action:none;}
+  #player{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;}
+  #player ruffle-player{width:100%;height:100%;}
+  #tip{position:fixed;left:0;right:0;bottom:max(6px,env(safe-area-inset-bottom));
+       color:#9fb3c8;font:12px/1.4 system-ui,sans-serif;text-align:center;pointer-events:none;opacity:.7}
+  @media (orientation:portrait){
+    #rotate{position:fixed;inset:0;background:#0b0f1a;color:#e6edf3;display:flex;
+            align-items:center;justify-content:center;font:16px system-ui;z-index:9}
+  }
+  @media (orientation:landscape){#rotate{display:none}}
+  /* hidden until /api/battle answers, and forced off for the whole battle */
+  #outfits{position:fixed;left:0;top:0;display:none;gap:8px;z-index:2147483000}
+  #outfits button{min-width:64px;height:38px;border:2px solid #ffd35c;border-radius:9px;
+                  background:rgba(16,35,63,.92);color:#fff;font:14px/1 system-ui;font-weight:700;
+                  -webkit-tap-highlight-color:transparent;touch-action:manipulation}
+  #outfits button[data-key="female"]{background:#2b5d8a}
+  #outfits button[data-key="male"]{background:#5a3a22}
+  #errbar{position:fixed;left:50%;top:10px;transform:translateX(-50%);max-width:min(760px,92vw);
+          background:rgba(140,20,20,.96);color:#fff;border:1px solid #ff7d7d;border-radius:10px;
+          padding:9px 38px 9px 14px;font:13px/1.5 system-ui,sans-serif;z-index:2147483647;
+          box-shadow:0 6px 22px rgba(0,0,0,.45);white-space:pre-wrap;word-break:break-word}
+  #errbar[hidden]{display:none}
+  #errclose{position:absolute;right:6px;top:4px;background:none;border:0;color:#fff;
+            font:20px/1 system-ui;cursor:pointer;padding:2px 6px}
+  #ranklabels{position:fixed;inset:0;pointer-events:none;z-index:2147483000}
+  #ranklabels[hidden]{display:none}
+  #ranklabels .rlabel{position:fixed;transform:translate(-50%,-50%);
+    font-family:"Microsoft YaHei","SimHei",system-ui,sans-serif;font-weight:700;
+    color:#fff;white-space:nowrap;text-shadow:0 2px 0 #4a2a00,0 0 8px rgba(0,0,0,.65)}
+  #rlabel_title{color:#fff6d8;transform:none;
+    text-shadow:0 2px 0 #6a3b00,0 0 10px rgba(255,210,90,.85)}
+  #ultbanner{position:fixed;pointer-events:none;z-index:2147483000;
+    transform:translate(-50%,-50%);color:#fff2b0;font-weight:800;white-space:nowrap;
+    font-family:"Microsoft YaHei","SimHei",system-ui,sans-serif;
+    text-shadow:0 2px 0 #6a2c00,0 0 10px rgba(255,210,90,.9)}
+  #ultbanner[hidden]{display:none}
+  #actlistbox{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,92vw);
+    max-height:76vh;background:rgba(12,25,48,.97);border:2px solid #ffd35c;border-radius:14px;
+    z-index:2147483600;display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+  #actlistbox[hidden]{display:none}
+  #actlisthead{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;
+    color:#fff2b0;font:700 16px/1.2 "Microsoft YaHei",system-ui;border-bottom:1px solid #35507a}
+  #actlistclose{background:none;border:0;color:#fff;font:22px/1 system-ui;cursor:pointer}
+  #actlist{overflow:auto;padding:8px 10px 12px;display:flex;flex-direction:column;gap:6px}
+  .actrow{display:flex;align-items:center;justify-content:space-between;gap:10px;
+    background:rgba(255,255,255,.06);border:1px solid #2b4a78;border-radius:8px;padding:7px 10px}
+  .actrow span{color:#dfe9f7;font:13px/1.35 "Microsoft YaHei",system-ui}
+  .actrow button{flex:none;border:1px solid #ffd35c;background:#2b5d8a;color:#fff;border-radius:7px;
+    font:700 13px/1 "Microsoft YaHei",system-ui;padding:7px 12px}
+  #avatarbox{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,94vw);
+    max-height:86vh;overflow:auto;background:rgba(12,25,48,.98);border:2px solid #ffd35c;
+    border-radius:14px;z-index:2147483700;box-shadow:0 10px 40px rgba(0,0,0,.65);
+    padding:12px 14px 14px;color:#dfe9f7;font-family:"Microsoft YaHei","SimHei",system-ui}
+  #avatarbox[hidden]{display:none}
+  #avatarhead{display:flex;align-items:center;justify-content:space-between;
+    color:#fff2b0;font:700 17px/1.2 "Microsoft YaHei",system-ui;margin-bottom:10px}
+  #avatarclose{background:none;border:0;color:#fff;font:22px/1 system-ui;cursor:pointer}
+  #avatarpreview{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+  #avatarprev{position:relative;width:88px;height:88px;flex:none;background:#0a1830;
+    border-radius:10px;border:1px solid #35507a;overflow:hidden}
+  #avatarprev img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+  #avartip{font:13px/1.5 "Microsoft YaHei",system-ui;color:#9fb3c8}
+  #avatargrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .avitem{position:relative;aspect-ratio:1;background:#0a1830;border:2px solid #2b4a78;
+    border-radius:9px;overflow:hidden;cursor:pointer}
+  .avitem.on{border-color:#ffd35c;box-shadow:0 0 0 2px rgba(255,211,92,.35) inset}
+  .avitem img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+  #avatarborders{display:flex;gap:10px;margin-top:10px}
+  .avborder{display:flex;align-items:center;gap:6px;border:2px solid #2b4a78;border-radius:8px;
+    padding:3px 8px 3px 3px;cursor:pointer;color:#dfe9f7;font:12px/1 "Microsoft YaHei",system-ui}
+  .avborder.on{border-color:#ffd35c}
+  .avborder img{width:34px;height:34px;object-fit:contain;background:#0a1830;border-radius:6px}
+  #avatarbtns{display:flex;justify-content:flex-end;gap:10px;margin-top:12px}
+  #avatarbtns button{border:1px solid #ffd35c;border-radius:8px;padding:8px 18px;
+    font:700 14px/1 "Microsoft YaHei",system-ui;cursor:pointer}
+  #avatarcancel{background:#243b5a;color:#dfe9f7}
+  #avatarok{background:#2b5d8a;color:#fff}
+</style>
+</head>
+<body>
+<div id="player"></div>
+<div id="tip">H5 测试版 · 横屏体验更佳</div>
+<div id="outfits">
+  <button data-key="female">女装</button>
+  <button data-key="male">男装</button>
+</div>
+<div id="errbar" hidden>
+  <span id="errtext"></span>
+  <button id="errclose" aria-label="关闭">×</button>
+</div>
+<div id="ranklabels" hidden>
+  <div id="rlabel_title" class="rlabel"></div>
+  <div id="rlabel_enter" class="rlabel"></div>
+  <div id="rlabel_close" class="rlabel"></div>
+</div>
+<div id="ultbanner" hidden><span id="ulttext"></span></div>
+<div id="actlistbox" hidden>
+  <div id="actlisthead"><span id="actlisttitle">可前往活动</span><button id="actlistclose">×</button></div>
+  <div id="actlist"></div>
+</div>
+<div id="avatarbox" hidden>
+  <div id="avatarhead"><span>更换头像</span><button id="avatarclose">×</button></div>
+  <div id="avatarpreview">
+    <div id="avatarprev"></div>
+    <div id="avartip">点击头像选择，头像边框可单独更换。<br>选择后立即保存到存档。</div>
+  </div>
+  <div id="avatargrid"></div>
+  <div id="avatarborders"></div>
+  <div id="avatarbtns">
+    <button id="avatarcancel">取消</button>
+    <button id="avatarok">更换</button>
+  </div>
+</div>
+<script>
+var OUTFIT_USER = 'offline';
+
+/* ---------------- shared canvas geometry ---------------- */
+function gameCanvasRect() {
+  var host = document.getElementById('player');
+  var canvas = null;
+  (function find(root) {
+    root.querySelectorAll('*').forEach(function (el) {
+      if (!canvas && el.tagName === 'CANVAS') canvas = el;
+      if (el.shadowRoot) find(el.shadowRoot);
+    });
+  })(host);
+  var r = canvas ? canvas.getBoundingClientRect() : host.getBoundingClientRect();
+  return (r.width < 100 || r.height < 100) ? null : r;
+}
+
+/* ---------------- outfit switch ---------------- */
+function placeOutfits() {
+  var r = gameCanvasRect();
+  if (!r) return;
+  var scale = Math.min(r.width / 960, r.height / 560);
+  var box = document.getElementById('outfits');
+  /* just above the bottom-left VIP button, inside the game picture */
+  var left = r.left + 8 * scale;
+  var top = r.top + 426 * scale;
+  box.style.left = Math.round(left) + 'px';
+  box.style.top = Math.round(top) + 'px';
+}
+setInterval(placeOutfits, 800);
+window.addEventListener('resize', placeOutfits);
+
+document.querySelectorAll('#outfits button').forEach(function (b) {
+  b.addEventListener('click', function (ev) {
+    ev.preventDefault();
+    var key = b.getAttribute('data-key');
+    b.disabled = true;
+    fetch('/api/outfit?key=' + key + '&user=' + encodeURIComponent(OUTFIT_USER),
+          {cache: 'no-store'})
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        location.reload();
+      })
+      .catch(function (err) {
+        b.disabled = false;
+        showError('换装失败：' + err.message);
+      });
+  });
+});
+
+/* ---------------- H5 text for the battle 奥义 banner ---------------- */
+var ultHideTimer = null;
+function placeUltBanner() {
+  var box = document.getElementById('ultbanner');
+  if (!box || box.hidden) return;
+  var r = gameCanvasRect();
+  if (!r) return;
+  var scale = Math.min(r.width / 960, r.height / 560);
+  box.style.left = Math.round(r.left + 480 * scale) + 'px';
+  box.style.top = Math.round(r.top + 210 * scale) + 'px';
+  box.style.fontSize = Math.round(30 * scale) + 'px';
+}
+window.zcodeUltBanner = function (text) {
+  var box = document.getElementById('ultbanner');
+  if (!box) return;
+  if (!text) { box.hidden = true; return; }
+  document.getElementById('ulttext').textContent = text;
+  box.hidden = false;
+  placeUltBanner();
+  clearTimeout(ultHideTimer);
+  ultHideTimer = setTimeout(function () { box.hidden = true; }, 1500);
+};
+setInterval(placeUltBanner, 800);
+
+/* ---------------- H5 labels for the custom rank panel ---------------- */
+var rankLabelText = ['王者排位赛', '进入排位', '关闭'];
+function placeRankLabels() {
+  var box = document.getElementById('ranklabels');
+  if (!box || box.hidden) return;
+  var r = gameCanvasRect();
+  if (!r) return;
+  var scale = Math.min(r.width / 960, r.height / 560);
+  var px = r.left + 40 * scale;
+  var py = r.top + 40 * scale;
+  var title = document.getElementById('rlabel_title');
+  title.textContent = rankLabelText[0];
+  title.style.transform = 'none';
+  title.style.left = Math.round(px + 20 * scale) + 'px';
+  title.style.top = Math.round(py + 12 * scale) + 'px';
+  title.style.fontSize = Math.round(22 * scale) + 'px';
+  var enter = document.getElementById('rlabel_enter');
+  enter.textContent = rankLabelText[1];
+  enter.style.left = Math.round(px + 240 * scale) + 'px';
+  enter.style.top = Math.round(py + 195 * scale) + 'px';
+  enter.style.fontSize = Math.round(26 * scale) + 'px';
+  var close = document.getElementById('rlabel_close');
+  close.textContent = rankLabelText[2];
+  close.style.left = Math.round(px + 240 * scale) + 'px';
+  close.style.top = Math.round(py + 295 * scale) + 'px';
+  close.style.fontSize = Math.round(22 * scale) + 'px';
+}
+window.zcodeRankLabels = function (on, labels) {
+  if (labels && typeof labels === 'string') rankLabelText = labels.split('|');
+  var box = document.getElementById('ranklabels');
+  if (!box) return;
+  if (!on) { box.hidden = true; return; }
+  box.hidden = false;
+  placeRankLabels();
+};
+setInterval(placeRankLabels, 800);
+window.addEventListener('resize', placeRankLabels);
+/* Ruffle now loads simhei.ttf via fontSources, so the SWF text renders in
+   H5 too; keep the HTML overlays off to avoid doubled glyphs. */
+window.zcodeRankLabels = function () {};
+window.zcodeUltBanner = function () {};
+
+/* ---------------- available activity list ---------------- */
+var ACT_LIST = [["childrenchallgengeact", "孩子王挑战"], ["yalishanda", "亚历山大游戏"], ["petitions", "请愿活动"], ["houseextend", "小屋扩展 -- 存钱罐、厨具、妖币机功能"], ["TudiTask", "土地小爷任务"], ["xiaoqian", "小倩交互"], ["dragongenterscene", "水底龙宫场景入口"], ["beixijutiaozhan", "杯喜具挑战"], ["starniumoboss", "巨星牛魔挑战"], ["BusfbJoinBus", "路霸副本上车"], ["feimaotuitiaozhan", "飞毛腿S 挑战"], ["baguajings", "太极八卦镜"], ["innerbus", "路霸副本车内"], ["diningroomfb", "辣椒BOSS副本"], ["wolfgod", "神仙山寻宝"], ["linghuboss", "神仙树灵狐boss"], ["jiumingmiaotiaozhan", "九命喵挑战"], ["thorboss", "雷神boss"], ["penzi", "喷神挑战"], ["toggeryfb", "商业区服装店挑战"], ["longwangshaoxiang", "龙王烧香"], ["yemaozi", "夜猫子挑战"], ["jiujianxian", "酒剑仙挑战"], ["fortunecatcondition", "招财猫交互"], ["xixueguitiaozhan", "吸血鬼挑战"], ["baozoudada", "暴走大大交互"], ["qinshiwang", "鬼帝挑战"], ["niuyaoji", "宠物妖币兑换 -- 扭妖机"], ["jigong", "罗汉归位——全民送礼！"], ["laonainai", "扶老奶奶过马路"], ["africatribalchief", "非洲酋长交互"], ["superbadilong", "超凡巴迪龙挑战"], ["mozupeiyang", "魔族培养计划"], ["wuhaoli", "新人五好礼"], ["lianxudenglu", "连续登录"], ["tiequanshaolin", "铁拳少林养成计划"], ["yaoligogogo", "妖力冲冲冲"], ["highroad", "最强之路"], ["findlingxiact", "0812心有灵犀"], ["songxixueguiact", "吸血鬼日记"]];
+(function () {
+  var box = document.getElementById('actlistbox');
+  var list = document.getElementById('actlist');
+  var title = document.getElementById('actlisttitle');
+  if (!box || !list) return;
+  title.textContent = '可前往活动（' + ACT_LIST.length + '）';
+  ACT_LIST.forEach(function (a) {
+    var row = document.createElement('div');
+    row.className = 'actrow';
+    var label = document.createElement('span');
+    label.textContent = a[1];
+    var btn = document.createElement('button');
+    btn.textContent = '前往';
+    btn.addEventListener('click', function () {
+      try {
+        window.__player.ruffle().callExternalInterface('zcodeActivityOpen', a[0]);
+        box.hidden = true;
+      } catch (e) {
+        showError('活动打开失败：' + e);
+      }
+    });
+    row.appendChild(label); row.appendChild(btn);
+    list.appendChild(row);
+  });
+  document.getElementById('actlistclose').addEventListener('click', function () { box.hidden = true; });
+})();
+window.zcodeActivityList = function () {
+  var box = document.getElementById('actlistbox');
+  if (!box) return false;
+  box.hidden = false;
+  return true;
+};
+
+/* ---------------- head portrait picker ----------------
+   The original headportrait_res.swf (panel frame) was not in the dump and the
+   old CDN is gone, so the picker is rebuilt in HTML.  It uses the original
+   HeadPortraitView art that survived and writes the same aid value the
+   original 12_4 changeHeadPortrait protocol uses. */
+var AVATARS = [
+  [0, '默认头像'], [8, '女头像4'], [24, '七夕纪念头像'],
+  [32, '跑神BOSS头像'], [34, '妖怪手机纪念头像'], [38, '鬼帝头像'],
+  [44, '2017武斗会头像'], [46, '炎皇头像'], [48, '喷神头像']
+];
+var AVBORDERS = [[1000, '默认边框'], [1001, '红边']];
+var avSel = { icon: 0, border: 1000 };
+var avBuilt = false;
+
+function avatarAid() { return avSel.icon + (avSel.border - 1000) * 1000; }
+function avatarImg(id) { return '/mobile/avatars/' + id + '.png'; }
+
+function renderAvatarPreview() {
+  var prev = document.getElementById('avatarprev');
+  prev.innerHTML = '';
+  var head = document.createElement('img');
+  head.src = avatarImg(avSel.icon);
+  var border = document.createElement('img');
+  border.src = avatarImg('border' + avSel.border);
+  prev.appendChild(head); prev.appendChild(border);
+}
+
+function renderAvatarSelection() {
+  document.querySelectorAll('#avatargrid .avitem').forEach(function (el) {
+    el.classList.toggle('on', +el.dataset.icon === avSel.icon);
+  });
+  document.querySelectorAll('#avatarborders .avborder').forEach(function (el) {
+    el.classList.toggle('on', +el.dataset.border === avSel.border);
+  });
+  renderAvatarPreview();
+}
+
+function buildAvatarPicker() {
+  if (avBuilt) return;
+  avBuilt = true;
+  var grid = document.getElementById('avatargrid');
+  AVATARS.forEach(function (a) {
+    var item = document.createElement('div');
+    item.className = 'avitem';
+    item.dataset.icon = a[0];
+    item.title = a[1];
+    var img = document.createElement('img');
+    img.src = avatarImg(a[0]);
+    img.alt = a[1];
+    item.appendChild(img);
+    item.addEventListener('click', function () {
+      avSel.icon = a[0];
+      renderAvatarSelection();
+    });
+    grid.appendChild(item);
+  });
+  var borders = document.getElementById('avatarborders');
+  AVBORDERS.forEach(function (b) {
+    var item = document.createElement('div');
+    item.className = 'avborder';
+    item.dataset.border = b[0];
+    var img = document.createElement('img');
+    img.src = avatarImg('border' + b[0]);
+    var label = document.createElement('span');
+    label.textContent = b[1];
+    item.appendChild(img); item.appendChild(label);
+    item.addEventListener('click', function () {
+      avSel.border = b[0];
+      renderAvatarSelection();
+    });
+    borders.appendChild(item);
+  });
+}
+
+window.zcodeAvatarPicker = function () {
+  buildAvatarPicker();
+  fetch('/api/avatar?user=' + encodeURIComponent(OUTFIT_USER), {cache: 'no-store'})
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var aid = (d && d.aid) || 0;
+      avSel.icon = aid % 1000;
+      avSel.border = Math.floor(aid / 1000) + 1000;
+      if (!AVATARS.some(function (a) { return a[0] === avSel.icon; })) avSel.icon = 0;
+      if (!AVBORDERS.some(function (b) { return b[0] === avSel.border; })) avSel.border = 1000;
+      renderAvatarSelection();
+      document.getElementById('avatarbox').hidden = false;
+    })
+    .catch(function () {
+      renderAvatarSelection();
+      document.getElementById('avatarbox').hidden = false;
+    });
+  return true;
+};
+
+function closeAvatarPicker() {
+  document.getElementById('avatarbox').hidden = true;
+}
+document.getElementById('avatarclose').addEventListener('click', closeAvatarPicker);
+document.getElementById('avatarcancel').addEventListener('click', closeAvatarPicker);
+document.getElementById('avatarok').addEventListener('click', function () {
+  var aid = avatarAid();
+  var btn = this;
+  btn.disabled = true;
+  fetch('/api/avatar?user=' + encodeURIComponent(OUTFIT_USER) + '&aid=' + aid,
+        {cache: 'no-store'})
+    .then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      try {
+        window.__player.ruffle().callExternalInterface('zcodeSetHeadPortrait', aid);
+      } catch (e) {
+        location.reload();
+        return;
+      }
+      closeAvatarPicker();
+    })
+    .catch(function (err) {
+      showError('换头像失败：' + err.message);
+    })
+    .then(function () { btn.disabled = false; });
+});
+
+/* ---------------- battle visibility ---------------- */
+var battleOn = null;
+var showTimer = null;
+var flashLock = false;   // battle SWF says "still fighting" via initBattle
+var flashSeen = false;   // once the SWF talks to us it is authoritative
+function setOutfitVisible(show) {
+  var box = document.getElementById('outfits');
+  if (box) box.style.display = show ? 'flex' : 'none';
+}
+function applyBattleState(on) {
+  if (on) {
+    battleOn = true;
+    clearTimeout(showTimer);
+    setOutfitVisible(false);
+    return;
+  }
+  battleOn = false;
+  clearTimeout(showTimer);
+  /* result screen still fades out for a moment after the last battle reply */
+  showTimer = setTimeout(function () {
+    if (battleOn === false) setOutfitVisible(true);
+  }, 1200);
+}
+/* called from BattleBase.initBattle / dispose via ExternalInterface */
+window.__zcodeBattleLog = [];
+window.zcodeBattle = function (on) {
+  flashSeen = true;
+  if (window.__zcodeBattleLog.length > 30) window.__zcodeBattleLog.shift();
+  window.__zcodeBattleLog.push({ t: Date.now(), on: !!on });
+  if (on) {
+    flashLock = true;
+    applyBattleState(true);
+  } else {
+    flashLock = false;
+    applyBattleState(false);
+  }
+};
+
+var serverBattle = null;
+function pollBattle() {
+  fetch('/api/battle?user=' + encodeURIComponent(OUTFIT_USER), {cache: 'no-store'})
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var on = !!d.on;
+      if (on === serverBattle) return;
+      serverBattle = on;
+      if (flashSeen) return;   // SWF callback wins; server file lags behind
+      if (on) {
+        applyBattleState(true);
+      } else if (!flashLock) {
+        applyBattleState(false);
+      }
+    })
+    .catch(function () { /* keep the last known state */ });
+}
+pollBattle();
+setInterval(pollBattle, 400);
+document.addEventListener('visibilitychange', function () {
+  if (!document.hidden) pollBattle();
+});
+
+/* ---------------- server error reason ---------------- */
+var shownErrT = 0;
+var errTimer = null;
+function showError(text) {
+  var bar = document.getElementById('errbar');
+  var el = document.getElementById('errtext');
+  if (!bar || !el) return;
+  el.textContent = text;
+  bar.hidden = false;
+  clearTimeout(errTimer);
+  errTimer = setTimeout(function () { bar.hidden = true; }, 20000);
+}
+window.zcodeShowError = showError;
+document.getElementById('errclose').addEventListener('click', function () {
+  document.getElementById('errbar').hidden = true;
+});
+function pollLastError() {
+  fetch('/api/last_error', {cache: 'no-store'})
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (!d || !d.t || d.t === shownErrT) return;
+      if (d.t * 1000 < Date.now() - 15 * 60 * 1000) return;
+      shownErrT = d.t;
+      var when = new Date(d.t * 1000).toLocaleTimeString();
+      var ctx = d.context ? '（' + d.context + '）' : '';
+      showError('服务端异常 ' + when + ctx + '：' + (d.reason || '未知错误'));
+    })
+    .catch(function () {});
+}
+pollLastError();
+setInterval(pollLastError, 2500);
+</script>
+<div id="rotate">请横屏使用</div>
+<script src="ruffle.js"></script>
+<script>
+window.addEventListener("load", function () {
+  var RufflePlayer = window.RufflePlayer;
+  RufflePlayer.config = { publicPath: "/mobile/", fontSources: ["/mobile/fonts/simhei.ttf"] };
+  var ruffle = RufflePlayer.newest();
+  var player = ruffle.createPlayer();
+  window.__player = player;
+  document.getElementById("player").appendChild(player);
+  player.style.width = "100%";
+  player.style.height = "100%";
+  var isApp = new URLSearchParams(location.search).get("app") === "1";
+  player.load({
+    url: "/start.swf?h5=1",
+    autoplay: "on",
+    unmuteOverlay: "hidden",
+    letterbox: "on",
+    scale: "showAll",
+    quality: "high",
+    /* APK/WebView: wgpu-webgl hangs on some mobile GPUs (same failure as
+       seer-web); force the software canvas backend there. */
+    preferredRenderer: isApp ? "canvas" : undefined,
+    publicPath: "/mobile/",
+    allowScriptAccess: true,
+    fontSources: ["/mobile/fonts/simhei.ttf"],
+    socketProxy: [
+      { host: "127.0.0.1", port: 9339,
+        proxyUrl: "ws://" + (location.hostname || "127.0.0.1") + ":8082/" }
+    ],
+    logLevel: isApp ? "warn" : "error"
+  });
+});
+</script>
+</body>
+</html>
