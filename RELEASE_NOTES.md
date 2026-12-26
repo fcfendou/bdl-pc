@@ -35,14 +35,16 @@
 | 文件 | 说明 |
 | --- | --- |
 | `妖怪手机-PC单机版.exe` | 单文件完整版（约 264 MiB），首次启动自动解压到 `%LOCALAPPDATA%\MonsterPhonePC\app`，双击即玩 |
-| `妖怪手机-PC单机版.zip` | 免解压目录版（约 264 MiB），解压后双击 `启动妖怪手机.bat` |
+| `MonsterPhone-PC.zip` | 免解压目录版（约 264 MiB，即 `妖怪手机-PC单机版.zip`），解压后双击 `启动妖怪手机.bat` |
 | `SHA256SUMS.txt` | 官方文件 SHA-256 校验值 |
 
 SHA-256：
 
 ```text
-ef76ce00dfe147965f01ae6c79a8391f3d7f1b19c35d5a34e460a5a5a9d9a275  *妖怪手机-PC单机版.exe
-e4881a8d06be2802518cdef7e01b3929aac30ca2b8fbf4055990e94330230df1  *妖怪手机-PC单机版.zip
+ef76ce00dfe147965f01ae6c79a8391f3d7f1b19c35d5a34e460a5a5a9d9a275  *MonsterPhone-PC.exe
+e4881a8d06be2802518cdef7e01b3929aac30ca2b8fbf4055990e94330230df1  *MonsterPhone-PC.zip
 ```
+
+> GitHub Releases 附件名不支持中文，附件以 `MonsterPhone-PC.exe` / `MonsterPhone-PC.zip` 命名，下载后可自行改回中文名。
 
 **游戏免费 · 禁倒卖 · 请勿付费购买**

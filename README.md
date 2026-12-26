@@ -58,31 +58,34 @@
 
 前往 **[GitHub Releases](https://github.com/fcfendou/bdl-pc/releases)** 下载：
 
-| 文件 | 说明 | 大小 |
+| 文件（GitHub 附件名） | 说明 | 大小 |
 | --- | --- | --- |
-| [`妖怪手机-PC单机版.exe`](https://github.com/fcfendou/bdl-pc/releases/latest) | **推荐**：单文件完整版，首次启动自动解压，双击即玩 | 约 264 MiB（276,405,963 字节） |
-| [`妖怪手机-PC单机版.zip`](https://github.com/fcfendou/bdl-pc/releases/latest) | 免解压目录版压缩包，解压后双击 `启动妖怪手机.bat` | 约 264 MiB（276,366,027 字节） |
-| `SHA256SUMS.txt` | 官方文件 SHA-256 校验值 | 1 KB |
+| [`MonsterPhone-PC.exe`](https://github.com/fcfendou/bdl-pc/releases/download/pc-v1.0/MonsterPhone-PC.exe) | **推荐**：单文件完整版（对应中文名 `妖怪手机-PC单机版.exe`），首次启动自动解压，双击即玩 | 约 264 MiB（276,405,963 字节） |
+| [`MonsterPhone-PC.zip`](https://github.com/fcfendou/bdl-pc/releases/download/pc-v1.0/MonsterPhone-PC.zip) | 免解压目录版压缩包（对应中文名 `妖怪手机-PC单机版.zip`），解压后双击 `启动妖怪手机.bat` | 约 264 MiB（276,366,027 字节） |
+| [`SHA256SUMS.txt`](https://github.com/fcfendou/bdl-pc/releases/download/pc-v1.0/SHA256SUMS.txt) | 官方文件 SHA-256 校验值 | 1 KB |
+
+> 说明：GitHub Releases 附件名不支持中文，会自动去掉中文，所以附件名为 `MonsterPhone-PC.exe` / `MonsterPhone-PC.zip`；
+> 下载后可自行改回 `妖怪手机-PC单机版.exe` / `.zip`，不影响运行和校验值。
 
 当前版本：`20261226-6`
 
 ### SHA-256 校验值
 
 ```text
-ef76ce00dfe147965f01ae6c79a8391f3d7f1b19c35d5a34e460a5a5a9d9a275  *妖怪手机-PC单机版.exe
-e4881a8d06be2802518cdef7e01b3929aac30ca2b8fbf4055990e94330230df1  *妖怪手机-PC单机版.zip
+ef76ce00dfe147965f01ae6c79a8391f3d7f1b19c35d5a34e460a5a5a9d9a275  *MonsterPhone-PC.exe
+e4881a8d06be2802518cdef7e01b3929aac30ca2b8fbf4055990e94330230df1  *MonsterPhone-PC.zip
 ```
 
 Windows 校验方法（任选其一）：
 
 ```powershell
 # PowerShell
-Get-FileHash .\妖怪手机-PC单机版.exe -Algorithm SHA256
+Get-FileHash .\MonsterPhone-PC.exe -Algorithm SHA256
 ```
 
 ```cmd
 :: CMD
-certutil -hashfile 妖怪手机-PC单机版.exe SHA256
+certutil -hashfile MonsterPhone-PC.exe SHA256
 ```
 
 > 如哈希不一致，说明文件被第三方修改/二次打包，请勿运行，并回到官方仓库重新下载。
@@ -94,7 +97,7 @@ certutil -hashfile 妖怪手机-PC单机版.exe SHA256
 
 ### 方式一：单文件 exe（推荐）
 
-1. 下载 `妖怪手机-PC单机版.exe`，放到任意文件夹，双击运行。
+1. 下载 `MonsterPhone-PC.exe`（即 `妖怪手机-PC单机版.exe`），放到任意文件夹，双击运行。
 2. 首次启动会自动解压约 330 MB 游戏文件到：
    `%LOCALAPPDATA%\MonsterPhonePC\app`（约需 15~30 秒，仅首次）。
 3. 自动启动本地服务与 Flash Player 32，自动登录进入学校场景。
@@ -104,7 +107,7 @@ certutil -hashfile 妖怪手机-PC单机版.exe SHA256
 
 ### 方式二：免解压目录版（仓库 `pc/` 或 Release zip）
 
-1. 下载并解压 `妖怪手机-PC单机版.zip`，或直接克隆本仓库使用 `pc/` 目录。
+1. 下载并解压 `MonsterPhone-PC.zip`（即 `妖怪手机-PC单机版.zip`），或直接克隆本仓库使用 `pc/` 目录。
 2. 双击 `pc\启动妖怪手机.bat`（或 `启动妖怪手机.bat`）。
 3. 目录版存档位于 `pc\app\data\player_state.json`。
 
