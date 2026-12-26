@@ -1,0 +1,5051 @@
+[
+ {
+  "id": 1,
+  "resId": null,
+  "name": "囧囧",
+  "file": "npc1.swf",
+  "wrapper": 12,
+  "wrapper_frames": 1,
+  "character": 11,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 91146
+ },
+ {
+  "id": 2,
+  "resId": null,
+  "name": "主角",
+  "file": "npc2.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 960321
+ },
+ {
+  "id": 3,
+  "resId": null,
+  "name": "同学1",
+  "file": "npc3.swf",
+  "wrapper": 72,
+  "wrapper_frames": 85,
+  "character": 72,
+  "character_frames": 85,
+  "children": [
+   {
+    "id": 18176,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17920,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17664,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17408,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17664,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17920,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17152,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18176,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16896,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18176,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 39858
+ },
+ {
+  "id": 4,
+  "resId": "15",
+  "name": "李老师",
+  "file": "npc15.swf",
+  "wrapper": 162,
+  "wrapper_frames": 1,
+  "character": 161,
+  "character_frames": 86,
+  "children": [
+   {
+    "id": 158,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 161,
+    "frames": 86,
+    "class": ""
+   }
+  ],
+  "size": 90471
+ },
+ {
+  "id": 5,
+  "resId": null,
+  "name": "衰鬼",
+  "file": "npc5.swf",
+  "wrapper": 50,
+  "wrapper_frames": 21,
+  "character": 50,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 37,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 39,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 41,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 43,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 45,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 47,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 49,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 32286
+ },
+ {
+  "id": 6,
+  "resId": null,
+  "name": "丢三",
+  "file": "npc6.swf",
+  "wrapper": 31,
+  "wrapper_frames": 1,
+  "character": 30,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 30,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 131277
+ },
+ {
+  "id": 7,
+  "resId": null,
+  "name": "落四",
+  "file": "npc7.swf",
+  "wrapper": 30,
+  "wrapper_frames": 1,
+  "character": 29,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 29,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 130579
+ },
+ {
+  "id": 8,
+  "resId": null,
+  "name": "一菲姐姐",
+  "file": "npc8.swf",
+  "wrapper": 91,
+  "wrapper_frames": 1,
+  "character": 90,
+  "character_frames": 80,
+  "children": [
+   {
+    "id": 90,
+    "frames": 80,
+    "class": ""
+   }
+  ],
+  "size": 148728
+ },
+ {
+  "id": 9,
+  "resId": null,
+  "name": "田叔",
+  "file": "npc9.swf",
+  "wrapper": 80,
+  "wrapper_frames": 5,
+  "character": 80,
+  "character_frames": 5,
+  "children": [
+   {
+    "id": 49,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 49,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 51,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 53,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 55,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 56,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 58,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 59,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 61,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 63,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 68,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 70,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 75,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 77,
+    "frames": 2,
+    "class": ""
+   },
+   {
+    "id": 78,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 79,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 70,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 75,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 76,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 78,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 79,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 68,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 50258
+ },
+ {
+  "id": 10,
+  "resId": null,
+  "name": "石头",
+  "file": "npc10.swf",
+  "wrapper": 169,
+  "wrapper_frames": 1,
+  "character": 168,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 168,
+    "frames": 30,
+    "class": "npc10_fla.Timeline_11"
+   }
+  ],
+  "size": 91335
+ },
+ {
+  "id": 11,
+  "resId": null,
+  "name": "杯具",
+  "file": "npc11.swf",
+  "wrapper": 99,
+  "wrapper_frames": 36,
+  "character": 99,
+  "character_frames": 36,
+  "children": [
+   {
+    "id": 18176,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 74,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19456,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 78,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 80,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 82,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 84,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 86,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 88,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 90,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 92,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 94,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 96,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 98,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 139627
+ },
+ {
+  "id": 12,
+  "resId": null,
+  "name": "丧心病狂",
+  "file": "npc12.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 44379
+ },
+ {
+  "id": 13,
+  "resId": null,
+  "name": "门神",
+  "file": "npc13.swf",
+  "wrapper": 17,
+  "wrapper_frames": 1,
+  "character": 16,
+  "character_frames": 18,
+  "children": [
+   {
+    "id": 16,
+    "frames": 18,
+    "class": ""
+   }
+  ],
+  "size": 101160
+ },
+ {
+  "id": 14,
+  "resId": null,
+  "name": "唐死歌",
+  "file": "npc14.swf",
+  "wrapper": 74,
+  "wrapper_frames": 21,
+  "character": 74,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 14336,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 58,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 59,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15616,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 63,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 69,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 134176
+ },
+ {
+  "id": 15,
+  "resId": null,
+  "name": "李老师",
+  "file": "npc15.swf",
+  "wrapper": 162,
+  "wrapper_frames": 1,
+  "character": 161,
+  "character_frames": 86,
+  "children": [
+   {
+    "id": 158,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 161,
+    "frames": 86,
+    "class": ""
+   }
+  ],
+  "size": 90471
+ },
+ {
+  "id": 16,
+  "resId": null,
+  "name": "乞丐",
+  "file": "npc16.swf",
+  "wrapper": 9,
+  "wrapper_frames": 1,
+  "character": 8,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 38327
+ },
+ {
+  "id": 17,
+  "resId": null,
+  "name": "小杰",
+  "file": "npc17.swf",
+  "wrapper": 40,
+  "wrapper_frames": 4,
+  "character": 40,
+  "character_frames": 4,
+  "children": [
+   {
+    "id": 512,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 1024,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 1536,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 2048,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 2560,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 3072,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 3584,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4096,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4608,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5120,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5632,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6144,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6656,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 7936,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8448,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8960,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9472,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9984,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 33445
+ },
+ {
+  "id": 18,
+  "resId": null,
+  "name": "香奈儿",
+  "file": "npc18.swf",
+  "wrapper": 77,
+  "wrapper_frames": 1,
+  "character": 74,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 74,
+    "frames": 30,
+    "class": ""
+   },
+   {
+    "id": 76,
+    "frames": 25,
+    "class": ""
+   },
+   {
+    "id": 76,
+    "frames": 25,
+    "class": ""
+   },
+   {
+    "id": 19456,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19456,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 63049
+ },
+ {
+  "id": 19,
+  "resId": null,
+  "name": "黑王",
+  "file": "npc19.swf",
+  "wrapper": 46,
+  "wrapper_frames": 1,
+  "character": 45,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 45,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 393062
+ },
+ {
+  "id": 20,
+  "resId": null,
+  "name": "智商啄鸡",
+  "file": "npc20.swf",
+  "wrapper": 54,
+  "wrapper_frames": 39,
+  "character": 54,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 29,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 31,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 33,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 35,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 37,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 39,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 41,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 43,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 45,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 47,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 49,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 51,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 53,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 89941
+ },
+ {
+  "id": 21,
+  "resId": null,
+  "name": "丧心病狂",
+  "file": "npc21.swf",
+  "wrapper": 74,
+  "wrapper_frames": 1,
+  "character": 70,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 70,
+    "frames": 24,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18688,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 227601
+ },
+ {
+  "id": 22,
+  "resId": null,
+  "name": "家具店长",
+  "file": "npc22.swf",
+  "wrapper": 2,
+  "wrapper_frames": 1,
+  "character": 1,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 1,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 77146
+ },
+ {
+  "id": 23,
+  "resId": "10",
+  "name": "石头",
+  "file": "npc10.swf",
+  "wrapper": 169,
+  "wrapper_frames": 1,
+  "character": 168,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 168,
+    "frames": 30,
+    "class": "npc10_fla.Timeline_11"
+   }
+  ],
+  "size": 91335
+ },
+ {
+  "id": 24,
+  "resId": null,
+  "name": "两个女生",
+  "file": "npc24.swf",
+  "wrapper": 84,
+  "wrapper_frames": 1,
+  "character": 83,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 83,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 60217
+ },
+ {
+  "id": 25,
+  "resId": null,
+  "name": "柳老师",
+  "file": "npc25.swf",
+  "wrapper": 19,
+  "wrapper_frames": 1,
+  "character": 18,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 18,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 44744
+ },
+ {
+  "id": 26,
+  "resId": null,
+  "name": "电视迷",
+  "file": "npc26.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 18661
+ },
+ {
+  "id": 27,
+  "resId": null,
+  "name": "老战神",
+  "file": "npc27.swf",
+  "wrapper": 14,
+  "wrapper_frames": 1,
+  "character": 13,
+  "character_frames": 18,
+  "children": [
+   {
+    "id": 13,
+    "frames": 18,
+    "class": ""
+   }
+  ],
+  "size": 99965
+ },
+ {
+  "id": 28,
+  "resId": null,
+  "name": "零食鼠",
+  "file": "npc28.swf",
+  "wrapper": 111,
+  "wrapper_frames": 1,
+  "character": 110,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 110,
+    "frames": 39,
+    "class": ""
+   }
+  ],
+  "size": 101965
+ },
+ {
+  "id": 29,
+  "resId": null,
+  "name": "小悠",
+  "file": "npc29.swf",
+  "wrapper": 90,
+  "wrapper_frames": 1,
+  "character": 89,
+  "character_frames": 131,
+  "children": [
+   {
+    "id": 59,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 66,
+    "frames": 15,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 89,
+    "frames": 131,
+    "class": ""
+   }
+  ],
+  "size": 65283
+ },
+ {
+  "id": 30,
+  "resId": null,
+  "name": "酒鬼",
+  "file": "npc30.swf",
+  "wrapper": 34,
+  "wrapper_frames": 21,
+  "character": 34,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 21,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 23,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 25,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 27,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 29,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 31,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 33,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 56650
+ },
+ {
+  "id": 31,
+  "resId": null,
+  "name": "猫老大",
+  "file": "npc31.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 55682
+ },
+ {
+  "id": 32,
+  "resId": "31",
+  "name": "猫老大一",
+  "file": "npc31.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 55682
+ },
+ {
+  "id": 33,
+  "resId": "31",
+  "name": "猫老大二",
+  "file": "npc31.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 55682
+ },
+ {
+  "id": 34,
+  "resId": null,
+  "name": "黑衣人",
+  "file": "npc34.swf",
+  "wrapper": 27,
+  "wrapper_frames": 1,
+  "character": 26,
+  "character_frames": 62,
+  "children": [
+   {
+    "id": 26,
+    "frames": 62,
+    "class": ""
+   }
+  ],
+  "size": 21969
+ },
+ {
+  "id": 35,
+  "resId": null,
+  "name": "妖气",
+  "file": "npc35.swf",
+  "wrapper": 39,
+  "wrapper_frames": 24,
+  "character": 39,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 768,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 1536,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 2304,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 2816,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 3584,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4352,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5120,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5888,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6656,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 7424,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 2304,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 768,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8192,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5120,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 3584,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8960,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 7424,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5888,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9728,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8192,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 2304,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 1536,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8960,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5120,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4352,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9728,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 7424,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6656,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 1536,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8192,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 768,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4352,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8960,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 3584,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6656,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9728,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 5888,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 39626
+ },
+ {
+  "id": 36,
+  "resId": "34",
+  "name": "黑衣人",
+  "file": "npc34.swf",
+  "wrapper": 27,
+  "wrapper_frames": 1,
+  "character": 26,
+  "character_frames": 62,
+  "children": [
+   {
+    "id": 26,
+    "frames": 62,
+    "class": ""
+   }
+  ],
+  "size": 21969
+ },
+ {
+  "id": 37,
+  "resId": null,
+  "name": "土地小爷",
+  "file": "npc37.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 20933
+ },
+ {
+  "id": 38,
+  "resId": null,
+  "name": "聂小倩",
+  "file": "npc38.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 43943
+ },
+ {
+  "id": 39,
+  "resId": "100",
+  "name": "出尘道长",
+  "file": "npc100.swf",
+  "wrapper": 36,
+  "wrapper_frames": 40,
+  "character": 36,
+  "character_frames": 40,
+  "children": [
+   {
+    "id": 512,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 9,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 21,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 23,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 25,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 27,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 29,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 31,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 33,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 35,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 54660
+ },
+ {
+  "id": 40,
+  "resId": null,
+  "name": "铁拳少林",
+  "file": "npc40.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 22567
+ },
+ {
+  "id": 41,
+  "resId": null,
+  "name": "门神",
+  "file": "npc41.swf",
+  "wrapper": 17,
+  "wrapper_frames": 1,
+  "character": 16,
+  "character_frames": 18,
+  "children": [
+   {
+    "id": 16,
+    "frames": 18,
+    "class": ""
+   }
+  ],
+  "size": 75840
+ },
+ {
+  "id": 42,
+  "resId": null,
+  "name": "倒地的老奶奶",
+  "file": "npc42.swf",
+  "wrapper": 32,
+  "wrapper_frames": 1,
+  "character": 31,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 9,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 31,
+    "frames": 24,
+    "class": ""
+   }
+  ],
+  "size": 23550
+ },
+ {
+  "id": 43,
+  "resId": null,
+  "name": "慢慢神龟",
+  "file": "npc43.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 20245
+ },
+ {
+  "id": 44,
+  "resId": null,
+  "name": "小天使",
+  "file": "npc44.swf",
+  "wrapper": 31,
+  "wrapper_frames": 1,
+  "character": 30,
+  "character_frames": 33,
+  "children": [
+   {
+    "id": 30,
+    "frames": 33,
+    "class": ""
+   }
+  ],
+  "size": 82451
+ },
+ {
+  "id": 45,
+  "resId": null,
+  "name": "丑鬼",
+  "file": "npc45.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 20969
+ },
+ {
+  "id": 46,
+  "resId": null,
+  "name": "小谷",
+  "file": "npc46.swf",
+  "wrapper": 37,
+  "wrapper_frames": 1,
+  "character": 36,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 36,
+    "frames": 39,
+    "class": ""
+   }
+  ],
+  "size": 54334
+ },
+ {
+  "id": 47,
+  "resId": null,
+  "name": "瞌睡枕头",
+  "file": "npc47.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 44677
+ },
+ {
+  "id": 48,
+  "resId": null,
+  "name": "柳老师",
+  "file": "npc48.swf",
+  "wrapper": 30,
+  "wrapper_frames": 1,
+  "character": 29,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 29,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 61215
+ },
+ {
+  "id": 49,
+  "resId": null,
+  "name": "唐小妖",
+  "file": "npc49.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 21384
+ },
+ {
+  "id": 50,
+  "resId": null,
+  "name": "第二只少林",
+  "file": "npc50.swf",
+  "wrapper": 15,
+  "wrapper_frames": 21,
+  "character": 15,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 51867
+ },
+ {
+  "id": 51,
+  "resId": null,
+  "name": "小谷",
+  "file": "npc51.swf",
+  "wrapper": 69,
+  "wrapper_frames": 1,
+  "character": 68,
+  "character_frames": 45,
+  "children": [
+   {
+    "id": 68,
+    "frames": 45,
+    "class": ""
+   }
+  ],
+  "size": 151441
+ },
+ {
+  "id": 52,
+  "resId": null,
+  "name": "2狼神",
+  "file": "npc52.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 42247
+ },
+ {
+  "id": 53,
+  "resId": null,
+  "name": "少林",
+  "file": "npc53.swf",
+  "wrapper": 15,
+  "wrapper_frames": 21,
+  "character": 15,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 51799
+ },
+ {
+  "id": 54,
+  "resId": null,
+  "name": "马面",
+  "file": "npc54.swf",
+  "wrapper": 13,
+  "wrapper_frames": 15,
+  "character": 13,
+  "character_frames": 15,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 26111
+ },
+ {
+  "id": 55,
+  "resId": null,
+  "name": "牛头",
+  "file": "npc55.swf",
+  "wrapper": 18,
+  "wrapper_frames": 12,
+  "character": 18,
+  "character_frames": 12,
+  "children": [
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 45295
+ },
+ {
+  "id": 56,
+  "resId": null,
+  "name": "天天",
+  "file": "npc56.swf",
+  "wrapper": 2,
+  "wrapper_frames": 1,
+  "character": 1,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 1,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 25518
+ },
+ {
+  "id": 57,
+  "resId": null,
+  "name": "铁公鸡",
+  "file": "npc57.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 29686
+ },
+ {
+  "id": 58,
+  "resId": null,
+  "name": "老司机",
+  "file": "npc58.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 15721
+ },
+ {
+  "id": 59,
+  "resId": null,
+  "name": "飞毛腿",
+  "file": "npc59.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 11570
+ },
+ {
+  "id": 60,
+  "resId": null,
+  "name": "龟丞相",
+  "file": "npc60.swf",
+  "wrapper": 25,
+  "wrapper_frames": 27,
+  "character": 25,
+  "character_frames": 27,
+  "children": [
+   {
+    "id": 1536,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 24,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 178952
+ },
+ {
+  "id": 61,
+  "resId": null,
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "wrapper": 18,
+  "wrapper_frames": 1,
+  "character": 17,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 17,
+    "frames": 24,
+    "class": ""
+   }
+  ],
+  "size": 113119
+ },
+ {
+  "id": 62,
+  "resId": null,
+  "name": "走神",
+  "file": "npc62.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 39591
+ },
+ {
+  "id": 63,
+  "resId": null,
+  "name": "虾兵",
+  "file": "npc63.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 49498
+ },
+ {
+  "id": 64,
+  "resId": null,
+  "name": "蟹将",
+  "file": "npc64.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 85981
+ },
+ {
+  "id": 65,
+  "resId": null,
+  "name": "虾兵、蟹将",
+  "file": "npc65.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 69941
+ },
+ {
+  "id": 66,
+  "resId": null,
+  "name": "战神助教",
+  "file": "npc66.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 22746
+ },
+ {
+  "id": 67,
+  "resId": "53",
+  "name": "少林",
+  "file": "npc53.swf",
+  "wrapper": 15,
+  "wrapper_frames": 21,
+  "character": 15,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 51799
+ },
+ {
+  "id": 68,
+  "resId": "9",
+  "name": "田叔",
+  "file": "npc9.swf",
+  "wrapper": 80,
+  "wrapper_frames": 5,
+  "character": 80,
+  "character_frames": 5,
+  "children": [
+   {
+    "id": 49,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 49,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 51,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 53,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 55,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 56,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 58,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 59,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 61,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 63,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 68,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 70,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 75,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 77,
+    "frames": 2,
+    "class": ""
+   },
+   {
+    "id": 78,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 79,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 70,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 75,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 76,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 78,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 79,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 68,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 50258
+ },
+ {
+  "id": 69,
+  "resId": null,
+  "name": "熊孩子",
+  "file": "npc69.swf",
+  "wrapper": 20,
+  "wrapper_frames": 18,
+  "character": 20,
+  "character_frames": 18,
+  "children": [
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 28891
+ },
+ {
+  "id": 70,
+  "resId": null,
+  "name": "神秘妖怪",
+  "file": "npc70.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 13893
+ },
+ {
+  "id": 71,
+  "resId": null,
+  "name": "机器人•零",
+  "file": "npc71.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 51227
+ },
+ {
+  "id": 72,
+  "resId": null,
+  "name": "懒鬼",
+  "file": "npc72.swf",
+  "wrapper": 23,
+  "wrapper_frames": 21,
+  "character": 23,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 8,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 53039
+ },
+ {
+  "id": 73,
+  "resId": "40",
+  "name": "铁拳少林",
+  "file": "npc40.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 22567
+ },
+ {
+  "id": 74,
+  "resId": null,
+  "name": "垃圾桶",
+  "file": "npc74.swf",
+  "wrapper": 3,
+  "wrapper_frames": 1,
+  "character": 2,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 37496
+ },
+ {
+  "id": 75,
+  "resId": null,
+  "name": "鸟不归",
+  "file": "npc75.swf",
+  "wrapper": 29,
+  "wrapper_frames": 1,
+  "character": 28,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 28,
+    "frames": 30,
+    "class": ""
+   },
+   {
+    "id": 28,
+    "frames": 30,
+    "class": ""
+   },
+   {
+    "id": 28,
+    "frames": 30,
+    "class": ""
+   },
+   {
+    "id": 28,
+    "frames": 30,
+    "class": ""
+   }
+  ],
+  "size": 37796
+ },
+ {
+  "id": 76,
+  "resId": "10",
+  "name": "石头",
+  "file": "npc10.swf",
+  "wrapper": 169,
+  "wrapper_frames": 1,
+  "character": 168,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 168,
+    "frames": 30,
+    "class": "npc10_fla.Timeline_11"
+   }
+  ],
+  "size": 91335
+ },
+ {
+  "id": 77,
+  "resId": null,
+  "name": "潘萌萌",
+  "file": "npc77.swf",
+  "wrapper": 25,
+  "wrapper_frames": 24,
+  "character": 25,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 8,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 24,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 39475
+ },
+ {
+  "id": 78,
+  "resId": null,
+  "name": "财神小爷",
+  "file": "npc78.swf",
+  "wrapper": 19,
+  "wrapper_frames": 1,
+  "character": 18,
+  "character_frames": 25,
+  "children": [
+   {
+    "id": 5,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 20,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 20,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 25,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 25,
+    "class": ""
+   },
+   {
+    "id": 4608,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4608,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 37492
+ },
+ {
+  "id": 79,
+  "resId": null,
+  "name": "搬砖强",
+  "file": "npc79.swf",
+  "wrapper": 16,
+  "wrapper_frames": 8,
+  "character": 16,
+  "character_frames": 8,
+  "children": [
+   {
+    "id": 2,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 7,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 47676
+ },
+ {
+  "id": 80,
+  "resId": null,
+  "name": "笑天犬",
+  "file": "npc80.swf",
+  "wrapper": 22,
+  "wrapper_frames": 15,
+  "character": 22,
+  "character_frames": 15,
+  "children": [
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 21,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 36106
+ },
+ {
+  "id": 81,
+  "resId": null,
+  "name": "时尚小倩",
+  "file": "npc81.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 22851
+ },
+ {
+  "id": 82,
+  "resId": null,
+  "name": "智商啄鸡",
+  "file": "npc82.swf",
+  "wrapper": 34,
+  "wrapper_frames": 39,
+  "character": 34,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 21,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 23,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 25,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 27,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 29,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 31,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 33,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 58289
+ },
+ {
+  "id": 83,
+  "resId": null,
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "wrapper": 38,
+  "wrapper_frames": 1,
+  "character": 37,
+  "character_frames": 51,
+  "children": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": ""
+   }
+  ],
+  "size": 114500
+ },
+ {
+  "id": 84,
+  "resId": null,
+  "name": "购物狂",
+  "file": "npc84.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 33097
+ },
+ {
+  "id": 85,
+  "resId": null,
+  "name": "洗具",
+  "file": "npc85.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 15620
+ },
+ {
+  "id": 86,
+  "resId": null,
+  "name": "杯洗具",
+  "file": "npc86.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 18011
+ },
+ {
+  "id": 90,
+  "resId": null,
+  "name": "宅男",
+  "file": "npc90.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 28616
+ },
+ {
+  "id": 92,
+  "resId": null,
+  "name": "八卦小妖",
+  "file": "npc92.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 66196
+ },
+ {
+  "id": 94,
+  "resId": null,
+  "name": "济公",
+  "file": "npc94.swf",
+  "wrapper": 19,
+  "wrapper_frames": 24,
+  "character": 19,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 67559
+ },
+ {
+  "id": 95,
+  "resId": "14",
+  "name": "唐死歌",
+  "file": "npc14.swf",
+  "wrapper": 74,
+  "wrapper_frames": 21,
+  "character": 74,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 14336,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 58,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 59,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15616,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 63,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 69,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 134176
+ },
+ {
+  "id": 97,
+  "resId": null,
+  "name": "铃子",
+  "file": "npc97.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 22845
+ },
+ {
+  "id": 98,
+  "resId": null,
+  "name": "热血",
+  "file": "npc98.swf",
+  "wrapper": 23,
+  "wrapper_frames": 30,
+  "character": 23,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 512,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 92575
+ },
+ {
+  "id": 99,
+  "resId": null,
+  "name": "热血山大王",
+  "file": "npc99.swf",
+  "wrapper": 29,
+  "wrapper_frames": 39,
+  "character": 29,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 512,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 24,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 26,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 28,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 155089
+ },
+ {
+  "id": 100,
+  "resId": null,
+  "name": "老道士",
+  "file": "npc100.swf",
+  "wrapper": 36,
+  "wrapper_frames": 40,
+  "character": 36,
+  "character_frames": 40,
+  "children": [
+   {
+    "id": 512,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 9,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 21,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 23,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 25,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 27,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 29,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 31,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 33,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 35,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 54660
+ },
+ {
+  "id": 101,
+  "resId": null,
+  "name": "路霸",
+  "file": "npc101.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 23952
+ },
+ {
+  "id": 102,
+  "resId": null,
+  "name": "暴食蛤蟆",
+  "file": "npc102.swf",
+  "wrapper": 24,
+  "wrapper_frames": 30,
+  "character": 24,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 5,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 7,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 21,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 23,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 195341
+ },
+ {
+  "id": 103,
+  "resId": null,
+  "name": "土豪",
+  "file": "npc103.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 29141
+ },
+ {
+  "id": 104,
+  "resId": null,
+  "name": "谎话精",
+  "file": "npc104.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 17435
+ },
+ {
+  "id": 105,
+  "resId": null,
+  "name": "黑影",
+  "file": "npc105.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 11942
+ },
+ {
+  "id": 106,
+  "resId": null,
+  "name": "雷神",
+  "file": "npc106.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 37075
+ },
+ {
+  "id": 107,
+  "resId": null,
+  "name": "超级路霸",
+  "file": "npc107.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 29732
+ },
+ {
+  "id": 108,
+  "resId": null,
+  "name": "60分万岁鸡",
+  "file": "npc108.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 20363
+ },
+ {
+  "id": 109,
+  "resId": null,
+  "name": "辣鲛",
+  "file": "npc109.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 14428
+ },
+ {
+  "id": 110,
+  "resId": null,
+  "name": "火锅英雄",
+  "file": "npc110.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 34348
+ },
+ {
+  "id": 111,
+  "resId": null,
+  "name": "红灯冲冲牛",
+  "file": "npc111.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 23969
+ },
+ {
+  "id": 125,
+  "resId": null,
+  "name": "大佬·笑天犬",
+  "file": "npc125.swf",
+  "wrapper": 14,
+  "wrapper_frames": 15,
+  "character": 14,
+  "character_frames": 15,
+  "children": [
+   {
+    "id": 5,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 7,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 35109
+ },
+ {
+  "id": 126,
+  "resId": null,
+  "name": "太二仙人",
+  "file": "npc126.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 35947
+ },
+ {
+  "id": 127,
+  "resId": null,
+  "name": "阿骨打",
+  "file": "npc127.swf",
+  "wrapper": 26,
+  "wrapper_frames": 1,
+  "character": 25,
+  "character_frames": 61,
+  "children": [
+   {
+    "id": 25,
+    "frames": 61,
+    "class": ""
+   }
+  ],
+  "size": 181373
+ },
+ {
+  "id": 131,
+  "resId": null,
+  "name": "山大王",
+  "file": "npc131.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 55659
+ },
+ {
+  "id": 135,
+  "resId": null,
+  "name": "小花仙",
+  "file": "npc135.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 18710
+ },
+ {
+  "id": 136,
+  "resId": null,
+  "name": "大尸兄",
+  "file": "npc136.swf",
+  "wrapper": 25,
+  "wrapper_frames": 1,
+  "character": 24,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 24,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 214618
+ },
+ {
+  "id": 144,
+  "resId": null,
+  "name": "错字笔",
+  "file": "npc144.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 21694
+ },
+ {
+  "id": 145,
+  "resId": null,
+  "name": "吃瓜群众",
+  "file": "npc145.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 14826
+ },
+ {
+  "id": 151,
+  "resId": null,
+  "name": "粉丝",
+  "file": "npc151.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 18874
+ },
+ {
+  "id": 152,
+  "resId": null,
+  "name": "巨星牛魔",
+  "file": "npc152.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 47390
+ },
+ {
+  "id": 157,
+  "resId": null,
+  "name": "大力士",
+  "file": "npc157.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 17050
+ },
+ {
+  "id": 161,
+  "resId": null,
+  "name": "灵狐",
+  "file": "npc161.swf",
+  "wrapper": 37,
+  "wrapper_frames": 27,
+  "character": 37,
+  "character_frames": 27,
+  "children": [
+   {
+    "id": 4608,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 24,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 26,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 28,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 30,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 32,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 34,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 36,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 71608
+ },
+ {
+  "id": 162,
+  "resId": null,
+  "name": "雨童",
+  "file": "npc162.swf",
+  "wrapper": 23,
+  "wrapper_frames": 21,
+  "character": 23,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 8,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 64850
+ },
+ {
+  "id": 163,
+  "resId": null,
+  "name": "雷神",
+  "file": "npc163.swf",
+  "wrapper": 30,
+  "wrapper_frames": 20,
+  "character": 30,
+  "character_frames": 20,
+  "children": [
+   {
+    "id": 2304,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 21,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 23,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 25,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 27,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 29,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 120781
+ },
+ {
+  "id": 164,
+  "resId": null,
+  "name": "方象",
+  "file": "npc164.swf",
+  "wrapper": 34,
+  "wrapper_frames": 39,
+  "character": 34,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 1792,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 21,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 23,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 25,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 27,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 29,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 31,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 33,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 71738
+ },
+ {
+  "id": 165,
+  "resId": null,
+  "name": "河伯",
+  "file": "npc165.swf",
+  "wrapper": 12,
+  "wrapper_frames": 1,
+  "character": 10,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 10,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 30060
+ },
+ {
+  "id": 166,
+  "resId": null,
+  "name": "吼",
+  "file": "npc166.swf",
+  "wrapper": 14,
+  "wrapper_frames": 1,
+  "character": 12,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 12,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 42303
+ },
+ {
+  "id": 167,
+  "resId": null,
+  "name": "冤死鬼",
+  "file": "npc167.swf",
+  "wrapper": 15,
+  "wrapper_frames": 1,
+  "character": 9,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 9,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 31754
+ },
+ {
+  "id": 173,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "wrapper": 38,
+  "wrapper_frames": 1,
+  "character": 37,
+  "character_frames": 51,
+  "children": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": ""
+   }
+  ],
+  "size": 114500
+ },
+ {
+  "id": 174,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "wrapper": 38,
+  "wrapper_frames": 1,
+  "character": 37,
+  "character_frames": 51,
+  "children": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": ""
+   }
+  ],
+  "size": 114500
+ },
+ {
+  "id": 175,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "wrapper": 38,
+  "wrapper_frames": 1,
+  "character": 37,
+  "character_frames": 51,
+  "children": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": ""
+   }
+  ],
+  "size": 114500
+ },
+ {
+  "id": 176,
+  "resId": null,
+  "name": "伯爵六世",
+  "file": "npc176.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 23473
+ },
+ {
+  "id": 177,
+  "resId": null,
+  "name": "诗仙",
+  "file": "npc177.swf",
+  "wrapper": 3,
+  "wrapper_frames": 1,
+  "character": 2,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 347431
+ },
+ {
+  "id": 178,
+  "resId": null,
+  "name": "地头蛇",
+  "file": "npc178.swf",
+  "wrapper": 3,
+  "wrapper_frames": 1,
+  "character": 2,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 31511
+ },
+ {
+  "id": 179,
+  "resId": null,
+  "name": "汽车怪",
+  "file": "npc179.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 157483
+ },
+ {
+  "id": 180,
+  "resId": null,
+  "name": "冠军飞毛腿",
+  "file": "npc180.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 18512
+ },
+ {
+  "id": 181,
+  "resId": null,
+  "name": "暴走大大",
+  "file": "npc181.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 15749
+ },
+ {
+  "id": 182,
+  "resId": null,
+  "name": "牛头+马面",
+  "file": "npc182.swf",
+  "wrapper": 23,
+  "wrapper_frames": 15,
+  "character": 23,
+  "character_frames": 15,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 16,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 20,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 22,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 64439
+ },
+ {
+  "id": 183,
+  "resId": null,
+  "name": "牛头马面",
+  "file": "npc183.swf",
+  "wrapper": 6,
+  "wrapper_frames": 1,
+  "character": 5,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 5,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 17376
+ },
+ {
+  "id": 184,
+  "resId": null,
+  "name": "水鬼",
+  "file": "npc184.swf",
+  "wrapper": 6,
+  "wrapper_frames": 1,
+  "character": 5,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 5,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 135245
+ },
+ {
+  "id": 185,
+  "resId": null,
+  "name": "八卦镜",
+  "file": "npc185.swf",
+  "wrapper": 26,
+  "wrapper_frames": 1,
+  "character": 25,
+  "character_frames": 22,
+  "children": [
+   {
+    "id": 25,
+    "frames": 22,
+    "class": ""
+   }
+  ],
+  "size": 79874
+ },
+ {
+  "id": 186,
+  "resId": null,
+  "name": "喷子",
+  "file": "npc186.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 15781
+ },
+ {
+  "id": 187,
+  "resId": "185",
+  "name": "八卦镜",
+  "file": "npc185.swf",
+  "wrapper": 26,
+  "wrapper_frames": 1,
+  "character": 25,
+  "character_frames": 22,
+  "children": [
+   {
+    "id": 25,
+    "frames": 22,
+    "class": ""
+   }
+  ],
+  "size": 79874
+ },
+ {
+  "id": 188,
+  "resId": null,
+  "name": "梦魇",
+  "file": "npc188.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 148764
+ },
+ {
+  "id": 189,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "wrapper": 38,
+  "wrapper_frames": 1,
+  "character": 37,
+  "character_frames": 51,
+  "children": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": ""
+   }
+  ],
+  "size": 114500
+ },
+ {
+  "id": 190,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "wrapper": 38,
+  "wrapper_frames": 1,
+  "character": 37,
+  "character_frames": 51,
+  "children": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": ""
+   }
+  ],
+  "size": 114500
+ },
+ {
+  "id": 191,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "wrapper": 46,
+  "wrapper_frames": 1,
+  "character": 45,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 45,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 34044
+ },
+ {
+  "id": 192,
+  "resId": null,
+  "name": "饭桶",
+  "file": "npc192.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 18977
+ },
+ {
+  "id": 212,
+  "resId": null,
+  "name": "鸦雀",
+  "file": "npc212.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 43403
+ },
+ {
+  "id": 217,
+  "resId": null,
+  "name": "雷阵雨",
+  "file": "npc217.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 5631
+ },
+ {
+  "id": 225,
+  "resId": null,
+  "name": "招财猫",
+  "file": "npc225.swf",
+  "wrapper": 2,
+  "wrapper_frames": 1,
+  "character": 1,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 1,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 21677
+ },
+ {
+  "id": 237,
+  "resId": null,
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "wrapper": 46,
+  "wrapper_frames": 1,
+  "character": 45,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 45,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 34044
+ },
+ {
+  "id": 247,
+  "resId": null,
+  "name": "摇滚死歌",
+  "file": "npc247.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 53929
+ },
+ {
+  "id": 248,
+  "resId": null,
+  "name": "辣妹子",
+  "file": "npc248.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 9141
+ },
+ {
+  "id": 259,
+  "resId": null,
+  "name": "荷仙姑",
+  "file": "npc259.swf",
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": [],
+  "size": 50105
+ },
+ {
+  "id": 211,
+  "resId": "21",
+  "name": "丧心病狂",
+  "file": "npc21.swf",
+  "wrapper": 74,
+  "wrapper_frames": 1,
+  "character": 70,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 70,
+    "frames": 24,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 18688,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 227601
+ },
+ {
+  "id": 281,
+  "resId": "28",
+  "name": "零食鼠",
+  "file": "npc28.swf",
+  "wrapper": 111,
+  "wrapper_frames": 1,
+  "character": 110,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 110,
+    "frames": 39,
+    "class": ""
+   }
+  ],
+  "size": 101965
+ },
+ {
+  "id": 691,
+  "resId": "69",
+  "name": "熊孩子2",
+  "file": "npc69.swf",
+  "wrapper": 20,
+  "wrapper_frames": 18,
+  "character": 20,
+  "character_frames": 18,
+  "children": [
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 28891
+ },
+ {
+  "id": 692,
+  "resId": "69",
+  "name": "熊孩子3",
+  "file": "npc69.swf",
+  "wrapper": 20,
+  "wrapper_frames": 18,
+  "character": 20,
+  "character_frames": 18,
+  "children": [
+   {
+    "id": 9,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 11,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 13,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 15,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 17,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 28891
+ },
+ {
+  "id": 1009,
+  "resId": null,
+  "name": "田叔",
+  "file": null,
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": []
+ },
+ {
+  "id": 1004,
+  "resId": "4",
+  "name": "李老师",
+  "file": "npc4.swf",
+  "wrapper": 26,
+  "wrapper_frames": 1,
+  "character": 25,
+  "character_frames": 86,
+  "children": [
+   {
+    "id": 22,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 25,
+    "frames": 86,
+    "class": ""
+   }
+  ],
+  "size": 45266
+ },
+ {
+  "id": 1009,
+  "resId": "9",
+  "name": "田叔",
+  "file": "npc9.swf",
+  "wrapper": 80,
+  "wrapper_frames": 5,
+  "character": 80,
+  "character_frames": 5,
+  "children": [
+   {
+    "id": 49,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 49,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 51,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 53,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 55,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 56,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 58,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 59,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 61,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 63,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 68,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 70,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 75,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 77,
+    "frames": 2,
+    "class": ""
+   },
+   {
+    "id": 78,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 79,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 70,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 71,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 73,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 75,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 76,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 78,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 79,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 65,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 67,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 68,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 50258
+ },
+ {
+  "id": 1016,
+  "resId": "16",
+  "name": "乞丐",
+  "file": "npc16.swf",
+  "wrapper": 9,
+  "wrapper_frames": 1,
+  "character": 8,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 38327
+ },
+ {
+  "id": 1018,
+  "resId": "18",
+  "name": "香奈儿",
+  "file": "npc18.swf",
+  "wrapper": 77,
+  "wrapper_frames": 1,
+  "character": 74,
+  "character_frames": 30,
+  "children": [
+   {
+    "id": 74,
+    "frames": 30,
+    "class": ""
+   },
+   {
+    "id": 76,
+    "frames": 25,
+    "class": ""
+   },
+   {
+    "id": 76,
+    "frames": 25,
+    "class": ""
+   },
+   {
+    "id": 19456,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 19456,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 63049
+ },
+ {
+  "id": 1028,
+  "resId": "28",
+  "name": "零食鼠",
+  "file": "npc28.swf",
+  "wrapper": 111,
+  "wrapper_frames": 1,
+  "character": 110,
+  "character_frames": 39,
+  "children": [
+   {
+    "id": 110,
+    "frames": 39,
+    "class": ""
+   }
+  ],
+  "size": 101965
+ },
+ {
+  "id": 1048,
+  "resId": "48",
+  "name": "柳老师",
+  "file": "npc48.swf",
+  "wrapper": 30,
+  "wrapper_frames": 1,
+  "character": 29,
+  "character_frames": 1,
+  "children": [
+   {
+    "id": 29,
+    "frames": 1,
+    "class": ""
+   }
+  ],
+  "size": 61215
+ },
+ {
+  "id": 1053,
+  "resId": "53",
+  "name": "少林",
+  "file": "npc53.swf",
+  "wrapper": 15,
+  "wrapper_frames": 21,
+  "character": 15,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 51799
+ },
+ {
+  "id": 10531,
+  "resId": "53",
+  "name": "少林",
+  "file": "npc53.swf",
+  "wrapper": 15,
+  "wrapper_frames": 21,
+  "character": 15,
+  "character_frames": 21,
+  "children": [
+   {
+    "id": 2,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 4,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 6,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 8,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 10,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 12,
+    "frames": 0,
+    "class": ""
+   },
+   {
+    "id": 14,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 51799
+ },
+ {
+  "id": 1056,
+  "resId": "56",
+  "name": "天天",
+  "file": "npc56.swf",
+  "wrapper": 2,
+  "wrapper_frames": 1,
+  "character": 1,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 1,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 25518
+ },
+ {
+  "id": 1127,
+  "resId": "127",
+  "name": "阿骨打",
+  "file": "npc127.swf",
+  "wrapper": 26,
+  "wrapper_frames": 1,
+  "character": 25,
+  "character_frames": 61,
+  "children": [
+   {
+    "id": 25,
+    "frames": 61,
+    "class": ""
+   }
+  ],
+  "size": 181373
+ },
+ {
+  "id": 2222,
+  "resId": null,
+  "name": "主角 x 主角",
+  "file": null,
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": []
+ },
+ {
+  "id": 10000,
+  "resId": "15",
+  "name": "李老师",
+  "file": "npc15.swf",
+  "wrapper": 162,
+  "wrapper_frames": 1,
+  "character": 161,
+  "character_frames": 86,
+  "children": [
+   {
+    "id": 158,
+    "frames": 1,
+    "class": ""
+   },
+   {
+    "id": 161,
+    "frames": 86,
+    "class": ""
+   }
+  ],
+  "size": 90471
+ },
+ {
+  "id": 10001,
+  "resId": "61",
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "wrapper": 18,
+  "wrapper_frames": 1,
+  "character": 17,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 17,
+    "frames": 24,
+    "class": ""
+   }
+  ],
+  "size": 113119
+ },
+ {
+  "id": 10002,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "wrapper": 46,
+  "wrapper_frames": 1,
+  "character": 45,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 45,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 34044
+ },
+ {
+  "id": 10003,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "wrapper": 46,
+  "wrapper_frames": 1,
+  "character": 45,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 45,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 34044
+ },
+ {
+  "id": 10004,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "wrapper": 46,
+  "wrapper_frames": 1,
+  "character": 45,
+  "character_frames": 0,
+  "children": [
+   {
+    "id": 45,
+    "frames": 0,
+    "class": ""
+   }
+  ],
+  "size": 34044
+ },
+ {
+  "id": 10005,
+  "resId": "61",
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "wrapper": 18,
+  "wrapper_frames": 1,
+  "character": 17,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 17,
+    "frames": 24,
+    "class": ""
+   }
+  ],
+  "size": 113119
+ },
+ {
+  "id": 10006,
+  "resId": "61",
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "wrapper": 18,
+  "wrapper_frames": 1,
+  "character": 17,
+  "character_frames": 24,
+  "children": [
+   {
+    "id": 17,
+    "frames": 24,
+    "class": ""
+   }
+  ],
+  "size": 113119
+ },
+ {
+  "id": 10103,
+  "resId": null,
+  "name": "土豪",
+  "file": null,
+  "wrapper": null,
+  "wrapper_frames": 0,
+  "character": null,
+  "character_frames": 0,
+  "children": []
+ }
+]
