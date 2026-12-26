@@ -1,0 +1,3925 @@
+[
+ {
+  "file": "npc2.swf",
+  "npcs": [
+   [
+    2,
+    "主角",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 62,
+  "animated": [
+   {
+    "id": 9,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_19"
+   },
+   {
+    "id": 15,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_18"
+   },
+   {
+    "id": 26,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_9"
+   },
+   {
+    "id": 35,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_15"
+   },
+   {
+    "id": 37,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_14"
+   },
+   {
+    "id": 44,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_12"
+   },
+   {
+    "id": 51,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_11"
+   },
+   {
+    "id": 52,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_10"
+   },
+   {
+    "id": 57,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_13"
+   },
+   {
+    "id": 64,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_2"
+   },
+   {
+    "id": 69,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_16"
+   },
+   {
+    "id": 70,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_1"
+   },
+   {
+    "id": 73,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_8"
+   },
+   {
+    "id": 76,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_3"
+   },
+   {
+    "id": 81,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_7"
+   },
+   {
+    "id": 84,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_5"
+   },
+   {
+    "id": 87,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_17"
+   },
+   {
+    "id": 93,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_4"
+   },
+   {
+    "id": 98,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_6"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 9,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_19"
+   },
+   {
+    "id": 15,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_18"
+   },
+   {
+    "id": 26,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_9"
+   },
+   {
+    "id": 35,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_15"
+   },
+   {
+    "id": 37,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_14"
+   },
+   {
+    "id": 44,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_12"
+   },
+   {
+    "id": 51,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_11"
+   },
+   {
+    "id": 52,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_10"
+   },
+   {
+    "id": 57,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_13"
+   },
+   {
+    "id": 64,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_2"
+   },
+   {
+    "id": 69,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_16"
+   },
+   {
+    "id": 70,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_1"
+   },
+   {
+    "id": 73,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_8"
+   },
+   {
+    "id": 76,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_3"
+   },
+   {
+    "id": 81,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_7"
+   },
+   {
+    "id": 84,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_5"
+   },
+   {
+    "id": 87,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_17"
+   },
+   {
+    "id": 93,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_4"
+   },
+   {
+    "id": 98,
+    "frames": 2,
+    "class": "mmo.npc.NpcIcon2_6"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc10.swf",
+  "npcs": [
+   [
+    10,
+    "石头",
+    168,
+    30
+   ],
+   [
+    23,
+    "石头",
+    168,
+    30
+   ],
+   [
+    76,
+    "石头",
+    168,
+    30
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 99,
+  "animated": [
+   {
+    "id": 23,
+    "frames": 89,
+    "class": null
+   },
+   {
+    "id": 51,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 55,
+    "frames": 56,
+    "class": null
+   },
+   {
+    "id": 59,
+    "frames": 55,
+    "class": null
+   },
+   {
+    "id": 63,
+    "frames": 60,
+    "class": null
+   },
+   {
+    "id": 67,
+    "frames": 56,
+    "class": null
+   },
+   {
+    "id": 68,
+    "frames": 139,
+    "class": null
+   },
+   {
+    "id": 69,
+    "frames": 84,
+    "class": null
+   },
+   {
+    "id": 70,
+    "frames": 67,
+    "class": null
+   },
+   {
+    "id": 71,
+    "frames": 153,
+    "class": null
+   },
+   {
+    "id": 72,
+    "frames": 186,
+    "class": "npc10_fla.Timeline_80"
+   },
+   {
+    "id": 73,
+    "frames": 61,
+    "class": null
+   },
+   {
+    "id": 110,
+    "frames": 8,
+    "class": null
+   },
+   {
+    "id": 111,
+    "frames": 30,
+    "class": null
+   },
+   {
+    "id": 123,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 124,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 168,
+    "frames": 30,
+    "class": "npc10_fla.Timeline_11"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 23,
+    "frames": 89,
+    "class": null
+   },
+   {
+    "id": 51,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 55,
+    "frames": 56,
+    "class": null
+   },
+   {
+    "id": 59,
+    "frames": 55,
+    "class": null
+   },
+   {
+    "id": 63,
+    "frames": 60,
+    "class": null
+   },
+   {
+    "id": 67,
+    "frames": 56,
+    "class": null
+   },
+   {
+    "id": 68,
+    "frames": 139,
+    "class": null
+   },
+   {
+    "id": 69,
+    "frames": 84,
+    "class": null
+   },
+   {
+    "id": 70,
+    "frames": 67,
+    "class": null
+   },
+   {
+    "id": 71,
+    "frames": 153,
+    "class": null
+   },
+   {
+    "id": 72,
+    "frames": 186,
+    "class": "npc10_fla.Timeline_80"
+   },
+   {
+    "id": 73,
+    "frames": 61,
+    "class": null
+   },
+   {
+    "id": 110,
+    "frames": 8,
+    "class": null
+   },
+   {
+    "id": 111,
+    "frames": 30,
+    "class": null
+   },
+   {
+    "id": 123,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 124,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 168,
+    "frames": 30,
+    "class": "npc10_fla.Timeline_11"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc29.swf",
+  "npcs": [
+   [
+    29,
+    "小悠",
+    89,
+    131
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 54,
+  "animated": [
+   {
+    "id": 42,
+    "frames": 86,
+    "class": null
+   },
+   {
+    "id": 57,
+    "frames": 30,
+    "class": null
+   },
+   {
+    "id": 66,
+    "frames": 15,
+    "class": null
+   },
+   {
+    "id": 79,
+    "frames": 45,
+    "class": null
+   },
+   {
+    "id": 89,
+    "frames": 131,
+    "class": null
+   },
+   {
+    "id": 133,
+    "frames": 116,
+    "class": null
+   },
+   {
+    "id": 136,
+    "frames": 17,
+    "class": null
+   },
+   {
+    "id": 139,
+    "frames": 131,
+    "class": null
+   },
+   {
+    "id": 148,
+    "frames": 30,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 42,
+    "frames": 86,
+    "class": null
+   },
+   {
+    "id": 57,
+    "frames": 30,
+    "class": null
+   },
+   {
+    "id": 66,
+    "frames": 15,
+    "class": null
+   },
+   {
+    "id": 79,
+    "frames": 45,
+    "class": null
+   },
+   {
+    "id": 89,
+    "frames": 131,
+    "class": null
+   },
+   {
+    "id": 133,
+    "frames": 116,
+    "class": null
+   },
+   {
+    "id": 136,
+    "frames": 17,
+    "class": null
+   },
+   {
+    "id": 139,
+    "frames": 131,
+    "class": null
+   },
+   {
+    "id": 148,
+    "frames": 30,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc18.swf",
+  "npcs": [
+   [
+    18,
+    "香奈儿",
+    74,
+    30
+   ],
+   [
+    1018,
+    "香奈儿",
+    74,
+    30
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 55,
+  "animated": [
+   {
+    "id": 50,
+    "frames": 30,
+    "class": "npc18_fla.Timeline_42"
+   },
+   {
+    "id": 61,
+    "frames": 10,
+    "class": null
+   },
+   {
+    "id": 62,
+    "frames": 20,
+    "class": null
+   },
+   {
+    "id": 74,
+    "frames": 30,
+    "class": null
+   },
+   {
+    "id": 76,
+    "frames": 25,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 50,
+    "frames": 30,
+    "class": "npc18_fla.Timeline_42"
+   },
+   {
+    "id": 61,
+    "frames": 10,
+    "class": null
+   },
+   {
+    "id": 62,
+    "frames": 20,
+    "class": null
+   },
+   {
+    "id": 74,
+    "frames": 30,
+    "class": null
+   },
+   {
+    "id": 76,
+    "frames": 25,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc28.swf",
+  "npcs": [
+   [
+    28,
+    "零食鼠",
+    110,
+    39
+   ],
+   [
+    281,
+    "零食鼠",
+    110,
+    39
+   ],
+   [
+    1028,
+    "零食鼠",
+    110,
+    39
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 54,
+  "animated": [
+   {
+    "id": 12,
+    "frames": 97,
+    "class": null
+   },
+   {
+    "id": 28,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 36,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 55,
+    "frames": 24,
+    "class": null
+   },
+   {
+    "id": 109,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 110,
+    "frames": 39,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 12,
+    "frames": 97,
+    "class": null
+   },
+   {
+    "id": 28,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 36,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 55,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "water_39": [
+   {
+    "id": 109,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 110,
+    "frames": 39,
+    "class": null
+   }
+  ]
+ },
+ {
+  "file": "npc9.swf",
+  "npcs": [
+   [
+    9,
+    "田叔",
+    80,
+    5
+   ],
+   [
+    68,
+    "田叔",
+    80,
+    5
+   ],
+   [
+    1009,
+    "田叔",
+    80,
+    5
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 48,
+  "animated": [
+   {
+    "id": 37,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 46,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 77,
+    "frames": 2,
+    "class": null
+   },
+   {
+    "id": 80,
+    "frames": 5,
+    "class": "mmo.npc.Npc9_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 37,
+    "frames": 4,
+    "class": null
+   },
+   {
+    "id": 46,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 77,
+    "frames": 2,
+    "class": null
+   },
+   {
+    "id": 80,
+    "frames": 5,
+    "class": "mmo.npc.Npc9_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc48.swf",
+  "npcs": [
+   [
+    48,
+    "柳老师",
+    29,
+    1
+   ],
+   [
+    1048,
+    "柳老师",
+    29,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 14,
+  "animated": [
+   {
+    "id": 15,
+    "frames": 36,
+    "class": null
+   },
+   {
+    "id": 25,
+    "frames": 8371,
+    "class": null
+   },
+   {
+    "id": 26,
+    "frames": 381,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 15,
+    "frames": 36,
+    "class": null
+   },
+   {
+    "id": 25,
+    "frames": 8371,
+    "class": null
+   },
+   {
+    "id": 26,
+    "frames": 381,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc51.swf",
+  "npcs": [
+   [
+    51,
+    "小谷",
+    68,
+    45
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 14,
+  "animated": [
+   {
+    "id": 39,
+    "frames": 90,
+    "class": null
+   },
+   {
+    "id": 53,
+    "frames": 53,
+    "class": null
+   },
+   {
+    "id": 68,
+    "frames": 45,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 39,
+    "frames": 90,
+    "class": null
+   },
+   {
+    "id": 53,
+    "frames": 53,
+    "class": null
+   },
+   {
+    "id": 68,
+    "frames": 45,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc24.swf",
+  "npcs": [
+   [
+    24,
+    "两个女生",
+    83,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 46,
+  "animated": [
+   {
+    "id": 8,
+    "frames": 53,
+    "class": null
+   },
+   {
+    "id": 74,
+    "frames": 6,
+    "class": null
+   },
+   {
+    "id": 82,
+    "frames": 6,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 8,
+    "frames": 53,
+    "class": null
+   },
+   {
+    "id": 74,
+    "frames": 6,
+    "class": null
+   },
+   {
+    "id": 82,
+    "frames": 6,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc78.swf",
+  "npcs": [
+   [
+    78,
+    "财神小爷",
+    18,
+    25
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 11,
+  "animated": [
+   {
+    "id": 15,
+    "frames": 10,
+    "class": null
+   },
+   {
+    "id": 16,
+    "frames": 20,
+    "class": null
+   },
+   {
+    "id": 18,
+    "frames": 25,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 15,
+    "frames": 10,
+    "class": null
+   },
+   {
+    "id": 16,
+    "frames": 20,
+    "class": null
+   },
+   {
+    "id": 18,
+    "frames": 25,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc25.swf",
+  "npcs": [
+   [
+    25,
+    "柳老师",
+    18,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 13,
+  "animated": [
+   {
+    "id": 14,
+    "frames": 8371,
+    "class": null
+   },
+   {
+    "id": 15,
+    "frames": 381,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 14,
+    "frames": 8371,
+    "class": null
+   },
+   {
+    "id": 15,
+    "frames": 381,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc8.swf",
+  "npcs": [
+   [
+    8,
+    "一菲姐姐",
+    90,
+    80
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 17,
+  "animated": [
+   {
+    "id": 37,
+    "frames": 147,
+    "class": null
+   },
+   {
+    "id": 90,
+    "frames": 80,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 37,
+    "frames": 147,
+    "class": null
+   },
+   {
+    "id": 90,
+    "frames": 80,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc22.swf",
+  "npcs": [
+   [
+    22,
+    "家具店长",
+    1,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 48,
+  "animated": [
+   {
+    "id": 84,
+    "frames": 10,
+    "class": null
+   },
+   {
+    "id": 87,
+    "frames": 140,
+    "class": "mmo.npc.Npc22_2"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 84,
+    "frames": 10,
+    "class": null
+   },
+   {
+    "id": 87,
+    "frames": 140,
+    "class": "mmo.npc.Npc22_2"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc15.swf",
+  "npcs": [
+   [
+    4,
+    "李老师",
+    161,
+    86
+   ],
+   [
+    15,
+    "李老师",
+    161,
+    86
+   ],
+   [
+    10000,
+    "李老师",
+    161,
+    86
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 85,
+  "animated": [
+   {
+    "id": 68,
+    "frames": 40,
+    "class": "mmo.npc.Npc15_4"
+   },
+   {
+    "id": 121,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 161,
+    "frames": 86,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 68,
+    "frames": 40,
+    "class": "mmo.npc.Npc15_4"
+   },
+   {
+    "id": 161,
+    "frames": 86,
+    "class": null
+   }
+  ],
+  "water_39": [
+   {
+    "id": 121,
+    "frames": 39,
+    "class": null
+   }
+  ]
+ },
+ {
+  "file": "npc237.swf",
+  "npcs": [
+   [
+    191,
+    "巴迪龙",
+    45,
+    0
+   ],
+   [
+    237,
+    "巴迪龙",
+    45,
+    0
+   ],
+   [
+    10002,
+    "巴迪龙",
+    45,
+    0
+   ],
+   [
+    10003,
+    "巴迪龙",
+    45,
+    0
+   ],
+   [
+    10004,
+    "巴迪龙",
+    45,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 28,
+  "animated": [
+   {
+    "id": 20,
+    "frames": 19,
+    "class": null
+   },
+   {
+    "id": 42,
+    "frames": 74,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 20,
+    "frames": 19,
+    "class": null
+   },
+   {
+    "id": 42,
+    "frames": 74,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc34.swf",
+  "npcs": [
+   [
+    34,
+    "黑衣人",
+    26,
+    62
+   ],
+   [
+    36,
+    "黑衣人",
+    26,
+    62
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 16,
+  "animated": [
+   {
+    "id": 24,
+    "frames": 62,
+    "class": null
+   },
+   {
+    "id": 26,
+    "frames": 62,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 24,
+    "frames": 62,
+    "class": null
+   },
+   {
+    "id": 26,
+    "frames": 62,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc6.swf",
+  "npcs": [
+   [
+    6,
+    "丢三",
+    30,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 25,
+  "animated": [
+   {
+    "id": 17,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 25,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 17,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 25,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc7.swf",
+  "npcs": [
+   [
+    7,
+    "落四",
+    29,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 27,
+  "animated": [
+   {
+    "id": 16,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 24,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 16,
+    "frames": 12,
+    "class": null
+   },
+   {
+    "id": 24,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc55.swf",
+  "npcs": [
+   [
+    55,
+    "牛头",
+    18,
+    12
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [
+   {
+    "id": 18,
+    "frames": 12,
+    "class": "mmo.npc.Npc55_1"
+   },
+   {
+    "id": 25,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 18,
+    "frames": 12,
+    "class": "mmo.npc.Npc55_1"
+   },
+   {
+    "id": 25,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc4.swf",
+  "npcs": [
+   [
+    1004,
+    "李老师",
+    25,
+    86
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 15,
+  "animated": [
+   {
+    "id": 25,
+    "frames": 86,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 25,
+    "frames": 86,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc3.swf",
+  "npcs": [
+   [
+    3,
+    "同学1",
+    72,
+    85
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 30,
+  "animated": [
+   {
+    "id": 72,
+    "frames": 85,
+    "class": "mmo.npc.Npc3_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 72,
+    "frames": 85,
+    "class": "mmo.npc.Npc3_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc127.swf",
+  "npcs": [
+   [
+    127,
+    "阿骨打",
+    25,
+    61
+   ],
+   [
+    1127,
+    "阿骨打",
+    25,
+    61
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 7,
+  "animated": [
+   {
+    "id": 25,
+    "frames": 61,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 25,
+    "frames": 61,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc83.swf",
+  "npcs": [
+   [
+    83,
+    "九命喵",
+    37,
+    51
+   ],
+   [
+    173,
+    "九命喵",
+    37,
+    51
+   ],
+   [
+    174,
+    "九命喵",
+    37,
+    51
+   ],
+   [
+    175,
+    "九命喵",
+    37,
+    51
+   ],
+   [
+    189,
+    "九命喵",
+    37,
+    51
+   ],
+   [
+    190,
+    "九命喵",
+    37,
+    51
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 31,
+  "animated": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 37,
+    "frames": 51,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc46.swf",
+  "npcs": [
+   [
+    46,
+    "小谷",
+    36,
+    39
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 26,
+  "animated": [
+   {
+    "id": 23,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 35,
+    "frames": 49,
+    "class": null
+   },
+   {
+    "id": 36,
+    "frames": 39,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 35,
+    "frames": 49,
+    "class": null
+   }
+  ],
+  "water_39": [
+   {
+    "id": 23,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 36,
+    "frames": 39,
+    "class": null
+   }
+  ]
+ },
+ {
+  "file": "npc100.swf",
+  "npcs": [
+   [
+    39,
+    "出尘道长",
+    36,
+    40
+   ],
+   [
+    100,
+    "老道士",
+    36,
+    40
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 21,
+  "animated": [
+   {
+    "id": 36,
+    "frames": 40,
+    "class": "mmo.npc.Npc100_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 36,
+    "frames": 40,
+    "class": "mmo.npc.Npc100_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc11.swf",
+  "npcs": [
+   [
+    11,
+    "杯具",
+    99,
+    36
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 38,
+  "animated": [
+   {
+    "id": 71,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 99,
+    "frames": 36,
+    "class": "mmo.npc.Npc11_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 99,
+    "frames": 36,
+    "class": "mmo.npc.Npc11_1"
+   }
+  ],
+  "water_39": [
+   {
+    "id": 71,
+    "frames": 39,
+    "class": null
+   }
+  ]
+ },
+ {
+  "file": "npc44.swf",
+  "npcs": [
+   [
+    44,
+    "小天使",
+    30,
+    33
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [
+   {
+    "id": 30,
+    "frames": 33,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 30,
+    "frames": 33,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc75.swf",
+  "npcs": [
+   [
+    75,
+    "鸟不归",
+    28,
+    30
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [
+   {
+    "id": 28,
+    "frames": 30,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 28,
+    "frames": 30,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc98.swf",
+  "npcs": [
+   [
+    98,
+    "热血",
+    23,
+    30
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [
+   {
+    "id": 23,
+    "frames": 30,
+    "class": "mmo.npc.Npc98_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 23,
+    "frames": 30,
+    "class": "mmo.npc.Npc98_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc102.swf",
+  "npcs": [
+   [
+    102,
+    "暴食蛤蟆",
+    24,
+    30
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [
+   {
+    "id": 24,
+    "frames": 30,
+    "class": "mmo.npc.Npc102_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 24,
+    "frames": 30,
+    "class": "mmo.npc.Npc102_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc60.swf",
+  "npcs": [
+   [
+    60,
+    "龟丞相",
+    25,
+    27
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [
+   {
+    "id": 25,
+    "frames": 27,
+    "class": "mmo.npc.Npc60_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 25,
+    "frames": 27,
+    "class": "mmo.npc.Npc60_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc161.swf",
+  "npcs": [
+   [
+    161,
+    "灵狐",
+    37,
+    27
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 11,
+  "animated": [
+   {
+    "id": 37,
+    "frames": 27,
+    "class": "mmo.npc.Npc161_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 37,
+    "frames": 27,
+    "class": "mmo.npc.Npc161_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc21.swf",
+  "npcs": [
+   [
+    21,
+    "丧心病狂",
+    70,
+    24
+   ],
+   [
+    211,
+    "丧心病狂",
+    70,
+    24
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 33,
+  "animated": [
+   {
+    "id": 53,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 70,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 70,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "water_39": [
+   {
+    "id": 53,
+    "frames": 39,
+    "class": null
+   }
+  ]
+ },
+ {
+  "file": "npc35.swf",
+  "npcs": [
+   [
+    35,
+    "妖气",
+    39,
+    24
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 14,
+  "animated": [
+   {
+    "id": 39,
+    "frames": 24,
+    "class": "mmo.npc.Npc35_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 39,
+    "frames": 24,
+    "class": "mmo.npc.Npc35_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc42.swf",
+  "npcs": [
+   [
+    42,
+    "倒地的老奶奶",
+    31,
+    24
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 29,
+  "animated": [
+   {
+    "id": 31,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 31,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc61.swf",
+  "npcs": [
+   [
+    61,
+    "七星龙",
+    17,
+    24
+   ],
+   [
+    10001,
+    "七星龙",
+    17,
+    24
+   ],
+   [
+    10005,
+    "七星龙",
+    17,
+    24
+   ],
+   [
+    10006,
+    "七星龙",
+    17,
+    24
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 99,
+  "animated": [
+   {
+    "id": 17,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 17,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc77.swf",
+  "npcs": [
+   [
+    77,
+    "潘萌萌",
+    25,
+    24
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [
+   {
+    "id": 25,
+    "frames": 24,
+    "class": "mmo.npc.Npc77_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 25,
+    "frames": 24,
+    "class": "mmo.npc.Npc77_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc94.swf",
+  "npcs": [
+   [
+    94,
+    "济公",
+    19,
+    24
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [
+   {
+    "id": 19,
+    "frames": 24,
+    "class": "mmo.npc.Npc94_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 19,
+    "frames": 24,
+    "class": "mmo.npc.Npc94_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc136.swf",
+  "npcs": [
+   [
+    136,
+    "大尸兄",
+    24,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [
+   {
+    "id": 23,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 23,
+    "frames": 24,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc185.swf",
+  "npcs": [
+   [
+    185,
+    "八卦镜",
+    25,
+    22
+   ],
+   [
+    187,
+    "八卦镜",
+    25,
+    22
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 11,
+  "animated": [
+   {
+    "id": 25,
+    "frames": 22,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 25,
+    "frames": 22,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc5.swf",
+  "npcs": [
+   [
+    5,
+    "衰鬼",
+    50,
+    21
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 15,
+  "animated": [
+   {
+    "id": 50,
+    "frames": 21,
+    "class": "mmo.npc.Npc5_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 50,
+    "frames": 21,
+    "class": "mmo.npc.Npc5_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc14.swf",
+  "npcs": [
+   [
+    14,
+    "唐死歌",
+    74,
+    21
+   ],
+   [
+    95,
+    "唐死歌",
+    74,
+    21
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 30,
+  "animated": [
+   {
+    "id": 56,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 74,
+    "frames": 21,
+    "class": "mmo.npc.Npc14_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 74,
+    "frames": 21,
+    "class": "mmo.npc.Npc14_1"
+   }
+  ],
+  "water_39": [
+   {
+    "id": 56,
+    "frames": 39,
+    "class": null
+   }
+  ]
+ },
+ {
+  "file": "npc19.swf",
+  "npcs": [
+   [
+    19,
+    "黑王",
+    45,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [
+   {
+    "id": 27,
+    "frames": 39,
+    "class": null
+   },
+   {
+    "id": 44,
+    "frames": 21,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 44,
+    "frames": 21,
+    "class": null
+   }
+  ],
+  "water_39": [
+   {
+    "id": 27,
+    "frames": 39,
+    "class": null
+   }
+  ]
+ },
+ {
+  "file": "npc30.swf",
+  "npcs": [
+   [
+    30,
+    "酒鬼",
+    34,
+    21
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 11,
+  "animated": [
+   {
+    "id": 34,
+    "frames": 21,
+    "class": "mmo.npc.Npc30_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 34,
+    "frames": 21,
+    "class": "mmo.npc.Npc30_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc50.swf",
+  "npcs": [
+   [
+    50,
+    "第二只少林",
+    15,
+    21
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [
+   {
+    "id": 15,
+    "frames": 21,
+    "class": "mmo.npc.Npc50_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 15,
+    "frames": 21,
+    "class": "mmo.npc.Npc50_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc53.swf",
+  "npcs": [
+   [
+    53,
+    "少林",
+    15,
+    21
+   ],
+   [
+    67,
+    "少林",
+    15,
+    21
+   ],
+   [
+    1053,
+    "少林",
+    15,
+    21
+   ],
+   [
+    10531,
+    "少林",
+    15,
+    21
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [
+   {
+    "id": 15,
+    "frames": 21,
+    "class": "mmo.npc.Npc53_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 15,
+    "frames": 21,
+    "class": "mmo.npc.Npc53_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc72.swf",
+  "npcs": [
+   [
+    72,
+    "懒鬼",
+    23,
+    21
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [
+   {
+    "id": 23,
+    "frames": 21,
+    "class": "mmo.npc.Npc72_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 23,
+    "frames": 21,
+    "class": "mmo.npc.Npc72_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc162.swf",
+  "npcs": [
+   [
+    162,
+    "雨童",
+    23,
+    21
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [
+   {
+    "id": 23,
+    "frames": 21,
+    "class": "mmo.npc.Npc162_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 23,
+    "frames": 21,
+    "class": "mmo.npc.Npc162_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc163.swf",
+  "npcs": [
+   [
+    163,
+    "雷神",
+    30,
+    20
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 8,
+  "animated": [
+   {
+    "id": 30,
+    "frames": 20,
+    "class": "mmo.npc.Npc163_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 30,
+    "frames": 20,
+    "class": "mmo.npc.Npc163_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc13.swf",
+  "npcs": [
+   [
+    13,
+    "门神",
+    16,
+    18
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 7,
+  "animated": [
+   {
+    "id": 16,
+    "frames": 18,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 16,
+    "frames": 18,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc27.swf",
+  "npcs": [
+   [
+    27,
+    "老战神",
+    13,
+    18
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 10,
+  "animated": [
+   {
+    "id": 13,
+    "frames": 18,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 13,
+    "frames": 18,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc41.swf",
+  "npcs": [
+   [
+    41,
+    "门神",
+    16,
+    18
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [
+   {
+    "id": 16,
+    "frames": 18,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 16,
+    "frames": 18,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc69.swf",
+  "npcs": [
+   [
+    69,
+    "熊孩子",
+    20,
+    18
+   ],
+   [
+    691,
+    "熊孩子2",
+    20,
+    18
+   ],
+   [
+    692,
+    "熊孩子3",
+    20,
+    18
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [
+   {
+    "id": 20,
+    "frames": 18,
+    "class": "mmo.npc.Npc69_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 20,
+    "frames": 18,
+    "class": "mmo.npc.Npc69_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc54.swf",
+  "npcs": [
+   [
+    54,
+    "马面",
+    13,
+    15
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [
+   {
+    "id": 13,
+    "frames": 15,
+    "class": "mmo.npc.Npc54_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 13,
+    "frames": 15,
+    "class": "mmo.npc.Npc54_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc80.swf",
+  "npcs": [
+   [
+    80,
+    "笑天犬",
+    22,
+    15
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 7,
+  "animated": [
+   {
+    "id": 22,
+    "frames": 15,
+    "class": "mmo.npc.Npc80_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 22,
+    "frames": 15,
+    "class": "mmo.npc.Npc80_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc125.swf",
+  "npcs": [
+   [
+    125,
+    "大佬·笑天犬",
+    14,
+    15
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [
+   {
+    "id": 14,
+    "frames": 15,
+    "class": "mmo.npc.Npc125_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 14,
+    "frames": 15,
+    "class": "mmo.npc.Npc125_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc182.swf",
+  "npcs": [
+   [
+    182,
+    "牛头+马面",
+    23,
+    15
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [
+   {
+    "id": 23,
+    "frames": 15,
+    "class": "mmo.npc.Npc182_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 23,
+    "frames": 15,
+    "class": "mmo.npc.Npc182_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc1.swf",
+  "npcs": [
+   [
+    1,
+    "囧囧",
+    11,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 42,
+  "animated": [
+   {
+    "id": 10,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 10,
+    "frames": 12,
+    "class": null
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc65.swf",
+  "npcs": [
+   [
+    65,
+    "虾兵、蟹将",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [
+   {
+    "id": 12,
+    "frames": 10,
+    "class": "mmo.npc.NpcIcon65_2"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 12,
+    "frames": 10,
+    "class": "mmo.npc.NpcIcon65_2"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc79.swf",
+  "npcs": [
+   [
+    79,
+    "搬砖强",
+    16,
+    8
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 11,
+  "animated": [
+   {
+    "id": 16,
+    "frames": 8,
+    "class": "mmo.npc.Npc79_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 16,
+    "frames": 8,
+    "class": "mmo.npc.Npc79_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc17.swf",
+  "npcs": [
+   [
+    17,
+    "小杰",
+    40,
+    4
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 26,
+  "animated": [
+   {
+    "id": 40,
+    "frames": 4,
+    "class": "mmo.npc.Npc17_1"
+   }
+  ],
+  "idle_candidates": [
+   {
+    "id": 40,
+    "frames": 4,
+    "class": "mmo.npc.Npc17_1"
+   }
+  ],
+  "water_39": []
+ },
+ {
+  "file": "npc12.swf",
+  "npcs": [
+   [
+    12,
+    "丧心病狂",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc16.swf",
+  "npcs": [
+   [
+    16,
+    "乞丐",
+    8,
+    0
+   ],
+   [
+    1016,
+    "乞丐",
+    8,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc20.swf",
+  "npcs": [
+   [
+    20,
+    "智商啄鸡",
+    54,
+    39
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 15,
+  "animated": [
+   {
+    "id": 54,
+    "frames": 39,
+    "class": "mmo.npc.Npc20_1"
+   }
+  ],
+  "idle_candidates": [],
+  "water_39": [
+   {
+    "id": 54,
+    "frames": 39,
+    "class": "mmo.npc.Npc20_1"
+   }
+  ]
+ },
+ {
+  "file": "npc26.swf",
+  "npcs": [
+   [
+    26,
+    "电视迷",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc31.swf",
+  "npcs": [
+   [
+    31,
+    "猫老大",
+    null,
+    0
+   ],
+   [
+    32,
+    "猫老大一",
+    null,
+    0
+   ],
+   [
+    33,
+    "猫老大二",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 16,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc37.swf",
+  "npcs": [
+   [
+    37,
+    "土地小爷",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc38.swf",
+  "npcs": [
+   [
+    38,
+    "聂小倩",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc40.swf",
+  "npcs": [
+   [
+    40,
+    "铁拳少林",
+    null,
+    0
+   ],
+   [
+    73,
+    "铁拳少林",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc43.swf",
+  "npcs": [
+   [
+    43,
+    "慢慢神龟",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc45.swf",
+  "npcs": [
+   [
+    45,
+    "丑鬼",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc47.swf",
+  "npcs": [
+   [
+    47,
+    "瞌睡枕头",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 10,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc49.swf",
+  "npcs": [
+   [
+    49,
+    "唐小妖",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc52.swf",
+  "npcs": [
+   [
+    52,
+    "2狼神",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 8,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc56.swf",
+  "npcs": [
+   [
+    56,
+    "天天",
+    1,
+    0
+   ],
+   [
+    1056,
+    "天天",
+    1,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 7,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc57.swf",
+  "npcs": [
+   [
+    57,
+    "铁公鸡",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 8,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc58.swf",
+  "npcs": [
+   [
+    58,
+    "老司机",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc59.swf",
+  "npcs": [
+   [
+    59,
+    "飞毛腿",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc62.swf",
+  "npcs": [
+   [
+    62,
+    "走神",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 11,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc63.swf",
+  "npcs": [
+   [
+    63,
+    "虾兵",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc64.swf",
+  "npcs": [
+   [
+    64,
+    "蟹将",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc66.swf",
+  "npcs": [
+   [
+    66,
+    "战神助教",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc70.swf",
+  "npcs": [
+   [
+    70,
+    "神秘妖怪",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc71.swf",
+  "npcs": [
+   [
+    71,
+    "机器人•零",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc74.swf",
+  "npcs": [
+   [
+    74,
+    "垃圾桶",
+    2,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 1,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc81.swf",
+  "npcs": [
+   [
+    81,
+    "时尚小倩",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc82.swf",
+  "npcs": [
+   [
+    82,
+    "智商啄鸡",
+    34,
+    39
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [
+   {
+    "id": 34,
+    "frames": 39,
+    "class": "mmo.npc.Npc82_1"
+   }
+  ],
+  "idle_candidates": [],
+  "water_39": [
+   {
+    "id": 34,
+    "frames": 39,
+    "class": "mmo.npc.Npc82_1"
+   }
+  ]
+ },
+ {
+  "file": "npc84.swf",
+  "npcs": [
+   [
+    84,
+    "购物狂",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc85.swf",
+  "npcs": [
+   [
+    85,
+    "洗具",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc86.swf",
+  "npcs": [
+   [
+    86,
+    "杯洗具",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc90.swf",
+  "npcs": [
+   [
+    90,
+    "宅男",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 7,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc92.swf",
+  "npcs": [
+   [
+    92,
+    "八卦小妖",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 1,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc97.swf",
+  "npcs": [
+   [
+    97,
+    "铃子",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc99.swf",
+  "npcs": [
+   [
+    99,
+    "热血山大王",
+    29,
+    39
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 7,
+  "animated": [
+   {
+    "id": 29,
+    "frames": 39,
+    "class": "mmo.npc.Npc99_1"
+   }
+  ],
+  "idle_candidates": [],
+  "water_39": [
+   {
+    "id": 29,
+    "frames": 39,
+    "class": "mmo.npc.Npc99_1"
+   }
+  ]
+ },
+ {
+  "file": "npc101.swf",
+  "npcs": [
+   [
+    101,
+    "路霸",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 1,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc103.swf",
+  "npcs": [
+   [
+    103,
+    "土豪",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc104.swf",
+  "npcs": [
+   [
+    104,
+    "谎话精",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc105.swf",
+  "npcs": [
+   [
+    105,
+    "黑影",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc106.swf",
+  "npcs": [
+   [
+    106,
+    "雷神",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc107.swf",
+  "npcs": [
+   [
+    107,
+    "超级路霸",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc108.swf",
+  "npcs": [
+   [
+    108,
+    "60分万岁鸡",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc109.swf",
+  "npcs": [
+   [
+    109,
+    "辣鲛",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc110.swf",
+  "npcs": [
+   [
+    110,
+    "火锅英雄",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc111.swf",
+  "npcs": [
+   [
+    111,
+    "红灯冲冲牛",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc126.swf",
+  "npcs": [
+   [
+    126,
+    "太二仙人",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 7,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc131.swf",
+  "npcs": [
+   [
+    131,
+    "山大王",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 11,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc135.swf",
+  "npcs": [
+   [
+    135,
+    "小花仙",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc144.swf",
+  "npcs": [
+   [
+    144,
+    "错字笔",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc145.swf",
+  "npcs": [
+   [
+    145,
+    "吃瓜群众",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc151.swf",
+  "npcs": [
+   [
+    151,
+    "粉丝",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc152.swf",
+  "npcs": [
+   [
+    152,
+    "巨星牛魔",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc157.swf",
+  "npcs": [
+   [
+    157,
+    "大力士",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc164.swf",
+  "npcs": [
+   [
+    164,
+    "方象",
+    34,
+    39
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [
+   {
+    "id": 34,
+    "frames": 39,
+    "class": "mmo.npc.Npc164_1"
+   }
+  ],
+  "idle_candidates": [],
+  "water_39": [
+   {
+    "id": 34,
+    "frames": 39,
+    "class": "mmo.npc.Npc164_1"
+   }
+  ]
+ },
+ {
+  "file": "npc165.swf",
+  "npcs": [
+   [
+    165,
+    "河伯",
+    10,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 8,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc166.swf",
+  "npcs": [
+   [
+    166,
+    "吼",
+    12,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc167.swf",
+  "npcs": [
+   [
+    167,
+    "冤死鬼",
+    9,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 8,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc176.swf",
+  "npcs": [
+   [
+    176,
+    "伯爵六世",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc177.swf",
+  "npcs": [
+   [
+    177,
+    "诗仙",
+    2,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc178.swf",
+  "npcs": [
+   [
+    178,
+    "地头蛇",
+    2,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc179.swf",
+  "npcs": [
+   [
+    179,
+    "汽车怪",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc180.swf",
+  "npcs": [
+   [
+    180,
+    "冠军飞毛腿",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc181.swf",
+  "npcs": [
+   [
+    181,
+    "暴走大大",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 1,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc183.swf",
+  "npcs": [
+   [
+    183,
+    "牛头马面",
+    5,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc184.swf",
+  "npcs": [
+   [
+    184,
+    "水鬼",
+    5,
+    1
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 4,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc186.swf",
+  "npcs": [
+   [
+    186,
+    "喷子",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 6,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc188.swf",
+  "npcs": [
+   [
+    188,
+    "梦魇",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc192.swf",
+  "npcs": [
+   [
+    192,
+    "饭桶",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 3,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc212.swf",
+  "npcs": [
+   [
+    212,
+    "鸦雀",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 5,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc217.swf",
+  "npcs": [
+   [
+    217,
+    "雷阵雨",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 1,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc225.swf",
+  "npcs": [
+   [
+    225,
+    "招财猫",
+    1,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 2,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc247.swf",
+  "npcs": [
+   [
+    247,
+    "摇滚死歌",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 9,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc248.swf",
+  "npcs": [
+   [
+    248,
+    "辣妹子",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 1,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ },
+ {
+  "file": "npc259.swf",
+  "npcs": [
+   [
+    259,
+    "荷仙姑",
+    null,
+    0
+   ]
+  ],
+  "main_frames": 1,
+  "sprites": 15,
+  "animated": [],
+  "idle_candidates": [],
+  "water_39": []
+ }
+]

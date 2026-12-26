@@ -1,0 +1,1568 @@
+[
+ {
+  "id": 1,
+  "resId": null,
+  "name": "囧囧",
+  "file": "npc1.swf",
+  "frames": 12,
+  "sprite": 10,
+  "size": 91146
+ },
+ {
+  "id": 2,
+  "resId": null,
+  "name": "主角",
+  "file": "npc2.swf",
+  "frames": 2,
+  "sprite": 9,
+  "size": 960321
+ },
+ {
+  "id": 3,
+  "resId": null,
+  "name": "同学1",
+  "file": "npc3.swf",
+  "frames": 85,
+  "sprite": 72,
+  "size": 39858
+ },
+ {
+  "id": 4,
+  "resId": "15",
+  "name": "李老师",
+  "file": "npc15.swf",
+  "frames": 86,
+  "sprite": 161,
+  "size": 90471
+ },
+ {
+  "id": 5,
+  "resId": null,
+  "name": "衰鬼",
+  "file": "npc5.swf",
+  "frames": 21,
+  "sprite": 50,
+  "size": 32286
+ },
+ {
+  "id": 6,
+  "resId": null,
+  "name": "丢三",
+  "file": "npc6.swf",
+  "frames": 12,
+  "sprite": 17,
+  "size": 131277
+ },
+ {
+  "id": 7,
+  "resId": null,
+  "name": "落四",
+  "file": "npc7.swf",
+  "frames": 12,
+  "sprite": 16,
+  "size": 130579
+ },
+ {
+  "id": 8,
+  "resId": null,
+  "name": "一菲姐姐",
+  "file": "npc8.swf",
+  "frames": 147,
+  "sprite": 37,
+  "size": 148728
+ },
+ {
+  "id": 9,
+  "resId": null,
+  "name": "田叔",
+  "file": "npc9.swf",
+  "frames": 12,
+  "sprite": 46,
+  "size": 50258
+ },
+ {
+  "id": 10,
+  "resId": null,
+  "name": "石头",
+  "file": "npc10.swf",
+  "frames": 186,
+  "sprite": 72,
+  "size": 91335
+ },
+ {
+  "id": 11,
+  "resId": null,
+  "name": "杯具",
+  "file": "npc11.swf",
+  "frames": 39,
+  "sprite": 71,
+  "size": 139627
+ },
+ {
+  "id": 12,
+  "resId": null,
+  "name": "丧心病狂",
+  "file": "npc12.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 44379
+ },
+ {
+  "id": 13,
+  "resId": null,
+  "name": "门神",
+  "file": "npc13.swf",
+  "frames": 18,
+  "sprite": 16,
+  "size": 101160
+ },
+ {
+  "id": 14,
+  "resId": null,
+  "name": "唐死歌",
+  "file": "npc14.swf",
+  "frames": 39,
+  "sprite": 56,
+  "size": 134176
+ },
+ {
+  "id": 15,
+  "resId": null,
+  "name": "李老师",
+  "file": "npc15.swf",
+  "frames": 86,
+  "sprite": 161,
+  "size": 90471
+ },
+ {
+  "id": 16,
+  "resId": null,
+  "name": "乞丐",
+  "file": "npc16.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 38327
+ },
+ {
+  "id": 17,
+  "resId": null,
+  "name": "小杰",
+  "file": "npc17.swf",
+  "frames": 4,
+  "sprite": 40,
+  "size": 33445
+ },
+ {
+  "id": 18,
+  "resId": null,
+  "name": "香奈儿",
+  "file": "npc18.swf",
+  "frames": 30,
+  "sprite": 50,
+  "size": 63049
+ },
+ {
+  "id": 19,
+  "resId": null,
+  "name": "黑王",
+  "file": "npc19.swf",
+  "frames": 39,
+  "sprite": 27,
+  "size": 393062
+ },
+ {
+  "id": 20,
+  "resId": null,
+  "name": "智商啄鸡",
+  "file": "npc20.swf",
+  "frames": 39,
+  "sprite": 54,
+  "size": 89941
+ },
+ {
+  "id": 21,
+  "resId": null,
+  "name": "丧心病狂",
+  "file": "npc21.swf",
+  "frames": 39,
+  "sprite": 53,
+  "size": 227601
+ },
+ {
+  "id": 22,
+  "resId": null,
+  "name": "家具店长",
+  "file": "npc22.swf",
+  "frames": 140,
+  "sprite": 87,
+  "size": 77146
+ },
+ {
+  "id": 23,
+  "resId": "10",
+  "name": "石头",
+  "file": "npc10.swf",
+  "frames": 186,
+  "sprite": 72,
+  "size": 91335
+ },
+ {
+  "id": 24,
+  "resId": null,
+  "name": "两个女生",
+  "file": "npc24.swf",
+  "frames": 53,
+  "sprite": 8,
+  "size": 60217
+ },
+ {
+  "id": 25,
+  "resId": null,
+  "name": "柳老师",
+  "file": "npc25.swf",
+  "frames": 8371,
+  "sprite": 14,
+  "size": 44744
+ },
+ {
+  "id": 26,
+  "resId": null,
+  "name": "电视迷",
+  "file": "npc26.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 18661
+ },
+ {
+  "id": 27,
+  "resId": null,
+  "name": "老战神",
+  "file": "npc27.swf",
+  "frames": 18,
+  "sprite": 13,
+  "size": 99965
+ },
+ {
+  "id": 28,
+  "resId": null,
+  "name": "零食鼠",
+  "file": "npc28.swf",
+  "frames": 97,
+  "sprite": 12,
+  "size": 101965
+ },
+ {
+  "id": 29,
+  "resId": null,
+  "name": "小悠",
+  "file": "npc29.swf",
+  "frames": 131,
+  "sprite": 89,
+  "size": 65283
+ },
+ {
+  "id": 30,
+  "resId": null,
+  "name": "酒鬼",
+  "file": "npc30.swf",
+  "frames": 21,
+  "sprite": 34,
+  "size": 56650
+ },
+ {
+  "id": 31,
+  "resId": null,
+  "name": "猫老大",
+  "file": "npc31.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 55682
+ },
+ {
+  "id": 32,
+  "resId": "31",
+  "name": "猫老大一",
+  "file": "npc31.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 55682
+ },
+ {
+  "id": 33,
+  "resId": "31",
+  "name": "猫老大二",
+  "file": "npc31.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 55682
+ },
+ {
+  "id": 34,
+  "resId": null,
+  "name": "黑衣人",
+  "file": "npc34.swf",
+  "frames": 62,
+  "sprite": 24,
+  "size": 21969
+ },
+ {
+  "id": 35,
+  "resId": null,
+  "name": "妖气",
+  "file": "npc35.swf",
+  "frames": 24,
+  "sprite": 39,
+  "size": 39626
+ },
+ {
+  "id": 36,
+  "resId": "34",
+  "name": "黑衣人",
+  "file": "npc34.swf",
+  "frames": 62,
+  "sprite": 24,
+  "size": 21969
+ },
+ {
+  "id": 37,
+  "resId": null,
+  "name": "土地小爷",
+  "file": "npc37.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 20933
+ },
+ {
+  "id": 38,
+  "resId": null,
+  "name": "聂小倩",
+  "file": "npc38.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 43943
+ },
+ {
+  "id": 39,
+  "resId": "100",
+  "name": "出尘道长",
+  "file": "npc100.swf",
+  "frames": 40,
+  "sprite": 36,
+  "size": 54660
+ },
+ {
+  "id": 40,
+  "resId": null,
+  "name": "铁拳少林",
+  "file": "npc40.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 22567
+ },
+ {
+  "id": 41,
+  "resId": null,
+  "name": "门神",
+  "file": "npc41.swf",
+  "frames": 18,
+  "sprite": 16,
+  "size": 75840
+ },
+ {
+  "id": 42,
+  "resId": null,
+  "name": "倒地的老奶奶",
+  "file": "npc42.swf",
+  "frames": 24,
+  "sprite": 31,
+  "size": 23550
+ },
+ {
+  "id": 43,
+  "resId": null,
+  "name": "慢慢神龟",
+  "file": "npc43.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 20245
+ },
+ {
+  "id": 44,
+  "resId": null,
+  "name": "小天使",
+  "file": "npc44.swf",
+  "frames": 33,
+  "sprite": 30,
+  "size": 82451
+ },
+ {
+  "id": 45,
+  "resId": null,
+  "name": "丑鬼",
+  "file": "npc45.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 20969
+ },
+ {
+  "id": 46,
+  "resId": null,
+  "name": "小谷",
+  "file": "npc46.swf",
+  "frames": 49,
+  "sprite": 35,
+  "size": 54334
+ },
+ {
+  "id": 47,
+  "resId": null,
+  "name": "瞌睡枕头",
+  "file": "npc47.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 44677
+ },
+ {
+  "id": 48,
+  "resId": null,
+  "name": "柳老师",
+  "file": "npc48.swf",
+  "frames": 8371,
+  "sprite": 25,
+  "size": 61215
+ },
+ {
+  "id": 49,
+  "resId": null,
+  "name": "唐小妖",
+  "file": "npc49.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 21384
+ },
+ {
+  "id": 50,
+  "resId": null,
+  "name": "第二只少林",
+  "file": "npc50.swf",
+  "frames": 21,
+  "sprite": 15,
+  "size": 51867
+ },
+ {
+  "id": 51,
+  "resId": null,
+  "name": "小谷",
+  "file": "npc51.swf",
+  "frames": 90,
+  "sprite": 39,
+  "size": 151441
+ },
+ {
+  "id": 52,
+  "resId": null,
+  "name": "2狼神",
+  "file": "npc52.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 42247
+ },
+ {
+  "id": 53,
+  "resId": null,
+  "name": "少林",
+  "file": "npc53.swf",
+  "frames": 21,
+  "sprite": 15,
+  "size": 51799
+ },
+ {
+  "id": 54,
+  "resId": null,
+  "name": "马面",
+  "file": "npc54.swf",
+  "frames": 15,
+  "sprite": 13,
+  "size": 26111
+ },
+ {
+  "id": 55,
+  "resId": null,
+  "name": "牛头",
+  "file": "npc55.swf",
+  "frames": 12,
+  "sprite": 18,
+  "size": 45295
+ },
+ {
+  "id": 56,
+  "resId": null,
+  "name": "天天",
+  "file": "npc56.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 25518
+ },
+ {
+  "id": 57,
+  "resId": null,
+  "name": "铁公鸡",
+  "file": "npc57.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 29686
+ },
+ {
+  "id": 58,
+  "resId": null,
+  "name": "老司机",
+  "file": "npc58.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 15721
+ },
+ {
+  "id": 59,
+  "resId": null,
+  "name": "飞毛腿",
+  "file": "npc59.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 11570
+ },
+ {
+  "id": 60,
+  "resId": null,
+  "name": "龟丞相",
+  "file": "npc60.swf",
+  "frames": 27,
+  "sprite": 25,
+  "size": 178952
+ },
+ {
+  "id": 61,
+  "resId": null,
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "frames": 24,
+  "sprite": 17,
+  "size": 113119
+ },
+ {
+  "id": 62,
+  "resId": null,
+  "name": "走神",
+  "file": "npc62.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 39591
+ },
+ {
+  "id": 63,
+  "resId": null,
+  "name": "虾兵",
+  "file": "npc63.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 49498
+ },
+ {
+  "id": 64,
+  "resId": null,
+  "name": "蟹将",
+  "file": "npc64.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 85981
+ },
+ {
+  "id": 65,
+  "resId": null,
+  "name": "虾兵、蟹将",
+  "file": "npc65.swf",
+  "frames": 10,
+  "sprite": 12,
+  "size": 69941
+ },
+ {
+  "id": 66,
+  "resId": null,
+  "name": "战神助教",
+  "file": "npc66.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 22746
+ },
+ {
+  "id": 67,
+  "resId": "53",
+  "name": "少林",
+  "file": "npc53.swf",
+  "frames": 21,
+  "sprite": 15,
+  "size": 51799
+ },
+ {
+  "id": 68,
+  "resId": "9",
+  "name": "田叔",
+  "file": "npc9.swf",
+  "frames": 12,
+  "sprite": 46,
+  "size": 50258
+ },
+ {
+  "id": 69,
+  "resId": null,
+  "name": "熊孩子",
+  "file": "npc69.swf",
+  "frames": 18,
+  "sprite": 20,
+  "size": 28891
+ },
+ {
+  "id": 70,
+  "resId": null,
+  "name": "神秘妖怪",
+  "file": "npc70.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 13893
+ },
+ {
+  "id": 71,
+  "resId": null,
+  "name": "机器人•零",
+  "file": "npc71.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 51227
+ },
+ {
+  "id": 72,
+  "resId": null,
+  "name": "懒鬼",
+  "file": "npc72.swf",
+  "frames": 21,
+  "sprite": 23,
+  "size": 53039
+ },
+ {
+  "id": 73,
+  "resId": "40",
+  "name": "铁拳少林",
+  "file": "npc40.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 22567
+ },
+ {
+  "id": 74,
+  "resId": null,
+  "name": "垃圾桶",
+  "file": "npc74.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 37496
+ },
+ {
+  "id": 75,
+  "resId": null,
+  "name": "鸟不归",
+  "file": "npc75.swf",
+  "frames": 30,
+  "sprite": 28,
+  "size": 37796
+ },
+ {
+  "id": 76,
+  "resId": "10",
+  "name": "石头",
+  "file": "npc10.swf",
+  "frames": 186,
+  "sprite": 72,
+  "size": 91335
+ },
+ {
+  "id": 77,
+  "resId": null,
+  "name": "潘萌萌",
+  "file": "npc77.swf",
+  "frames": 24,
+  "sprite": 25,
+  "size": 39475
+ },
+ {
+  "id": 78,
+  "resId": null,
+  "name": "财神小爷",
+  "file": "npc78.swf",
+  "frames": 25,
+  "sprite": 18,
+  "size": 37492
+ },
+ {
+  "id": 79,
+  "resId": null,
+  "name": "搬砖强",
+  "file": "npc79.swf",
+  "frames": 8,
+  "sprite": 16,
+  "size": 47676
+ },
+ {
+  "id": 80,
+  "resId": null,
+  "name": "笑天犬",
+  "file": "npc80.swf",
+  "frames": 15,
+  "sprite": 22,
+  "size": 36106
+ },
+ {
+  "id": 81,
+  "resId": null,
+  "name": "时尚小倩",
+  "file": "npc81.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 22851
+ },
+ {
+  "id": 82,
+  "resId": null,
+  "name": "智商啄鸡",
+  "file": "npc82.swf",
+  "frames": 39,
+  "sprite": 34,
+  "size": 58289
+ },
+ {
+  "id": 83,
+  "resId": null,
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "frames": 51,
+  "sprite": 37,
+  "size": 114500
+ },
+ {
+  "id": 84,
+  "resId": null,
+  "name": "购物狂",
+  "file": "npc84.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 33097
+ },
+ {
+  "id": 85,
+  "resId": null,
+  "name": "洗具",
+  "file": "npc85.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 15620
+ },
+ {
+  "id": 86,
+  "resId": null,
+  "name": "杯洗具",
+  "file": "npc86.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 18011
+ },
+ {
+  "id": 90,
+  "resId": null,
+  "name": "宅男",
+  "file": "npc90.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 28616
+ },
+ {
+  "id": 92,
+  "resId": null,
+  "name": "八卦小妖",
+  "file": "npc92.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 66196
+ },
+ {
+  "id": 94,
+  "resId": null,
+  "name": "济公",
+  "file": "npc94.swf",
+  "frames": 24,
+  "sprite": 19,
+  "size": 67559
+ },
+ {
+  "id": 95,
+  "resId": "14",
+  "name": "唐死歌",
+  "file": "npc14.swf",
+  "frames": 39,
+  "sprite": 56,
+  "size": 134176
+ },
+ {
+  "id": 97,
+  "resId": null,
+  "name": "铃子",
+  "file": "npc97.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 22845
+ },
+ {
+  "id": 98,
+  "resId": null,
+  "name": "热血",
+  "file": "npc98.swf",
+  "frames": 30,
+  "sprite": 23,
+  "size": 92575
+ },
+ {
+  "id": 99,
+  "resId": null,
+  "name": "热血山大王",
+  "file": "npc99.swf",
+  "frames": 39,
+  "sprite": 29,
+  "size": 155089
+ },
+ {
+  "id": 100,
+  "resId": null,
+  "name": "老道士",
+  "file": "npc100.swf",
+  "frames": 40,
+  "sprite": 36,
+  "size": 54660
+ },
+ {
+  "id": 101,
+  "resId": null,
+  "name": "路霸",
+  "file": "npc101.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 23952
+ },
+ {
+  "id": 102,
+  "resId": null,
+  "name": "暴食蛤蟆",
+  "file": "npc102.swf",
+  "frames": 30,
+  "sprite": 24,
+  "size": 195341
+ },
+ {
+  "id": 103,
+  "resId": null,
+  "name": "土豪",
+  "file": "npc103.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 29141
+ },
+ {
+  "id": 104,
+  "resId": null,
+  "name": "谎话精",
+  "file": "npc104.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 17435
+ },
+ {
+  "id": 105,
+  "resId": null,
+  "name": "黑影",
+  "file": "npc105.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 11942
+ },
+ {
+  "id": 106,
+  "resId": null,
+  "name": "雷神",
+  "file": "npc106.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 37075
+ },
+ {
+  "id": 107,
+  "resId": null,
+  "name": "超级路霸",
+  "file": "npc107.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 29732
+ },
+ {
+  "id": 108,
+  "resId": null,
+  "name": "60分万岁鸡",
+  "file": "npc108.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 20363
+ },
+ {
+  "id": 109,
+  "resId": null,
+  "name": "辣鲛",
+  "file": "npc109.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 14428
+ },
+ {
+  "id": 110,
+  "resId": null,
+  "name": "火锅英雄",
+  "file": "npc110.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 34348
+ },
+ {
+  "id": 111,
+  "resId": null,
+  "name": "红灯冲冲牛",
+  "file": "npc111.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 23969
+ },
+ {
+  "id": 125,
+  "resId": null,
+  "name": "大佬·笑天犬",
+  "file": "npc125.swf",
+  "frames": 15,
+  "sprite": 14,
+  "size": 35109
+ },
+ {
+  "id": 126,
+  "resId": null,
+  "name": "太二仙人",
+  "file": "npc126.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 35947
+ },
+ {
+  "id": 127,
+  "resId": null,
+  "name": "阿骨打",
+  "file": "npc127.swf",
+  "frames": 61,
+  "sprite": 25,
+  "size": 181373
+ },
+ {
+  "id": 131,
+  "resId": null,
+  "name": "山大王",
+  "file": "npc131.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 55659
+ },
+ {
+  "id": 135,
+  "resId": null,
+  "name": "小花仙",
+  "file": "npc135.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 18710
+ },
+ {
+  "id": 136,
+  "resId": null,
+  "name": "大尸兄",
+  "file": "npc136.swf",
+  "frames": 24,
+  "sprite": 23,
+  "size": 214618
+ },
+ {
+  "id": 144,
+  "resId": null,
+  "name": "错字笔",
+  "file": "npc144.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 21694
+ },
+ {
+  "id": 145,
+  "resId": null,
+  "name": "吃瓜群众",
+  "file": "npc145.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 14826
+ },
+ {
+  "id": 151,
+  "resId": null,
+  "name": "粉丝",
+  "file": "npc151.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 18874
+ },
+ {
+  "id": 152,
+  "resId": null,
+  "name": "巨星牛魔",
+  "file": "npc152.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 47390
+ },
+ {
+  "id": 157,
+  "resId": null,
+  "name": "大力士",
+  "file": "npc157.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 17050
+ },
+ {
+  "id": 161,
+  "resId": null,
+  "name": "灵狐",
+  "file": "npc161.swf",
+  "frames": 27,
+  "sprite": 37,
+  "size": 71608
+ },
+ {
+  "id": 162,
+  "resId": null,
+  "name": "雨童",
+  "file": "npc162.swf",
+  "frames": 21,
+  "sprite": 23,
+  "size": 64850
+ },
+ {
+  "id": 163,
+  "resId": null,
+  "name": "雷神",
+  "file": "npc163.swf",
+  "frames": 20,
+  "sprite": 30,
+  "size": 120781
+ },
+ {
+  "id": 164,
+  "resId": null,
+  "name": "方象",
+  "file": "npc164.swf",
+  "frames": 39,
+  "sprite": 34,
+  "size": 71738
+ },
+ {
+  "id": 165,
+  "resId": null,
+  "name": "河伯",
+  "file": "npc165.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 30060
+ },
+ {
+  "id": 166,
+  "resId": null,
+  "name": "吼",
+  "file": "npc166.swf",
+  "frames": 1,
+  "sprite": 1,
+  "size": 42303
+ },
+ {
+  "id": 167,
+  "resId": null,
+  "name": "冤死鬼",
+  "file": "npc167.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 31754
+ },
+ {
+  "id": 173,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "frames": 51,
+  "sprite": 37,
+  "size": 114500
+ },
+ {
+  "id": 174,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "frames": 51,
+  "sprite": 37,
+  "size": 114500
+ },
+ {
+  "id": 175,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "frames": 51,
+  "sprite": 37,
+  "size": 114500
+ },
+ {
+  "id": 176,
+  "resId": null,
+  "name": "伯爵六世",
+  "file": "npc176.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 23473
+ },
+ {
+  "id": 177,
+  "resId": null,
+  "name": "诗仙",
+  "file": "npc177.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 347431
+ },
+ {
+  "id": 178,
+  "resId": null,
+  "name": "地头蛇",
+  "file": "npc178.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 31511
+ },
+ {
+  "id": 179,
+  "resId": null,
+  "name": "汽车怪",
+  "file": "npc179.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 157483
+ },
+ {
+  "id": 180,
+  "resId": null,
+  "name": "冠军飞毛腿",
+  "file": "npc180.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 18512
+ },
+ {
+  "id": 181,
+  "resId": null,
+  "name": "暴走大大",
+  "file": "npc181.swf",
+  "frames": 1,
+  "sprite": 3,
+  "size": 15749
+ },
+ {
+  "id": 182,
+  "resId": null,
+  "name": "牛头+马面",
+  "file": "npc182.swf",
+  "frames": 15,
+  "sprite": 23,
+  "size": 64439
+ },
+ {
+  "id": 183,
+  "resId": null,
+  "name": "牛头马面",
+  "file": "npc183.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 17376
+ },
+ {
+  "id": 184,
+  "resId": null,
+  "name": "水鬼",
+  "file": "npc184.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 135245
+ },
+ {
+  "id": 185,
+  "resId": null,
+  "name": "八卦镜",
+  "file": "npc185.swf",
+  "frames": 22,
+  "sprite": 25,
+  "size": 79874
+ },
+ {
+  "id": 186,
+  "resId": null,
+  "name": "喷子",
+  "file": "npc186.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 15781
+ },
+ {
+  "id": 187,
+  "resId": "185",
+  "name": "八卦镜",
+  "file": "npc185.swf",
+  "frames": 22,
+  "sprite": 25,
+  "size": 79874
+ },
+ {
+  "id": 188,
+  "resId": null,
+  "name": "梦魇",
+  "file": "npc188.swf",
+  "frames": 1,
+  "sprite": 4,
+  "size": 148764
+ },
+ {
+  "id": 189,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "frames": 51,
+  "sprite": 37,
+  "size": 114500
+ },
+ {
+  "id": 190,
+  "resId": "83",
+  "name": "九命喵",
+  "file": "npc83.swf",
+  "frames": 51,
+  "sprite": 37,
+  "size": 114500
+ },
+ {
+  "id": 191,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "frames": 74,
+  "sprite": 42,
+  "size": 34044
+ },
+ {
+  "id": 192,
+  "resId": null,
+  "name": "饭桶",
+  "file": "npc192.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 18977
+ },
+ {
+  "id": 212,
+  "resId": null,
+  "name": "鸦雀",
+  "file": "npc212.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 43403
+ },
+ {
+  "id": 217,
+  "resId": null,
+  "name": "雷阵雨",
+  "file": "npc217.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 5631
+ },
+ {
+  "id": 225,
+  "resId": null,
+  "name": "招财猫",
+  "file": "npc225.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 21677
+ },
+ {
+  "id": 237,
+  "resId": null,
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "frames": 74,
+  "sprite": 42,
+  "size": 34044
+ },
+ {
+  "id": 247,
+  "resId": null,
+  "name": "摇滚死歌",
+  "file": "npc247.swf",
+  "frames": 1,
+  "sprite": 1,
+  "size": 53929
+ },
+ {
+  "id": 248,
+  "resId": null,
+  "name": "辣妹子",
+  "file": "npc248.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 9141
+ },
+ {
+  "id": 259,
+  "resId": null,
+  "name": "荷仙姑",
+  "file": "npc259.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 50105
+ },
+ {
+  "id": 211,
+  "resId": "21",
+  "name": "丧心病狂",
+  "file": "npc21.swf",
+  "frames": 39,
+  "sprite": 53,
+  "size": 227601
+ },
+ {
+  "id": 281,
+  "resId": "28",
+  "name": "零食鼠",
+  "file": "npc28.swf",
+  "frames": 97,
+  "sprite": 12,
+  "size": 101965
+ },
+ {
+  "id": 691,
+  "resId": "69",
+  "name": "熊孩子2",
+  "file": "npc69.swf",
+  "frames": 18,
+  "sprite": 20,
+  "size": 28891
+ },
+ {
+  "id": 692,
+  "resId": "69",
+  "name": "熊孩子3",
+  "file": "npc69.swf",
+  "frames": 18,
+  "sprite": 20,
+  "size": 28891
+ },
+ {
+  "id": 1009,
+  "resId": null,
+  "name": "田叔",
+  "file": null,
+  "frames": 0,
+  "sprite": 0,
+  "size": 0
+ },
+ {
+  "id": 1004,
+  "resId": "4",
+  "name": "李老师",
+  "file": "npc4.swf",
+  "frames": 86,
+  "sprite": 25,
+  "size": 45266
+ },
+ {
+  "id": 1009,
+  "resId": "9",
+  "name": "田叔",
+  "file": "npc9.swf",
+  "frames": 12,
+  "sprite": 46,
+  "size": 50258
+ },
+ {
+  "id": 1016,
+  "resId": "16",
+  "name": "乞丐",
+  "file": "npc16.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 38327
+ },
+ {
+  "id": 1018,
+  "resId": "18",
+  "name": "香奈儿",
+  "file": "npc18.swf",
+  "frames": 30,
+  "sprite": 50,
+  "size": 63049
+ },
+ {
+  "id": 1028,
+  "resId": "28",
+  "name": "零食鼠",
+  "file": "npc28.swf",
+  "frames": 97,
+  "sprite": 12,
+  "size": 101965
+ },
+ {
+  "id": 1048,
+  "resId": "48",
+  "name": "柳老师",
+  "file": "npc48.swf",
+  "frames": 8371,
+  "sprite": 25,
+  "size": 61215
+ },
+ {
+  "id": 1053,
+  "resId": "53",
+  "name": "少林",
+  "file": "npc53.swf",
+  "frames": 21,
+  "sprite": 15,
+  "size": 51799
+ },
+ {
+  "id": 10531,
+  "resId": "53",
+  "name": "少林",
+  "file": "npc53.swf",
+  "frames": 21,
+  "sprite": 15,
+  "size": 51799
+ },
+ {
+  "id": 1056,
+  "resId": "56",
+  "name": "天天",
+  "file": "npc56.swf",
+  "frames": 1,
+  "sprite": 2,
+  "size": 25518
+ },
+ {
+  "id": 1127,
+  "resId": "127",
+  "name": "阿骨打",
+  "file": "npc127.swf",
+  "frames": 61,
+  "sprite": 25,
+  "size": 181373
+ },
+ {
+  "id": 2222,
+  "resId": null,
+  "name": "主角 x 主角",
+  "file": null,
+  "frames": 0,
+  "sprite": 0,
+  "size": 0
+ },
+ {
+  "id": 10000,
+  "resId": "15",
+  "name": "李老师",
+  "file": "npc15.swf",
+  "frames": 86,
+  "sprite": 161,
+  "size": 90471
+ },
+ {
+  "id": 10001,
+  "resId": "61",
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "frames": 24,
+  "sprite": 17,
+  "size": 113119
+ },
+ {
+  "id": 10002,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "frames": 74,
+  "sprite": 42,
+  "size": 34044
+ },
+ {
+  "id": 10003,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "frames": 74,
+  "sprite": 42,
+  "size": 34044
+ },
+ {
+  "id": 10004,
+  "resId": "237",
+  "name": "巴迪龙",
+  "file": "npc237.swf",
+  "frames": 74,
+  "sprite": 42,
+  "size": 34044
+ },
+ {
+  "id": 10005,
+  "resId": "61",
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "frames": 24,
+  "sprite": 17,
+  "size": 113119
+ },
+ {
+  "id": 10006,
+  "resId": "61",
+  "name": "七星龙",
+  "file": "npc61.swf",
+  "frames": 24,
+  "sprite": 17,
+  "size": 113119
+ },
+ {
+  "id": 10103,
+  "resId": null,
+  "name": "土豪",
+  "file": null,
+  "frames": 0,
+  "sprite": 0,
+  "size": 0
+ }
+]

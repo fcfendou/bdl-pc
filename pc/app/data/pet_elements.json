@@ -1,0 +1,1431 @@
+{
+ "items": {
+  "1": {
+   "id": 1,
+   "name": "小碎片",
+   "type": "碎片",
+   "quality": "未知",
+   "desc": "出售获得20金币"
+  },
+  "2": {
+   "id": 2,
+   "name": "大碎片",
+   "type": "碎片",
+   "quality": "未知",
+   "desc": "出售获得50金币"
+  },
+  "3": {
+   "id": 3,
+   "name": "绿色妖元",
+   "type": "妖元",
+   "quality": "绿色",
+   "desc": "增加240点妖魂经验"
+  },
+  "4": {
+   "id": 4,
+   "name": "蓝色妖元",
+   "type": "妖元",
+   "quality": "蓝色",
+   "desc": "增加480点妖魂经验"
+  },
+  "5": {
+   "id": 5,
+   "name": "紫色妖元",
+   "type": "妖元",
+   "quality": "紫色",
+   "desc": "增加960点妖魂经验"
+  },
+  "6": {
+   "id": 6,
+   "name": "红色妖元",
+   "type": "妖元",
+   "quality": "橙色",
+   "desc": "增加1920点妖魂经验"
+  },
+  "7": {
+   "id": 7,
+   "name": "金色妖元",
+   "type": "妖元",
+   "quality": "金色",
+   "desc": "增加3840点妖魂经验"
+  },
+  "8": {
+   "id": 8,
+   "name": "蓝色战魂",
+   "type": "战魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪攻击"
+  },
+  "9": {
+   "id": 9,
+   "name": "紫色战魂",
+   "type": "战魂",
+   "quality": "紫色",
+   "desc": "提升妖怪攻击"
+  },
+  "10": {
+   "id": 10,
+   "name": "红色战魂",
+   "type": "战魂",
+   "quality": "橙色",
+   "desc": "提升妖怪攻击"
+  },
+  "11": {
+   "id": 11,
+   "name": "金色战魂",
+   "type": "战魂",
+   "quality": "金色",
+   "desc": "提升妖怪攻击"
+  },
+  "12": {
+   "id": 12,
+   "name": "蓝色守魂",
+   "type": "守魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪防御"
+  },
+  "13": {
+   "id": 13,
+   "name": "紫色守魂",
+   "type": "守魂",
+   "quality": "紫色",
+   "desc": "提升妖怪防御"
+  },
+  "14": {
+   "id": 14,
+   "name": "红色守魂",
+   "type": "守魂",
+   "quality": "橙色",
+   "desc": "提升妖怪防御"
+  },
+  "15": {
+   "id": 15,
+   "name": "金色守魂",
+   "type": "守魂",
+   "quality": "金色",
+   "desc": "提升妖怪防御"
+  },
+  "16": {
+   "id": 16,
+   "name": "蓝色命魂",
+   "type": "命魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪血量"
+  },
+  "17": {
+   "id": 17,
+   "name": "紫色命魂",
+   "type": "命魂",
+   "quality": "紫色",
+   "desc": "提升妖怪血量"
+  },
+  "18": {
+   "id": 18,
+   "name": "红色命魂",
+   "type": "命魂",
+   "quality": "橙色",
+   "desc": "提升妖怪血量"
+  },
+  "19": {
+   "id": 19,
+   "name": "金色命魂",
+   "type": "命魂",
+   "quality": "金色",
+   "desc": "提升妖怪血量"
+  },
+  "24": {
+   "id": 24,
+   "name": "蓝色怒魂",
+   "type": "怒魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪暴击"
+  },
+  "25": {
+   "id": 25,
+   "name": "紫色怒魂",
+   "type": "怒魂",
+   "quality": "紫色",
+   "desc": "提升妖怪暴击"
+  },
+  "26": {
+   "id": 26,
+   "name": "红色怒魂",
+   "type": "怒魂",
+   "quality": "橙色",
+   "desc": "提升妖怪暴击"
+  },
+  "27": {
+   "id": 27,
+   "name": "金色怒魂",
+   "type": "怒魂",
+   "quality": "金色",
+   "desc": "提升妖怪暴击"
+  },
+  "28": {
+   "id": 28,
+   "name": "蓝色瞳魂",
+   "type": "瞳魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪命中"
+  },
+  "29": {
+   "id": 29,
+   "name": "紫色瞳魂",
+   "type": "瞳魂",
+   "quality": "紫色",
+   "desc": "提升妖怪命中"
+  },
+  "30": {
+   "id": 30,
+   "name": "红色瞳魂",
+   "type": "瞳魂",
+   "quality": "橙色",
+   "desc": "提升妖怪命中"
+  },
+  "31": {
+   "id": 31,
+   "name": "金色瞳魂",
+   "type": "瞳魂",
+   "quality": "金色",
+   "desc": "提升妖怪命中"
+  },
+  "32": {
+   "id": 32,
+   "name": "蓝色隐魂",
+   "type": "隐魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪闪避"
+  },
+  "33": {
+   "id": 33,
+   "name": "紫色隐魂",
+   "type": "隐魂",
+   "quality": "紫色",
+   "desc": "提升妖怪闪避"
+  },
+  "34": {
+   "id": 34,
+   "name": "红色隐魂",
+   "type": "隐魂",
+   "quality": "橙色",
+   "desc": "提升妖怪闪避"
+  },
+  "35": {
+   "id": 35,
+   "name": "金色隐魂",
+   "type": "隐魂",
+   "quality": "金色",
+   "desc": "提升妖怪闪避"
+  },
+  "36": {
+   "id": 36,
+   "name": "蓝色噬血之魂",
+   "type": "噬血之魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪攻击吸血"
+  },
+  "37": {
+   "id": 37,
+   "name": "紫色噬血之魂",
+   "type": "噬血之魂",
+   "quality": "紫色",
+   "desc": "提升妖怪攻击吸血"
+  },
+  "38": {
+   "id": 38,
+   "name": "红色噬血之魂",
+   "type": "噬血之魂",
+   "quality": "橙色",
+   "desc": "提升妖怪攻击吸血"
+  },
+  "39": {
+   "id": 39,
+   "name": "金色噬血之魂",
+   "type": "噬血之魂",
+   "quality": "金色",
+   "desc": "提升妖怪攻击吸血"
+  },
+  "40": {
+   "id": 40,
+   "name": "蓝色复苏之魂",
+   "type": "复苏之魂",
+   "quality": "蓝色",
+   "desc": "提升妖怪血量回复"
+  },
+  "41": {
+   "id": 41,
+   "name": "紫色复苏之魂",
+   "type": "复苏之魂",
+   "quality": "紫色",
+   "desc": "提升妖怪血量回复"
+  },
+  "42": {
+   "id": 42,
+   "name": "红色复苏之魂",
+   "type": "复苏之魂",
+   "quality": "橙色",
+   "desc": "提升妖怪血量回复"
+  },
+  "43": {
+   "id": 43,
+   "name": "金色复苏之魂",
+   "type": "复苏之魂",
+   "quality": "金色",
+   "desc": "提升妖怪血量回复"
+  }
+ },
+ "levels": {
+  "8": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "攻击+10"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "攻击+15"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "攻击+25"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "攻击+35"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "攻击+45"
+   }
+  },
+  "9": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "攻击+50"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "攻击+60"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "攻击+70"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "攻击+80"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "攻击+90"
+   }
+  },
+  "10": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "攻击+80"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "攻击+90"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "攻击+100"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "攻击+110"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "攻击+120"
+   }
+  },
+  "11": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "攻击+110"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "攻击+120"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "攻击+130"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "攻击+140"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "攻击+150"
+   }
+  },
+  "12": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "防御+5"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "防御+10"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "防御+15"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "防御+20"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "防御+30"
+   }
+  },
+  "13": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "防御+35"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "防御+40"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "防御+45"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "防御+50"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "防御+60"
+   }
+  },
+  "14": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "防御+55"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "防御+60"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "防御+65"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "防御+70"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "防御+80"
+   }
+  },
+  "15": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "防御+75"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "防御+80"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "防御+85"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "防御+90"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "防御+100"
+   }
+  },
+  "16": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "血量+50"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "血量+75"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "血量+125"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "血量+175"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "血量+225"
+   }
+  },
+  "17": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "血量+250"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "血量+300"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "血量+350"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "血量+400"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "血量+450"
+   }
+  },
+  "18": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "血量+400"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "血量+450"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "血量+500"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "血量+550"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "血量+600"
+   }
+  },
+  "19": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "血量+550"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "血量+600"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "血量+650"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "血量+700"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "血量+750"
+   }
+  },
+  "20": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "速度+5"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "速度+6"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "速度+7"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "速度+8"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "速度+9"
+   }
+  },
+  "21": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "速度+10"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "速度+12"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "速度+14"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "速度+16"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "速度+18"
+   }
+  },
+  "22": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "速度+16"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "速度+18"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "速度+20"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "速度+22"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "速度+24"
+   }
+  },
+  "23": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "速度+22"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "速度+24"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "速度+26"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "速度+28"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "速度+30"
+   }
+  },
+  "24": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "暴击+5%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "暴击+6%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "暴击+7%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "暴击+8%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "暴击+9%"
+   }
+  },
+  "25": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "暴击+8%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "暴击+9%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "暴击+10%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "暴击+11%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "暴击+12%"
+   }
+  },
+  "26": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "暴击+11%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "暴击+12%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "暴击+13%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "暴击+14%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "暴击+15%"
+   }
+  },
+  "27": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "暴击+14%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "暴击+15%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "暴击+16%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "暴击+17%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "暴击+18%"
+   }
+  },
+  "28": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "命中+5%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "命中+6%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "命中+7%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "命中+8%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "命中+9%"
+   }
+  },
+  "29": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "命中+10%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "命中+11%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "命中+12%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "命中+13%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "命中+14%"
+   }
+  },
+  "30": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "命中+13%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "命中+14%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "命中+15%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "命中+16%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "命中+17%"
+   }
+  },
+  "31": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "命中+16%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "命中+17%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "命中+18%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "命中+19%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "命中+20%"
+   }
+  },
+  "32": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "闪避+1%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "闪避+2%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "闪避+3%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "闪避+4%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "闪避+5%"
+   }
+  },
+  "33": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "闪避+4%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "闪避+5%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "闪避+6%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "闪避+7%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "闪避+8%"
+   }
+  },
+  "34": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "闪避+6%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "闪避+7%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "闪避+8%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "闪避+9%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "闪避+10%"
+   }
+  },
+  "35": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "闪避+8%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "闪避+9%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "闪避+10%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "闪避+11%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "闪避+12%"
+   }
+  },
+  "36": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "吸血+1%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "吸血+2%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "吸血+3%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "吸血+4%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "吸血+5%"
+   }
+  },
+  "37": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "吸血+4%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "吸血+6%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "吸血+8%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "吸血+10%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "吸血+12%"
+   }
+  },
+  "38": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "吸血+10%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "吸血+12%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "吸血+14%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "吸血+16%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "吸血+18%"
+   }
+  },
+  "39": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "吸血+16%"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "吸血+18%"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "吸血+20%"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "吸血+22%"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "吸血+25%"
+   }
+  },
+  "40": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 10,
+    "property": "回血+10"
+   },
+   "2": {
+    "level": 2,
+    "exp": 240,
+    "power": 20,
+    "property": "回血+20"
+   },
+   "3": {
+    "level": 3,
+    "exp": 480,
+    "power": 30,
+    "property": "回血+30"
+   },
+   "4": {
+    "level": 4,
+    "exp": 960,
+    "power": 40,
+    "property": "回血+40"
+   },
+   "5": {
+    "level": 5,
+    "exp": 1920,
+    "power": 50,
+    "property": "回血+50"
+   }
+  },
+  "41": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 90,
+    "property": "回血+40"
+   },
+   "2": {
+    "level": 2,
+    "exp": 480,
+    "power": 100,
+    "property": "回血+50"
+   },
+   "3": {
+    "level": 3,
+    "exp": 960,
+    "power": 110,
+    "property": "回血+60"
+   },
+   "4": {
+    "level": 4,
+    "exp": 1920,
+    "power": 120,
+    "property": "回血+70"
+   },
+   "5": {
+    "level": 5,
+    "exp": 3840,
+    "power": 130,
+    "property": "回血+80"
+   }
+  },
+  "42": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 120,
+    "property": "回血+60"
+   },
+   "2": {
+    "level": 2,
+    "exp": 960,
+    "power": 130,
+    "property": "回血+80"
+   },
+   "3": {
+    "level": 3,
+    "exp": 1920,
+    "power": 140,
+    "property": "回血+100"
+   },
+   "4": {
+    "level": 4,
+    "exp": 3840,
+    "power": 160,
+    "property": "回血+120"
+   },
+   "5": {
+    "level": 5,
+    "exp": 7680,
+    "power": 180,
+    "property": "回血+140"
+   }
+  },
+  "43": {
+   "1": {
+    "level": 1,
+    "exp": 0,
+    "power": 160,
+    "property": "回血+120"
+   },
+   "2": {
+    "level": 2,
+    "exp": 1920,
+    "power": 180,
+    "property": "回血+140"
+   },
+   "3": {
+    "level": 3,
+    "exp": 3840,
+    "power": 200,
+    "property": "回血+160"
+   },
+   "4": {
+    "level": 4,
+    "exp": 7680,
+    "power": 220,
+    "property": "回血+180"
+   },
+   "5": {
+    "level": 5,
+    "exp": 15360,
+    "power": 240,
+    "property": "回血+200"
+   }
+  }
+ }
+}
