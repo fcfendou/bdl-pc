@@ -1,0 +1,11 @@
+# build artifacts / temp
+/dist/
+/tools/bdl_payload.zip
+/tools/*.exe
+__pycache__/
+*.pyc
+*.pyo
+.pkg-version
+# runtime user data
+pc/app/data/.data-version
+pc/app/logs/
