@@ -34,7 +34,7 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `妖怪手机-PC单机版.exe` | 单文件完整版（约 264 MiB），首次启动自动解压到 `%LOCALAPPDATA%\MonsterPhonePC\app`，双击即玩 |
+| `MonsterPhone-PC.exe` | 单文件完整版（约 264 MiB，即 `妖怪手机-PC单机版.exe`），首次启动自动解压到 `%LOCALAPPDATA%\MonsterPhonePC\app`，双击即玩 |
 | `MonsterPhone-PC.zip` | 免解压目录版（约 264 MiB，即 `妖怪手机-PC单机版.zip`），解压后双击 `启动妖怪手机.bat` |
 | `SHA256SUMS.txt` | 官方文件 SHA-256 校验值 |
 
