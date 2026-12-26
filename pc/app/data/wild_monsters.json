@@ -1,0 +1,7649 @@
+{
+ "D": {
+  "School": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.425
+    },
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.4071
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.1143
+    },
+    {
+     "race": 57,
+     "name": "D落四",
+     "weight": 0.0536
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "操场外草丛",
+     "point": "0#0#2864#1566",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "操场",
+     "point": "508#292#1891#999",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "篮球场",
+     "point": "1046#994#1394#702",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "游泳池",
+     "point": "36#1248#1906#952",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "钟楼草坪",
+     "point": "1637#1268#1558#709",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.75
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.25
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "体育馆草坪",
+     "point": "2001#508#17885#1053",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "横向校道",
+     "point": "2445#456#2331#1212",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.6
+      },
+      {
+       "race": 82,
+       "fight": "101",
+       "weight": 0.4
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "喷泉广场",
+     "point": "3300#1240#942#557",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.6
+      },
+      {
+       "race": 82,
+       "fight": "101",
+       "weight": 0.4
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "校门路",
+     "point": "1312#1582#2392#981",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.75
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.25
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "校门草坪",
+     "point": "2971#2048#1316#544",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.75
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.25
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "图书馆草坪",
+     "point": "3419#1483#1255#891",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.6
+      },
+      {
+       "race": 82,
+       "fight": "101",
+       "weight": 0.4
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "小卖部",
+     "point": "4556#1385#962#561",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "自行车棚",
+     "point": "4246#1894#1698#697",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.6
+      },
+      {
+       "race": 82,
+       "fight": "101",
+       "weight": 0.4
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "食堂",
+     "point": "5011#1407#1350#853",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "BusinessStreet": {
+   "monsters": [
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 0.5882
+    },
+    {
+     "race": 86,
+     "name": "D电视迷",
+     "weight": 0.4118
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "左上边角",
+     "point": "775#0#708#348",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左片商铺",
+     "point": "0#874#1703#727",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "左马路上",
+     "point": "5#1291#1174#881",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "广场左空地",
+     "point": "738#1092#1288#897",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "喷泉广场",
+     "point": "1497#1249#1054#623",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "舞台左片区",
+     "point": "1172#120#1400#669",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "舞台",
+     "point": "1360#487#1350#710",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "舞台右片区",
+     "point": "2289#412#540#657",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "右上边角",
+     "point": "2162#11#412#296",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "广场右空地",
+     "point": "2028#983#1980#886",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "广场下空地",
+     "point": "1491#1637#1597#694",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "右马路上",
+     "point": "3153#1408#866#685",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "右下区域",
+     "point": "2856#1903#1153#589",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "左马路下",
+     "point": "679#1991#1488#506",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "右马路下",
+     "point": "2172#1996#1156#503",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "左人行道",
+     "point": "509#1848#942#505",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "右人行道",
+     "point": "2891#1875#710#365",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "Park": {
+   "monsters": [
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 0.5
+    },
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 0.5
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "公园西门",
+     "point": "0#1075#2080#1626",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "荷花池周",
+     "point": "390#0#2451#1245",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "荷花池桥",
+     "point": "1837#707#1046#525",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "池塘下路",
+     "point": "1946#1181#1517#1046",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "白马寺路",
+     "point": "1446#1824#1518#564",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "公园广场",
+     "point": "3478#1682#1169#759",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "湖面",
+     "point": "3266#885#1977#866",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "木板桥",
+     "point": "3008#838#1293#794",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "棋桌区",
+     "point": "2797#608#1178#400",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "娱乐设施路",
+     "point": "2749#285#1814#490",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "池塘上路",
+     "point": "4582#522#1139#720",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "右上小径",
+     "point": "5069#312#1488#891",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "池塘右路",
+     "point": "4586#1082#1461#1104",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "公园东门",
+     "point": "4550#2010#1619#675",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolBusStop": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 1.0
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "公交车站",
+     "point": "16#13#1767#966",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolCorridor": {
+   "monsters": [
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.6
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.4
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "学校走廊",
+     "point": "0#0#2227#1119",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.6
+      },
+      {
+       "race": 82,
+       "fight": "101",
+       "weight": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  "Classroom": {
+   "monsters": [
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 0.6
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.4
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "教室",
+     "point": "0#0#1339#656",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "164",
+       "weight": 0.6
+      },
+      {
+       "race": 82,
+       "fight": "101",
+       "weight": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  "FairyMountain": {
+   "monsters": [
+    {
+     "race": 148,
+     "name": "D小人",
+     "weight": 0.5
+    },
+    {
+     "race": 127,
+     "name": "D阿骨打",
+     "weight": 0.5
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "彩虹桥",
+     "point": "1435#315#1048#569",
+     "monsters": [
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "高山路",
+     "point": "499#517#1103#626",
+     "monsters": [
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左上尽头",
+     "point": "180#198#567#571",
+     "monsters": [
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "废屋",
+     "point": "11#854#692#392",
+     "monsters": [
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "封妖塔平台",
+     "point": "452#1239#1486#865",
+     "monsters": [
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "封妖塔石路",
+     "point": "50#1841#812#415",
+     "monsters": [
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "许愿树",
+     "point": "1385#2176#1081#525",
+     "monsters": [
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "中央平台",
+     "point": "676#2196#761#779",
+     "monsters": [
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "纪念碑",
+     "point": "300#2737#1311#698",
+     "monsters": [
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "山脚牌坊",
+     "point": "14#3383#1685#604",
+     "monsters": [
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "DragonPalace": {
+   "monsters": [
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 1.0
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "龙宫",
+     "point": "21#249#2109#933",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "StandbyRoom": {
+   "monsters": [
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 1.0
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "妖怪课堂",
+     "point": "0#0#1610#1115",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "164",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "DiningRoom": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 1.0
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "食堂",
+     "point": "89#328#1429#715",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "TempleFair": {
+   "monsters": [
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 1.0
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "庙会牌坊",
+     "point": "9#1214#2227#779",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "龙王像",
+     "point": "1616#520#769#865",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "北桥",
+     "point": "864#114#1067#589",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "古井",
+     "point": "13#132#1107#820",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "南桥",
+     "point": "58#678#1392#662",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "BuildingSite": {
+   "monsters": [
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 1.0
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "左片区",
+     "point": "13#964#1247#1018",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "200",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "右片区",
+     "point": "1259#744#1215#1239",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "200",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "HotSpring": {
+   "monsters": [
+    {
+     "race": 114,
+     "name": "D丑鬼",
+     "weight": 1.0
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "山脚路",
+     "point": "12#1528#1099#427",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "小径",
+     "point": "991#882#675#806",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "室外温泉",
+     "point": "123#618#1053#468",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "旅馆",
+     "point": "107#1034#1327#594",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "浴池",
+     "point": "1390#723#1099#1033",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 1.0
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "别墅",
+     "point": "636#285#1447#651",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 1.0
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "C": {
+  "School": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.2607
+    },
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.2429
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.0857
+    },
+    {
+     "race": 80,
+     "name": "C笑天犬",
+     "weight": 0.0814
+    },
+    {
+     "race": 112,
+     "name": "C药不能停",
+     "weight": 0.0757
+    },
+    {
+     "race": 59,
+     "name": "C乌鸦嘴",
+     "weight": 0.0686
+    },
+    {
+     "race": 58,
+     "name": "C鼓鼓励",
+     "weight": 0.0543
+    },
+    {
+     "race": 57,
+     "name": "D落四",
+     "weight": 0.0536
+    },
+    {
+     "race": 90,
+     "name": "C宅男",
+     "weight": 0.0486
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.0179
+    },
+    {
+     "race": 85,
+     "name": "C迟到钟",
+     "weight": 0.0107
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "操场外草丛",
+     "point": "0#0#2864#1566",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.62
+      },
+      {
+       "race": 58,
+       "fight": "20",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "操场",
+     "point": "508#292#1891#999",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.62
+      },
+      {
+       "race": 58,
+       "fight": "20",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "篮球场",
+     "point": "1046#994#1394#702",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.62
+      },
+      {
+       "race": 80,
+       "fight": "11",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "游泳池",
+     "point": "36#1248#1906#952",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.62
+      },
+      {
+       "race": 80,
+       "fight": "11",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "钟楼草坪",
+     "point": "1637#1268#1558#709",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.37
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.25
+      },
+      {
+       "race": 80,
+       "fight": "11",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "体育馆草坪",
+     "point": "2001#508#17885#1053",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.62
+      },
+      {
+       "race": 59,
+       "fight": "114",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "横向校道",
+     "point": "2445#456#2331#1212",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.4
+      },
+      {
+       "race": 82,
+       "fight": "102",
+       "weight": 0.3
+      },
+      {
+       "race": 85,
+       "fight": "111",
+       "weight": 0.05
+      },
+      {
+       "race": 51,
+       "fight": "17",
+       "weight": 0.25
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "喷泉广场",
+     "point": "3300#1240#942#557",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.4
+      },
+      {
+       "race": 82,
+       "fight": "102",
+       "weight": 0.3
+      },
+      {
+       "race": 85,
+       "fight": "111",
+       "weight": 0.05
+      },
+      {
+       "race": 59,
+       "fight": "114",
+       "weight": 0.25
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "校门路",
+     "point": "1312#1582#2392#981",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.37
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.25
+      },
+      {
+       "race": 85,
+       "fight": "111",
+       "weight": 0.05
+      },
+      {
+       "race": 59,
+       "fight": "114",
+       "weight": 0.33
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "校门草坪",
+     "point": "2971#2048#1316#544",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.37
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.25
+      },
+      {
+       "race": 112,
+       "fight": "186",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "图书馆草坪",
+     "point": "3419#1483#1255#891",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.4
+      },
+      {
+       "race": 82,
+       "fight": "102",
+       "weight": 0.3
+      },
+      {
+       "race": 112,
+       "fight": "186",
+       "weight": 0.3
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "小卖部",
+     "point": "4556#1385#962#561",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.62
+      },
+      {
+       "race": 112,
+       "fight": "186",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "自行车棚",
+     "point": "4246#1894#1698#697",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.4
+      },
+      {
+       "race": 82,
+       "fight": "102",
+       "weight": 0.3
+      },
+      {
+       "race": 90,
+       "fight": "116",
+       "weight": 0.3
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "食堂",
+     "point": "5011#1407#1350#853",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.62
+      },
+      {
+       "race": 90,
+       "fight": "116",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  "BusinessStreet": {
+   "monsters": [
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 0.3647
+    },
+    {
+     "race": 86,
+     "name": "D电视迷",
+     "weight": 0.2553
+    },
+    {
+     "race": 52,
+     "name": "C花痴牛魔",
+     "weight": 0.0894
+    },
+    {
+     "race": 64,
+     "name": "C脾气大大",
+     "weight": 0.0671
+    },
+    {
+     "race": 77,
+     "name": "C厨神小当家",
+     "weight": 0.0671
+    },
+    {
+     "race": 93,
+     "name": "C酒鬼",
+     "weight": 0.0671
+    },
+    {
+     "race": 84,
+     "name": "C购物狂",
+     "weight": 0.0447
+    },
+    {
+     "race": 154,
+     "name": "C方象",
+     "weight": 0.0447
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "左上边角",
+     "point": "775#0#708#348",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左片商铺",
+     "point": "0#874#1703#727",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "左马路上",
+     "point": "5#1291#1174#881",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 64,
+       "fight": "70",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "广场左空地",
+     "point": "738#1092#1288#897",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.62
+      },
+      {
+       "race": 84,
+       "fight": "64",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "喷泉广场",
+     "point": "1497#1249#1054#623",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.62
+      },
+      {
+       "race": 77,
+       "fight": "51",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "舞台左片区",
+     "point": "1172#120#1400#669",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.62
+      },
+      {
+       "race": 93,
+       "fight": "123",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "舞台",
+     "point": "1360#487#1350#710",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 93,
+       "fight": "123",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "舞台右片区",
+     "point": "2289#412#540#657",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.62
+      },
+      {
+       "race": 93,
+       "fight": "123",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "右上边角",
+     "point": "2162#11#412#296",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 64,
+       "fight": "70",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "广场右空地",
+     "point": "2028#983#1980#886",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 154,
+       "fight": "180",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "广场下空地",
+     "point": "1491#1637#1597#694",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 84,
+       "fight": "64",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "右马路上",
+     "point": "3153#1408#866#685",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 77,
+       "fight": "51",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "右下区域",
+     "point": "2856#1903#1153#589",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.62
+      },
+      {
+       "race": 77,
+       "fight": "51",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "左马路下",
+     "point": "679#1991#1488#506",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 154,
+       "fight": "180",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "右马路下",
+     "point": "2172#1996#1156#503",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.62
+      },
+      {
+       "race": 64,
+       "fight": "70",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "左人行道",
+     "point": "509#1848#942#505",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.62
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "右人行道",
+     "point": "2891#1875#710#365",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.62
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  "Park": {
+   "monsters": [
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 0.31
+    },
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 0.31
+    },
+    {
+     "race": 76,
+     "name": "C雨童",
+     "weight": 0.1086
+    },
+    {
+     "race": 61,
+     "name": "C老战神",
+     "weight": 0.0814
+    },
+    {
+     "race": 66,
+     "name": "C胆小鬼",
+     "weight": 0.0543
+    },
+    {
+     "race": 62,
+     "name": "C慢慢龟",
+     "weight": 0.0543
+    },
+    {
+     "race": 96,
+     "name": "C聂小倩",
+     "weight": 0.0436
+    },
+    {
+     "race": 102,
+     "name": "C土地小爷",
+     "weight": 0.0271
+    },
+    {
+     "race": 53,
+     "name": "C少林",
+     "weight": 0.0107
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "公园西门",
+     "point": "0#1075#2080#1626",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.62
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "荷花池周",
+     "point": "390#0#2451#1245",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.62
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "荷花池桥",
+     "point": "1837#707#1046#525",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.62
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "池塘下路",
+     "point": "1946#1181#1517#1046",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.62
+      },
+      {
+       "race": 61,
+       "fight": "105",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "白马寺路",
+     "point": "1446#1824#1518#564",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.62
+      },
+      {
+       "race": 53,
+       "fight": "40",
+       "weight": 0.15
+      },
+      {
+       "race": 96,
+       "fight": "120",
+       "weight": 0.23
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "公园广场",
+     "point": "3478#1682#1169#759",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.62
+      },
+      {
+       "race": 66,
+       "fight": "47",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "湖面",
+     "point": "3266#885#1977#866",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.62
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "木板桥",
+     "point": "3008#838#1293#794",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.62
+      },
+      {
+       "race": 66,
+       "fight": "47",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "棋桌区",
+     "point": "2797#608#1178#400",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.62
+      },
+      {
+       "race": 61,
+       "fight": "104",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "娱乐设施路",
+     "point": "2749#285#1814#490",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.62
+      },
+      {
+       "race": 61,
+       "fight": "104",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "池塘上路",
+     "point": "4582#522#1139#720",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.62
+      },
+      {
+       "race": 62,
+       "fight": "99",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "右上小径",
+     "point": "5069#312#1488#891",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.62
+      },
+      {
+       "race": 102,
+       "fight": "118",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "池塘右路",
+     "point": "4586#1082#1461#1104",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.62
+      },
+      {
+       "race": 62,
+       "fight": "99",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "公园东门",
+     "point": "4550#2010#1619#675",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.62
+      },
+      {
+       "race": 96,
+       "fight": "120",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolBusStop": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.62
+    },
+    {
+     "race": 140,
+     "name": "C杀马特",
+     "weight": 0.2
+    },
+    {
+     "race": 62,
+     "name": "C慢慢龟",
+     "weight": 0.18
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "公交车站",
+     "point": "16#13#1767#966",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.62
+      },
+      {
+       "race": 140,
+       "fight": "160",
+       "weight": 0.2
+      },
+      {
+       "race": 62,
+       "fight": "127",
+       "weight": 0.18
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolCorridor": {
+   "monsters": [
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.4
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.3
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.15
+    },
+    {
+     "race": 153,
+     "name": "C近视眼镜",
+     "weight": 0.15
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "学校走廊",
+     "point": "0#0#2227#1119",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.4
+      },
+      {
+       "race": 82,
+       "fight": "102",
+       "weight": 0.3
+      },
+      {
+       "race": 51,
+       "fight": "17",
+       "weight": 0.15
+      },
+      {
+       "race": 153,
+       "fight": "182",
+       "weight": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  "Classroom": {
+   "monsters": [
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 0.4
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.3
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.15
+    },
+    {
+     "race": 153,
+     "name": "C近视眼镜",
+     "weight": 0.15
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "教室",
+     "point": "0#0#1339#656",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "164",
+       "weight": 0.4
+      },
+      {
+       "race": 82,
+       "fight": "102",
+       "weight": 0.3
+      },
+      {
+       "race": 51,
+       "fight": "17",
+       "weight": 0.15
+      },
+      {
+       "race": 153,
+       "fight": "182",
+       "weight": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  "FairyMountain": {
+   "monsters": [
+    {
+     "race": 148,
+     "name": "D小人",
+     "weight": 0.31
+    },
+    {
+     "race": 127,
+     "name": "D阿骨打",
+     "weight": 0.31
+    },
+    {
+     "race": 131,
+     "name": "C山大王",
+     "weight": 0.114
+    },
+    {
+     "race": 171,
+     "name": "C谎话精",
+     "weight": 0.114
+    },
+    {
+     "race": 137,
+     "name": "C自恋",
+     "weight": 0.076
+    },
+    {
+     "race": 108,
+     "name": "C60分万岁鸡",
+     "weight": 0.076
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "彩虹桥",
+     "point": "1435#315#1048#569",
+     "monsters": [
+      {
+       "race": 131,
+       "fight": "145",
+       "weight": 0.38
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "高山路",
+     "point": "499#517#1103#626",
+     "monsters": [
+      {
+       "race": 131,
+       "fight": "145",
+       "weight": 0.38
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左上尽头",
+     "point": "180#198#567#571",
+     "monsters": [
+      {
+       "race": 131,
+       "fight": "145",
+       "weight": 0.38
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "废屋",
+     "point": "11#854#692#392",
+     "monsters": [
+      {
+       "race": 137,
+       "fight": "158",
+       "weight": 0.38
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "封妖塔平台",
+     "point": "452#1239#1486#865",
+     "monsters": [
+      {
+       "race": 137,
+       "fight": "158",
+       "weight": 0.38
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "封妖塔石路",
+     "point": "50#1841#812#415",
+     "monsters": [
+      {
+       "race": 171,
+       "fight": "184",
+       "weight": 0.38
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "许愿树",
+     "point": "1385#2176#1081#525",
+     "monsters": [
+      {
+       "race": 171,
+       "fight": "184",
+       "weight": 0.38
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "中央平台",
+     "point": "676#2196#761#779",
+     "monsters": [
+      {
+       "race": 171,
+       "fight": "184",
+       "weight": 0.38
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "纪念碑",
+     "point": "300#2737#1311#698",
+     "monsters": [
+      {
+       "race": 108,
+       "fight": "142",
+       "weight": 0.38
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.62
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "山脚牌坊",
+     "point": "14#3383#1685#604",
+     "monsters": [
+      {
+       "race": 108,
+       "fight": "142",
+       "weight": 0.38
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.62
+      }
+     ]
+    }
+   ]
+  },
+  "DragonPalace": {
+   "monsters": [
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 0.6
+    },
+    {
+     "race": 128,
+     "name": "C虾兵",
+     "weight": 0.2
+    },
+    {
+     "race": 129,
+     "name": "C蟹将",
+     "weight": 0.2
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "龙宫",
+     "point": "21#249#2109#933",
+     "monsters": [
+      {
+       "race": 128,
+       "fight": "167",
+       "weight": 0.2
+      },
+      {
+       "race": 129,
+       "fight": "169",
+       "weight": 0.2
+      },
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  "StandbyRoom": {
+   "monsters": [
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 0.62
+    },
+    {
+     "race": 108,
+     "name": "C60分万岁鸡",
+     "weight": 0.38
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "妖怪课堂",
+     "point": "0#0#1610#1115",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "164",
+       "weight": 0.62
+      },
+      {
+       "race": 108,
+       "fight": "129",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  "DiningRoom": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.62
+    },
+    {
+     "race": 170,
+     "name": "C出汗馒头",
+     "weight": 0.38
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "食堂",
+     "point": "89#328#1429#715",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.62
+      },
+      {
+       "race": 170,
+       "fight": "188",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  "TempleFair": {
+   "monsters": [
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 0.62
+    },
+    {
+     "race": 190,
+     "name": "C粘人怪",
+     "weight": 0.38
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "庙会牌坊",
+     "point": "9#1214#2227#779",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.62
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "龙王像",
+     "point": "1616#520#769#865",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.62
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "北桥",
+     "point": "864#114#1067#589",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.62
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "古井",
+     "point": "13#132#1107#820",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.62
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "南桥",
+     "point": "58#678#1392#662",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.62
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  "BuildingSite": {
+   "monsters": [
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 0.62
+    },
+    {
+     "race": 111,
+     "name": "C红灯冲冲牛",
+     "weight": 0.38
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "左片区",
+     "point": "13#964#1247#1018",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "200",
+       "weight": 0.62
+      },
+      {
+       "race": 111,
+       "fight": "203",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "右片区",
+     "point": "1259#744#1215#1239",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "200",
+       "weight": 0.62
+      },
+      {
+       "race": 111,
+       "fight": "203",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  "HotSpring": {
+   "monsters": [
+    {
+     "race": 114,
+     "name": "D丑鬼",
+     "weight": 0.62
+    },
+    {
+     "race": 145,
+     "name": "C吃瓜群众",
+     "weight": 0.38
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "山脚路",
+     "point": "12#1528#1099#427",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.62
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "小径",
+     "point": "991#882#675#806",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.62
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "室外温泉",
+     "point": "123#618#1053#468",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.62
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "旅馆",
+     "point": "107#1034#1327#594",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.62
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "浴池",
+     "point": "1390#723#1099#1033",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.62
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.38
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "别墅",
+     "point": "636#285#1447#651",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.62
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.38
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "B": {
+  "School": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.2257
+    },
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.2064
+    },
+    {
+     "race": 80,
+     "name": "C笑天犬",
+     "weight": 0.0843
+    },
+    {
+     "race": 59,
+     "name": "C乌鸦嘴",
+     "weight": 0.0771
+    },
+    {
+     "race": 112,
+     "name": "C药不能停",
+     "weight": 0.0771
+    },
+    {
+     "race": 58,
+     "name": "C鼓鼓励",
+     "weight": 0.0586
+    },
+    {
+     "race": 57,
+     "name": "D落四",
+     "weight": 0.0543
+    },
+    {
+     "race": 90,
+     "name": "C宅男",
+     "weight": 0.0514
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.0429
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.0357
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.0357
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.0257
+    },
+    {
+     "race": 63,
+     "name": "B飞毛腿",
+     "weight": 0.0143
+    },
+    {
+     "race": 85,
+     "name": "C迟到钟",
+     "weight": 0.0107
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "操场外草丛",
+     "point": "0#0#2864#1566",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.44
+      },
+      {
+       "race": 63,
+       "fight": "30",
+       "weight": 0.05
+      },
+      {
+       "race": 58,
+       "fight": "20",
+       "weight": 0.41
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "操场",
+     "point": "508#292#1891#999",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.44
+      },
+      {
+       "race": 63,
+       "fight": "30",
+       "weight": 0.05
+      },
+      {
+       "race": 58,
+       "fight": "20",
+       "weight": 0.41
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "篮球场",
+     "point": "1046#994#1394#702",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.1
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.44
+      },
+      {
+       "race": 63,
+       "fight": "30",
+       "weight": 0.05
+      },
+      {
+       "race": 80,
+       "fight": "11",
+       "weight": 0.41
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "游泳池",
+     "point": "36#1248#1906#952",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.1
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.44
+      },
+      {
+       "race": 63,
+       "fight": "30",
+       "weight": 0.05
+      },
+      {
+       "race": 80,
+       "fight": "11",
+       "weight": 0.41
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "钟楼草坪",
+     "point": "1637#1268#1558#709",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.05
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.22
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.05
+      },
+      {
+       "race": 57,
+       "fight": "108",
+       "weight": 0.22
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      },
+      {
+       "race": 80,
+       "fight": "11",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "体育馆草坪",
+     "point": "2001#508#17885#1053",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.1
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.44
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      },
+      {
+       "race": 59,
+       "fight": "114",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "横向校道",
+     "point": "2445#456#2331#1212",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.1
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.24
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      },
+      {
+       "race": 85,
+       "fight": "111",
+       "weight": 0.05
+      },
+      {
+       "race": 51,
+       "fight": "17",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "喷泉广场",
+     "point": "3300#1240#942#557",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.24
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      },
+      {
+       "race": 85,
+       "fight": "111",
+       "weight": 0.05
+      },
+      {
+       "race": 59,
+       "fight": "114",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "校门路",
+     "point": "1312#1582#2392#981",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.05
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.22
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.05
+      },
+      {
+       "race": 57,
+       "fight": "108",
+       "weight": 0.17
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      },
+      {
+       "race": 85,
+       "fight": "111",
+       "weight": 0.05
+      },
+      {
+       "race": 59,
+       "fight": "114",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "校门草坪",
+     "point": "2971#2048#1316#544",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.05
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.22
+      },
+      {
+       "race": 57,
+       "fight": "107",
+       "weight": 0.05
+      },
+      {
+       "race": 57,
+       "fight": "108",
+       "weight": 0.22
+      },
+      {
+       "race": 74,
+       "fight": "28",
+       "weight": 0.1
+      },
+      {
+       "race": 112,
+       "fight": "186",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "图书馆草坪",
+     "point": "3419#1483#1255#891",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.1
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.29
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 74,
+       "fight": "28",
+       "weight": 0.1
+      },
+      {
+       "race": 112,
+       "fight": "186",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "小卖部",
+     "point": "4556#1385#962#561",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "28",
+       "weight": 0.1
+      },
+      {
+       "race": 112,
+       "fight": "186",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "自行车棚",
+     "point": "4246#1894#1698#697",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.29
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 74,
+       "fight": "28",
+       "weight": 0.1
+      },
+      {
+       "race": 90,
+       "fight": "116",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "食堂",
+     "point": "5011#1407#1350#853",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "28",
+       "weight": 0.1
+      },
+      {
+       "race": 90,
+       "fight": "116",
+       "weight": 0.36
+      }
+     ]
+    }
+   ]
+  },
+  "BusinessStreet": {
+   "monsters": [
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 0.3176
+    },
+    {
+     "race": 86,
+     "name": "D电视迷",
+     "weight": 0.2224
+    },
+    {
+     "race": 52,
+     "name": "C花痴牛魔",
+     "weight": 0.0847
+    },
+    {
+     "race": 84,
+     "name": "C购物狂",
+     "weight": 0.0635
+    },
+    {
+     "race": 77,
+     "name": "C厨神小当家",
+     "weight": 0.0635
+    },
+    {
+     "race": 93,
+     "name": "C酒鬼",
+     "weight": 0.0635
+    },
+    {
+     "race": 64,
+     "name": "C脾气大大",
+     "weight": 0.0424
+    },
+    {
+     "race": 154,
+     "name": "C方象",
+     "weight": 0.0424
+    },
+    {
+     "race": 78,
+     "name": "B财神小爷",
+     "weight": 0.0353
+    },
+    {
+     "race": 81,
+     "name": "B猫老大",
+     "weight": 0.0353
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.0294
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "左上边角",
+     "point": "775#0#708#348",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 78,
+       "fight": "8",
+       "weight": 0.1
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左片商铺",
+     "point": "0#874#1703#727",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 78,
+       "fight": "8",
+       "weight": 0.1
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "左马路上",
+     "point": "5#1291#1174#881",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "75",
+       "weight": 0.1
+      },
+      {
+       "race": 64,
+       "fight": "70",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "广场左空地",
+     "point": "738#1092#1288#897",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.1
+      },
+      {
+       "race": 86,
+       "fight": "58",
+       "weight": 0.44
+      },
+      {
+       "race": 78,
+       "fight": "8",
+       "weight": 0.1
+      },
+      {
+       "race": 84,
+       "fight": "64",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "喷泉广场",
+     "point": "1497#1249#1054#623",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.1
+      },
+      {
+       "race": 86,
+       "fight": "58",
+       "weight": 0.44
+      },
+      {
+       "race": 78,
+       "fight": "8",
+       "weight": 0.1
+      },
+      {
+       "race": 77,
+       "fight": "51",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "舞台左片区",
+     "point": "1172#120#1400#669",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.1
+      },
+      {
+       "race": 86,
+       "fight": "58",
+       "weight": 0.44
+      },
+      {
+       "race": 78,
+       "fight": "8",
+       "weight": 0.1
+      },
+      {
+       "race": 93,
+       "fight": "123",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "舞台",
+     "point": "1360#487#1350#710",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 78,
+       "fight": "8",
+       "weight": 0.1
+      },
+      {
+       "race": 93,
+       "fight": "123",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "舞台右片区",
+     "point": "2289#412#540#657",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.1
+      },
+      {
+       "race": 86,
+       "fight": "58",
+       "weight": 0.44
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.1
+      },
+      {
+       "race": 93,
+       "fight": "123",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "右上边角",
+     "point": "2162#11#412#296",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.1
+      },
+      {
+       "race": 84,
+       "fight": "64",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "广场右空地",
+     "point": "2028#983#1980#886",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.1
+      },
+      {
+       "race": 154,
+       "fight": "180",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "广场下空地",
+     "point": "1491#1637#1597#694",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.1
+      },
+      {
+       "race": 84,
+       "fight": "64",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "右马路上",
+     "point": "3153#1408#866#685",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "75",
+       "weight": 0.1
+      },
+      {
+       "race": 77,
+       "fight": "51",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "右下区域",
+     "point": "2856#1903#1153#589",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.1
+      },
+      {
+       "race": 86,
+       "fight": "58",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "75",
+       "weight": 0.1
+      },
+      {
+       "race": 77,
+       "fight": "51",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "左马路下",
+     "point": "679#1991#1488#506",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "75",
+       "weight": 0.1
+      },
+      {
+       "race": 154,
+       "fight": "180",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "右马路下",
+     "point": "2172#1996#1156#503",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "60",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "61",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "75",
+       "weight": 0.1
+      },
+      {
+       "race": 64,
+       "fight": "70",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "左人行道",
+     "point": "509#1848#942#505",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.1
+      },
+      {
+       "race": 86,
+       "fight": "58",
+       "weight": 0.44
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.1
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "右人行道",
+     "point": "2891#1875#710#365",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "57",
+       "weight": 0.1
+      },
+      {
+       "race": 86,
+       "fight": "58",
+       "weight": 0.44
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.1
+      },
+      {
+       "race": 52,
+       "fight": "67",
+       "weight": 0.36
+      }
+     ]
+    }
+   ]
+  },
+  "Park": {
+   "monsters": [
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 0.27
+    },
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 0.2664
+    },
+    {
+     "race": 76,
+     "name": "C雨童",
+     "weight": 0.1064
+    },
+    {
+     "race": 61,
+     "name": "C老战神",
+     "weight": 0.0771
+    },
+    {
+     "race": 66,
+     "name": "C胆小鬼",
+     "weight": 0.0514
+    },
+    {
+     "race": 62,
+     "name": "C慢慢龟",
+     "weight": 0.0514
+    },
+    {
+     "race": 96,
+     "name": "C聂小倩",
+     "weight": 0.0407
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.0357
+    },
+    {
+     "race": 65,
+     "name": "B月老",
+     "weight": 0.0286
+    },
+    {
+     "race": 70,
+     "name": "B冤大头",
+     "weight": 0.0286
+    },
+    {
+     "race": 102,
+     "name": "C土地小爷",
+     "weight": 0.0257
+    },
+    {
+     "race": 53,
+     "name": "C少林",
+     "weight": 0.0107
+    },
+    {
+     "race": 30,
+     "name": "B杯具",
+     "weight": 0.0071
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "公园西门",
+     "point": "0#1075#2080#1626",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.1
+      },
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.44
+      },
+      {
+       "race": 65,
+       "fight": "77",
+       "weight": 0.1
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "荷花池周",
+     "point": "390#0#2451#1245",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "38",
+       "weight": 0.44
+      },
+      {
+       "race": 65,
+       "fight": "77",
+       "weight": 0.1
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "荷花池桥",
+     "point": "1837#707#1046#525",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "38",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "53",
+       "weight": 0.1
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "池塘下路",
+     "point": "1946#1181#1517#1046",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.1
+      },
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.44
+      },
+      {
+       "race": 65,
+       "fight": "77",
+       "weight": 0.1
+      },
+      {
+       "race": 61,
+       "fight": "105",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "白马寺路",
+     "point": "1446#1824#1518#564",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "38",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "53",
+       "weight": 0.1
+      },
+      {
+       "race": 96,
+       "fight": "120",
+       "weight": 0.21
+      },
+      {
+       "race": 53,
+       "fight": "41",
+       "weight": 0.15
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "公园广场",
+     "point": "3478#1682#1169#759",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "38",
+       "weight": 0.44
+      },
+      {
+       "race": 65,
+       "fight": "77",
+       "weight": 0.1
+      },
+      {
+       "race": 66,
+       "fight": "47",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "湖面",
+     "point": "3266#885#1977#866",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.49
+      },
+      {
+       "race": 30,
+       "fight": "174",
+       "weight": 0.1
+      },
+      {
+       "race": 76,
+       "fight": "49",
+       "weight": 0.41
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "木板桥",
+     "point": "3008#838#1293#794",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "38",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "53",
+       "weight": 0.1
+      },
+      {
+       "race": 66,
+       "fight": "47",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "棋桌区",
+     "point": "2797#608#1178#400",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.1
+      },
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "53",
+       "weight": 0.1
+      },
+      {
+       "race": 61,
+       "fight": "105",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "娱乐设施路",
+     "point": "2749#285#1814#490",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "38",
+       "weight": 0.44
+      },
+      {
+       "race": 70,
+       "fight": "79",
+       "weight": 0.1
+      },
+      {
+       "race": 61,
+       "fight": "105",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "池塘上路",
+     "point": "4582#522#1139#720",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.1
+      },
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.44
+      },
+      {
+       "race": 70,
+       "fight": "79",
+       "weight": 0.1
+      },
+      {
+       "race": 62,
+       "fight": "99",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "右上小径",
+     "point": "5069#312#1488#891",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "37",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "38",
+       "weight": 0.44
+      },
+      {
+       "race": 74,
+       "fight": "53",
+       "weight": 0.1
+      },
+      {
+       "race": 102,
+       "fight": "118",
+       "weight": 0.05
+      },
+      {
+       "race": 102,
+       "fight": "119",
+       "weight": 0.31
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "池塘右路",
+     "point": "4586#1082#1461#1104",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.1
+      },
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.44
+      },
+      {
+       "race": 70,
+       "fight": "79",
+       "weight": 0.1
+      },
+      {
+       "race": 62,
+       "fight": "99",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "公园东门",
+     "point": "4550#2010#1619#675",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "34",
+       "weight": 0.1
+      },
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.44
+      },
+      {
+       "race": 70,
+       "fight": "79",
+       "weight": 0.1
+      },
+      {
+       "race": 96,
+       "fight": "120",
+       "weight": 0.36
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolBusStop": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.54
+    },
+    {
+     "race": 140,
+     "name": "C杀马特",
+     "weight": 0.2
+    },
+    {
+     "race": 62,
+     "name": "C慢慢龟",
+     "weight": 0.16
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "公交车站",
+     "point": "16#13#1767#966",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.44
+      },
+      {
+       "race": 140,
+       "fight": "160",
+       "weight": 0.2
+      },
+      {
+       "race": 62,
+       "fight": "127",
+       "weight": 0.16
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolCorridor": {
+   "monsters": [
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.44
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.16
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.15
+    },
+    {
+     "race": 153,
+     "name": "C近视眼镜",
+     "weight": 0.15
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "学校走廊",
+     "point": "0#0#2227#1119",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "1",
+       "weight": 0.1
+      },
+      {
+       "race": 92,
+       "fight": "2",
+       "weight": 0.34
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 153,
+       "fight": "182",
+       "weight": 0.15
+      },
+      {
+       "race": 51,
+       "fight": "17",
+       "weight": 0.16
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "Classroom": {
+   "monsters": [
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 0.44
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.16
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.15
+    },
+    {
+     "race": 153,
+     "name": "C近视眼镜",
+     "weight": 0.15
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "教室",
+     "point": "0#0#1339#656",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "164",
+       "weight": 0.1
+      },
+      {
+       "race": 144,
+       "fight": "165",
+       "weight": 0.34
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 153,
+       "fight": "182",
+       "weight": 0.15
+      },
+      {
+       "race": 51,
+       "fight": "17",
+       "weight": 0.16
+      },
+      {
+       "race": 28,
+       "fight": "22",
+       "weight": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "FairyMountain": {
+   "monsters": [
+    {
+     "race": 148,
+     "name": "D小人",
+     "weight": 0.27
+    },
+    {
+     "race": 127,
+     "name": "D阿骨打",
+     "weight": 0.27
+    },
+    {
+     "race": 131,
+     "name": "C山大王",
+     "weight": 0.108
+    },
+    {
+     "race": 171,
+     "name": "C谎话精",
+     "weight": 0.108
+    },
+    {
+     "race": 137,
+     "name": "C自恋",
+     "weight": 0.072
+    },
+    {
+     "race": 108,
+     "name": "C60分万岁鸡",
+     "weight": 0.072
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.06
+    },
+    {
+     "race": 126,
+     "name": "B太二仙人",
+     "weight": 0.04
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "彩虹桥",
+     "point": "1435#315#1048#569",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "139",
+       "weight": 0.1
+      },
+      {
+       "race": 131,
+       "fight": "145",
+       "weight": 0.36
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.1
+      },
+      {
+       "race": 148,
+       "fight": "156",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "高山路",
+     "point": "499#517#1103#626",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "139",
+       "weight": 0.1
+      },
+      {
+       "race": 131,
+       "fight": "145",
+       "weight": 0.36
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.1
+      },
+      {
+       "race": 148,
+       "fight": "156",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左上尽头",
+     "point": "180#198#567#571",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "139",
+       "weight": 0.1
+      },
+      {
+       "race": 131,
+       "fight": "145",
+       "weight": 0.36
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.1
+      },
+      {
+       "race": 148,
+       "fight": "156",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "废屋",
+     "point": "11#854#692#392",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "139",
+       "weight": 0.1
+      },
+      {
+       "race": 137,
+       "fight": "158",
+       "weight": 0.36
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.1
+      },
+      {
+       "race": 148,
+       "fight": "156",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "封妖塔平台",
+     "point": "452#1239#1486#865",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "137",
+       "weight": 0.1
+      },
+      {
+       "race": 137,
+       "fight": "158",
+       "weight": 0.36
+      },
+      {
+       "race": 148,
+       "fight": "155",
+       "weight": 0.1
+      },
+      {
+       "race": 148,
+       "fight": "156",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "封妖塔石路",
+     "point": "50#1841#812#415",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "137",
+       "weight": 0.1
+      },
+      {
+       "race": 171,
+       "fight": "184",
+       "weight": 0.36
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.1
+      },
+      {
+       "race": 127,
+       "fight": "151",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "许愿树",
+     "point": "1385#2176#1081#525",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "137",
+       "weight": 0.1
+      },
+      {
+       "race": 171,
+       "fight": "184",
+       "weight": 0.36
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.1
+      },
+      {
+       "race": 127,
+       "fight": "151",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "中央平台",
+     "point": "676#2196#761#779",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "137",
+       "weight": 0.1
+      },
+      {
+       "race": 171,
+       "fight": "184",
+       "weight": 0.36
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.1
+      },
+      {
+       "race": 127,
+       "fight": "151",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "纪念碑",
+     "point": "300#2737#1311#698",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "139",
+       "weight": 0.1
+      },
+      {
+       "race": 108,
+       "fight": "142",
+       "weight": 0.36
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.1
+      },
+      {
+       "race": 127,
+       "fight": "151",
+       "weight": 0.44
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "山脚牌坊",
+     "point": "14#3383#1685#604",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "139",
+       "weight": 0.1
+      },
+      {
+       "race": 108,
+       "fight": "142",
+       "weight": 0.36
+      },
+      {
+       "race": 127,
+       "fight": "150",
+       "weight": 0.1
+      },
+      {
+       "race": 127,
+       "fight": "151",
+       "weight": 0.44
+      }
+     ]
+    }
+   ]
+  },
+  "DragonPalace": {
+   "monsters": [
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 0.4
+    },
+    {
+     "race": 128,
+     "name": "C虾兵",
+     "weight": 0.25
+    },
+    {
+     "race": 129,
+     "name": "C蟹将",
+     "weight": 0.25
+    },
+    {
+     "race": 30,
+     "name": "B杯具",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "龙宫",
+     "point": "21#249#2109#933",
+     "monsters": [
+      {
+       "race": 128,
+       "fight": "167",
+       "weight": 0.25
+      },
+      {
+       "race": 129,
+       "fight": "169",
+       "weight": 0.25
+      },
+      {
+       "race": 30,
+       "fight": "174",
+       "weight": 0.1
+      },
+      {
+       "race": 75,
+       "fight": "35",
+       "weight": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  "StandbyRoom": {
+   "monsters": [
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 0.44
+    },
+    {
+     "race": 108,
+     "name": "C60分万岁鸡",
+     "weight": 0.36
+    },
+    {
+     "race": 213,
+     "name": "B星期一",
+     "weight": 0.1
+    },
+    {
+     "race": 146,
+     "name": "B走神",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "妖怪课堂",
+     "point": "0#0#1610#1115",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "164",
+       "weight": 0.1
+      },
+      {
+       "race": 144,
+       "fight": "165",
+       "weight": 0.34
+      },
+      {
+       "race": 108,
+       "fight": "142",
+       "weight": 0.36
+      },
+      {
+       "race": 213,
+       "fight": "206",
+       "weight": 0.1
+      },
+      {
+       "race": 146,
+       "fight": "176",
+       "weight": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "DiningRoom": {
+   "monsters": [
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.54
+    },
+    {
+     "race": 170,
+     "name": "C出汗馒头",
+     "weight": 0.36
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "食堂",
+     "point": "89#328#1429#715",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "4",
+       "weight": 0.1
+      },
+      {
+       "race": 72,
+       "fight": "5",
+       "weight": 0.44
+      },
+      {
+       "race": 170,
+       "fight": "188",
+       "weight": 0.36
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "TempleFair": {
+   "monsters": [
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 0.54
+    },
+    {
+     "race": 190,
+     "name": "C粘人怪",
+     "weight": 0.36
+    },
+    {
+     "race": 191,
+     "name": "B水货",
+     "weight": 0.06
+    },
+    {
+     "race": 70,
+     "name": "B冤大头",
+     "weight": 0.04
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "庙会牌坊",
+     "point": "9#1214#2227#779",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "196",
+       "weight": 0.44
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.36
+      },
+      {
+       "race": 191,
+       "fight": "190",
+       "weight": 0.1
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "龙王像",
+     "point": "1616#520#769#865",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "196",
+       "weight": 0.44
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.36
+      },
+      {
+       "race": 191,
+       "fight": "190",
+       "weight": 0.1
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "北桥",
+     "point": "864#114#1067#589",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "196",
+       "weight": 0.44
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.36
+      },
+      {
+       "race": 70,
+       "fight": "199",
+       "weight": 0.1
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "古井",
+     "point": "13#132#1107#820",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "196",
+       "weight": 0.44
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.36
+      },
+      {
+       "race": 70,
+       "fight": "199",
+       "weight": 0.1
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "南桥",
+     "point": "58#678#1392#662",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "195",
+       "weight": 0.1
+      },
+      {
+       "race": 71,
+       "fight": "196",
+       "weight": 0.44
+      },
+      {
+       "race": 190,
+       "fight": "191",
+       "weight": 0.36
+      },
+      {
+       "race": 191,
+       "fight": "190",
+       "weight": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "BuildingSite": {
+   "monsters": [
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 0.54
+    },
+    {
+     "race": 111,
+     "name": "C红灯冲冲牛",
+     "weight": 0.36
+    },
+    {
+     "race": 157,
+     "name": "B大力士",
+     "weight": 0.05
+    },
+    {
+     "race": 194,
+     "name": "B汽车怪",
+     "weight": 0.05
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "左片区",
+     "point": "13#964#1247#1018",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "200",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "201",
+       "weight": 0.44
+      },
+      {
+       "race": 111,
+       "fight": "203",
+       "weight": 0.36
+      },
+      {
+       "race": 157,
+       "fight": "205",
+       "weight": 0.1
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "右片区",
+     "point": "1259#744#1215#1239",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "200",
+       "weight": 0.1
+      },
+      {
+       "race": 79,
+       "fight": "201",
+       "weight": 0.44
+      },
+      {
+       "race": 111,
+       "fight": "203",
+       "weight": 0.36
+      },
+      {
+       "race": 194,
+       "fight": "212",
+       "weight": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "HotSpring": {
+   "monsters": [
+    {
+     "race": 114,
+     "name": "D丑鬼",
+     "weight": 0.54
+    },
+    {
+     "race": 145,
+     "name": "C吃瓜群众",
+     "weight": 0.36
+    },
+    {
+     "race": 223,
+     "name": "B鲲",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "山脚路",
+     "point": "12#1528#1099#427",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.54
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.1
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "小径",
+     "point": "991#882#675#806",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.54
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.1
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "室外温泉",
+     "point": "123#618#1053#468",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.54
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.1
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "旅馆",
+     "point": "107#1034#1327#594",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.54
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.1
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "浴池",
+     "point": "1390#723#1099#1033",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.54
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.1
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.36
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "别墅",
+     "point": "636#285#1447#651",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.54
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.1
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.36
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "A": {
+  "School": {
+   "monsters": [
+    {
+     "race": 80,
+     "name": "C笑天犬",
+     "weight": 0.1429
+    },
+    {
+     "race": 59,
+     "name": "C乌鸦嘴",
+     "weight": 0.1214
+    },
+    {
+     "race": 112,
+     "name": "C药不能停",
+     "weight": 0.1214
+    },
+    {
+     "race": 58,
+     "name": "C鼓鼓励",
+     "weight": 0.1
+    },
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.0875
+    },
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.0821
+    },
+    {
+     "race": 90,
+     "name": "C宅男",
+     "weight": 0.0786
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.0714
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.06
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.0357
+    },
+    {
+     "race": 63,
+     "name": "B飞毛腿",
+     "weight": 0.0286
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.0286
+    },
+    {
+     "race": 85,
+     "name": "C迟到钟",
+     "weight": 0.0214
+    },
+    {
+     "race": 57,
+     "name": "D落四",
+     "weight": 0.0196
+    },
+    {
+     "race": 88,
+     "name": "A铁拳少林",
+     "weight": 0.0007
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "操场外草丛",
+     "point": "0#0#2864#1566",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.2
+      },
+      {
+       "race": 63,
+       "fight": "31",
+       "weight": 0.1
+      },
+      {
+       "race": 58,
+       "fight": "21",
+       "weight": 0.7
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "操场",
+     "point": "508#292#1891#999",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.2
+      },
+      {
+       "race": 63,
+       "fight": "31",
+       "weight": 0.1
+      },
+      {
+       "race": 58,
+       "fight": "21",
+       "weight": 0.7
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "篮球场",
+     "point": "1046#994#1394#702",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.2
+      },
+      {
+       "race": 63,
+       "fight": "31",
+       "weight": 0.1
+      },
+      {
+       "race": 80,
+       "fight": "12",
+       "weight": 0.7
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "游泳池",
+     "point": "36#1248#1906#952",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.2
+      },
+      {
+       "race": 63,
+       "fight": "31",
+       "weight": 0.1
+      },
+      {
+       "race": 80,
+       "fight": "12",
+       "weight": 0.7
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "钟楼草坪",
+     "point": "1637#1268#1558#709",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.1
+      },
+      {
+       "race": 57,
+       "fight": "109",
+       "weight": 0.1
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.2
+      },
+      {
+       "race": 80,
+       "fight": "12",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "体育馆草坪",
+     "point": "2001#508#17885#1053",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.2
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.2
+      },
+      {
+       "race": 59,
+       "fight": "115",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "横向校道",
+     "point": "2445#456#2331#1212",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.15
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.1
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.15
+      },
+      {
+       "race": 85,
+       "fight": "112",
+       "weight": 0.1
+      },
+      {
+       "race": 51,
+       "fight": "18",
+       "weight": 0.5
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "喷泉广场",
+     "point": "3300#1240#942#557",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.15
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.1
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.145
+      },
+      {
+       "race": 85,
+       "fight": "112",
+       "weight": 0.1
+      },
+      {
+       "race": 88,
+       "fight": "33",
+       "weight": 0.005
+      },
+      {
+       "race": 59,
+       "fight": "115",
+       "weight": 0.5
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "校门路",
+     "point": "1312#1582#2392#981",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.075
+      },
+      {
+       "race": 57,
+       "fight": "109",
+       "weight": 0.075
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.145
+      },
+      {
+       "race": 88,
+       "fight": "33",
+       "weight": 0.005
+      },
+      {
+       "race": 85,
+       "fight": "112",
+       "weight": 0.1
+      },
+      {
+       "race": 59,
+       "fight": "115",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "校门草坪",
+     "point": "2971#2048#1316#544",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.1
+      },
+      {
+       "race": 57,
+       "fight": "109",
+       "weight": 0.1
+      },
+      {
+       "race": 74,
+       "fight": "29",
+       "weight": 0.2
+      },
+      {
+       "race": 112,
+       "fight": "187",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "图书馆草坪",
+     "point": "3419#1483#1255#891",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.2
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.1
+      },
+      {
+       "race": 74,
+       "fight": "29",
+       "weight": 0.2
+      },
+      {
+       "race": 112,
+       "fight": "187",
+       "weight": 0.5
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "小卖部",
+     "point": "4556#1385#962#561",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "29",
+       "weight": 0.2
+      },
+      {
+       "race": 112,
+       "fight": "187",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "自行车棚",
+     "point": "4246#1894#1698#697",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.2
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.1
+      },
+      {
+       "race": 74,
+       "fight": "29",
+       "weight": 0.2
+      },
+      {
+       "race": 90,
+       "fight": "117",
+       "weight": 0.5
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "食堂",
+     "point": "5011#1407#1350#853",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "29",
+       "weight": 0.2
+      },
+      {
+       "race": 90,
+       "fight": "117",
+       "weight": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  "BusinessStreet": {
+   "monsters": [
+    {
+     "race": 52,
+     "name": "C花痴牛魔",
+     "weight": 0.1412
+    },
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 0.1176
+    },
+    {
+     "race": 84,
+     "name": "C购物狂",
+     "weight": 0.1059
+    },
+    {
+     "race": 77,
+     "name": "C厨神小当家",
+     "weight": 0.1059
+    },
+    {
+     "race": 93,
+     "name": "C酒鬼",
+     "weight": 0.1059
+    },
+    {
+     "race": 86,
+     "name": "D电视迷",
+     "weight": 0.0824
+    },
+    {
+     "race": 64,
+     "name": "C脾气大大",
+     "weight": 0.0706
+    },
+    {
+     "race": 81,
+     "name": "B猫老大",
+     "weight": 0.0706
+    },
+    {
+     "race": 154,
+     "name": "C方象",
+     "weight": 0.0706
+    },
+    {
+     "race": 78,
+     "name": "B财神小爷",
+     "weight": 0.07
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.0588
+    },
+    {
+     "race": 88,
+     "name": "A铁拳少林",
+     "weight": 0.0006
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "左上边角",
+     "point": "775#0#708#348",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 78,
+       "fight": "9",
+       "weight": 0.2
+      },
+      {
+       "race": 52,
+       "fight": "68",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左片商铺",
+     "point": "0#874#1703#727",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 78,
+       "fight": "9",
+       "weight": 0.2
+      },
+      {
+       "race": 52,
+       "fight": "68",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "左马路上",
+     "point": "5#1291#1174#881",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "76",
+       "weight": 0.2
+      },
+      {
+       "race": 64,
+       "fight": "71",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "广场左空地",
+     "point": "738#1092#1288#897",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "59",
+       "weight": 0.2
+      },
+      {
+       "race": 78,
+       "fight": "9",
+       "weight": 0.2
+      },
+      {
+       "race": 84,
+       "fight": "65",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "喷泉广场",
+     "point": "1497#1249#1054#623",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "59",
+       "weight": 0.2
+      },
+      {
+       "race": 78,
+       "fight": "9",
+       "weight": 0.195
+      },
+      {
+       "race": 88,
+       "fight": "82",
+       "weight": 0.005
+      },
+      {
+       "race": 77,
+       "fight": "52",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "舞台左片区",
+     "point": "1172#120#1400#669",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "59",
+       "weight": 0.2
+      },
+      {
+       "race": 78,
+       "fight": "9",
+       "weight": 0.2
+      },
+      {
+       "race": 93,
+       "fight": "124",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "舞台",
+     "point": "1360#487#1350#710",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 78,
+       "fight": "9",
+       "weight": 0.195
+      },
+      {
+       "race": 88,
+       "fight": "82",
+       "weight": 0.005
+      },
+      {
+       "race": 93,
+       "fight": "124",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "舞台右片区",
+     "point": "2289#412#540#657",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "59",
+       "weight": 0.2
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.2
+      },
+      {
+       "race": 93,
+       "fight": "124",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "右上边角",
+     "point": "2162#11#412#296",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.2
+      },
+      {
+       "race": 84,
+       "fight": "65",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "广场右空地",
+     "point": "2028#983#1980#886",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.2
+      },
+      {
+       "race": 154,
+       "fight": "181",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "广场下空地",
+     "point": "1491#1637#1597#694",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.2
+      },
+      {
+       "race": 84,
+       "fight": "65",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "右马路上",
+     "point": "3153#1408#866#685",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "76",
+       "weight": 0.2
+      },
+      {
+       "race": 77,
+       "fight": "52",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "右下区域",
+     "point": "2856#1903#1153#589",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "59",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "76",
+       "weight": 0.2
+      },
+      {
+       "race": 77,
+       "fight": "52",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "左马路下",
+     "point": "679#1991#1488#506",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "76",
+       "weight": 0.2
+      },
+      {
+       "race": 154,
+       "fight": "181",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "右马路下",
+     "point": "2172#1996#1156#503",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "62",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "76",
+       "weight": 0.2
+      },
+      {
+       "race": 64,
+       "fight": "71",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "左人行道",
+     "point": "509#1848#942#505",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "59",
+       "weight": 0.2
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.2
+      },
+      {
+       "race": 52,
+       "fight": "68",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "右人行道",
+     "point": "2891#1875#710#365",
+     "monsters": [
+      {
+       "race": 86,
+       "fight": "59",
+       "weight": 0.2
+      },
+      {
+       "race": 81,
+       "fight": "122",
+       "weight": 0.2
+      },
+      {
+       "race": 52,
+       "fight": "68",
+       "weight": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  "Park": {
+   "monsters": [
+    {
+     "race": 76,
+     "name": "C雨童",
+     "weight": 0.1571
+    },
+    {
+     "race": 53,
+     "name": "C少林",
+     "weight": 0.1143
+    },
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 0.1
+    },
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 0.1
+    },
+    {
+     "race": 61,
+     "name": "C老战神",
+     "weight": 0.0857
+    },
+    {
+     "race": 62,
+     "name": "C慢慢龟",
+     "weight": 0.0857
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.0714
+    },
+    {
+     "race": 96,
+     "name": "C聂小倩",
+     "weight": 0.0714
+    },
+    {
+     "race": 70,
+     "name": "B冤大头",
+     "weight": 0.0571
+    },
+    {
+     "race": 65,
+     "name": "B月老",
+     "weight": 0.0568
+    },
+    {
+     "race": 66,
+     "name": "C胆小鬼",
+     "weight": 0.0429
+    },
+    {
+     "race": 102,
+     "name": "C土地小爷",
+     "weight": 0.0425
+    },
+    {
+     "race": 30,
+     "name": "B杯具",
+     "weight": 0.0143
+    },
+    {
+     "race": 88,
+     "name": "A铁拳少林",
+     "weight": 0.0007
+    }
+   ],
+   "domains": [
+    {
+     "id": "2",
+     "name": "公园西门",
+     "point": "0#1075#2080#1626",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      },
+      {
+       "race": 65,
+       "fight": "78",
+       "weight": 0.2
+      },
+      {
+       "race": 76,
+       "fight": "50",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "荷花池周",
+     "point": "390#0#2451#1245",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "39",
+       "weight": 0.2
+      },
+      {
+       "race": 65,
+       "fight": "78",
+       "weight": 0.2
+      },
+      {
+       "race": 76,
+       "fight": "50",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "荷花池桥",
+     "point": "1837#707#1046#525",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "39",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "54",
+       "weight": 0.2
+      },
+      {
+       "race": 53,
+       "fight": "42",
+       "weight": 0.2
+      },
+      {
+       "race": 76,
+       "fight": "50",
+       "weight": 0.4
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "池塘下路",
+     "point": "1946#1181#1517#1046",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      },
+      {
+       "race": 65,
+       "fight": "78",
+       "weight": 0.2
+      },
+      {
+       "race": 61,
+       "fight": "106",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "白马寺路",
+     "point": "1446#1824#1518#564",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "39",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "54",
+       "weight": 0.2
+      },
+      {
+       "race": 53,
+       "fight": "42",
+       "weight": 0.2
+      },
+      {
+       "race": 96,
+       "fight": "121",
+       "weight": 0.4
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "公园广场",
+     "point": "3478#1682#1169#759",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "39",
+       "weight": 0.2
+      },
+      {
+       "race": 65,
+       "fight": "78",
+       "weight": 0.195
+      },
+      {
+       "race": 88,
+       "fight": "56",
+       "weight": 0.005
+      },
+      {
+       "race": 66,
+       "fight": "48",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "湖面",
+     "point": "3266#885#1977#866",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      },
+      {
+       "race": 30,
+       "fight": "174",
+       "weight": 0.2
+      },
+      {
+       "race": 76,
+       "fight": "50",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "木板桥",
+     "point": "3008#838#1293#794",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "39",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "54",
+       "weight": 0.2
+      },
+      {
+       "race": 53,
+       "fight": "42",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "棋桌区",
+     "point": "2797#608#1178#400",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "54",
+       "weight": 0.2
+      },
+      {
+       "race": 53,
+       "fight": "42",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "娱乐设施路",
+     "point": "2749#285#1814#490",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "39",
+       "weight": 0.2
+      },
+      {
+       "race": 70,
+       "fight": "80",
+       "weight": 0.2
+      },
+      {
+       "race": 61,
+       "fight": "106",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "池塘上路",
+     "point": "4582#522#1139#720",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      },
+      {
+       "race": 70,
+       "fight": "80",
+       "weight": 0.2
+      },
+      {
+       "race": 62,
+       "fight": "100",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "右上小径",
+     "point": "5069#312#1488#891",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "39",
+       "weight": 0.2
+      },
+      {
+       "race": 74,
+       "fight": "54",
+       "weight": 0.2
+      },
+      {
+       "race": 88,
+       "fight": "56",
+       "weight": 0.005
+      },
+      {
+       "race": 102,
+       "fight": "119",
+       "weight": 0.595
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "池塘右路",
+     "point": "4586#1082#1461#1104",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      },
+      {
+       "race": 70,
+       "fight": "80",
+       "weight": 0.2
+      },
+      {
+       "race": 62,
+       "fight": "100",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "公园东门",
+     "point": "4550#2010#1619#675",
+     "monsters": [
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      },
+      {
+       "race": 70,
+       "fight": "80",
+       "weight": 0.2
+      },
+      {
+       "race": 96,
+       "fight": "121",
+       "weight": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolBusStop": {
+   "monsters": [
+    {
+     "race": 140,
+     "name": "C杀马特",
+     "weight": 0.325
+    },
+    {
+     "race": 62,
+     "name": "C慢慢龟",
+     "weight": 0.275
+    },
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.2
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.2
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "公交车站",
+     "point": "16#13#1767#966",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.2
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.2
+      },
+      {
+       "race": 140,
+       "fight": "161",
+       "weight": 0.325
+      },
+      {
+       "race": 62,
+       "fight": "128",
+       "weight": 0.275
+      }
+     ]
+    }
+   ]
+  },
+  "SchoolCorridor": {
+   "monsters": [
+    {
+     "race": 153,
+     "name": "C近视眼镜",
+     "weight": 0.275
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.225
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.2
+    },
+    {
+     "race": 92,
+     "name": "D八卦小妖鸡",
+     "weight": 0.15
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.15
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "学校走廊",
+     "point": "0#0#2227#1119",
+     "monsters": [
+      {
+       "race": 92,
+       "fight": "3",
+       "weight": 0.15
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.2
+      },
+      {
+       "race": 153,
+       "fight": "183",
+       "weight": 0.275
+      },
+      {
+       "race": 51,
+       "fight": "18",
+       "weight": 0.225
+      }
+     ]
+    }
+   ]
+  },
+  "Classroom": {
+   "monsters": [
+    {
+     "race": 153,
+     "name": "C近视眼镜",
+     "weight": 0.275
+    },
+    {
+     "race": 51,
+     "name": "C唐小妖",
+     "weight": 0.225
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.2
+    },
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 0.15
+    },
+    {
+     "race": 82,
+     "name": "E智商捉急",
+     "weight": 0.15
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "教室",
+     "point": "0#0#1339#656",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "166",
+       "weight": 0.15
+      },
+      {
+       "race": 82,
+       "fight": "103",
+       "weight": 0.15
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.2
+      },
+      {
+       "race": 153,
+       "fight": "183",
+       "weight": 0.275
+      },
+      {
+       "race": 51,
+       "fight": "18",
+       "weight": 0.225
+      }
+     ]
+    }
+   ]
+  },
+  "FairyMountain": {
+   "monsters": [
+    {
+     "race": 131,
+     "name": "C山大王",
+     "weight": 0.18
+    },
+    {
+     "race": 171,
+     "name": "C谎话精",
+     "weight": 0.18
+    },
+    {
+     "race": 74,
+     "name": "B路人甲",
+     "weight": 0.12
+    },
+    {
+     "race": 137,
+     "name": "C自恋",
+     "weight": 0.12
+    },
+    {
+     "race": 108,
+     "name": "C60分万岁鸡",
+     "weight": 0.12
+    },
+    {
+     "race": 148,
+     "name": "D小人",
+     "weight": 0.1
+    },
+    {
+     "race": 127,
+     "name": "D阿骨打",
+     "weight": 0.1
+    },
+    {
+     "race": 126,
+     "name": "B太二仙人",
+     "weight": 0.08
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "彩虹桥",
+     "point": "1435#315#1048#569",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "140",
+       "weight": 0.2
+      },
+      {
+       "race": 131,
+       "fight": "146",
+       "weight": 0.6
+      },
+      {
+       "race": 148,
+       "fight": "157",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "高山路",
+     "point": "499#517#1103#626",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "140",
+       "weight": 0.2
+      },
+      {
+       "race": 131,
+       "fight": "146",
+       "weight": 0.6
+      },
+      {
+       "race": 148,
+       "fight": "157",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "左上尽头",
+     "point": "180#198#567#571",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "140",
+       "weight": 0.2
+      },
+      {
+       "race": 131,
+       "fight": "146",
+       "weight": 0.6
+      },
+      {
+       "race": 148,
+       "fight": "157",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "废屋",
+     "point": "11#854#692#392",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "140",
+       "weight": 0.2
+      },
+      {
+       "race": 137,
+       "fight": "159",
+       "weight": 0.6
+      },
+      {
+       "race": 148,
+       "fight": "157",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "封妖塔平台",
+     "point": "452#1239#1486#865",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "138",
+       "weight": 0.2
+      },
+      {
+       "race": 137,
+       "fight": "159",
+       "weight": 0.6
+      },
+      {
+       "race": 148,
+       "fight": "157",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "封妖塔石路",
+     "point": "50#1841#812#415",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "138",
+       "weight": 0.2
+      },
+      {
+       "race": 171,
+       "fight": "185",
+       "weight": 0.6
+      },
+      {
+       "race": 127,
+       "fight": "152",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "许愿树",
+     "point": "1385#2176#1081#525",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "138",
+       "weight": 0.2
+      },
+      {
+       "race": 171,
+       "fight": "185",
+       "weight": 0.6
+      },
+      {
+       "race": 127,
+       "fight": "152",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "中央平台",
+     "point": "676#2196#761#779",
+     "monsters": [
+      {
+       "race": 126,
+       "fight": "138",
+       "weight": 0.2
+      },
+      {
+       "race": 171,
+       "fight": "185",
+       "weight": 0.6
+      },
+      {
+       "race": 127,
+       "fight": "152",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "纪念碑",
+     "point": "300#2737#1311#698",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "140",
+       "weight": 0.2
+      },
+      {
+       "race": 108,
+       "fight": "143",
+       "weight": 0.6
+      },
+      {
+       "race": 127,
+       "fight": "152",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "山脚牌坊",
+     "point": "14#3383#1685#604",
+     "monsters": [
+      {
+       "race": 74,
+       "fight": "140",
+       "weight": 0.2
+      },
+      {
+       "race": 108,
+       "fight": "143",
+       "weight": 0.6
+      },
+      {
+       "race": 127,
+       "fight": "152",
+       "weight": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  "DragonPalace": {
+   "monsters": [
+    {
+     "race": 128,
+     "name": "C虾兵",
+     "weight": 0.3
+    },
+    {
+     "race": 129,
+     "name": "C蟹将",
+     "weight": 0.3
+    },
+    {
+     "race": 30,
+     "name": "B杯具",
+     "weight": 0.2
+    },
+    {
+     "race": 75,
+     "name": "D鸟不归",
+     "weight": 0.2
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "龙宫",
+     "point": "21#249#2109#933",
+     "monsters": [
+      {
+       "race": 128,
+       "fight": "168",
+       "weight": 0.3
+      },
+      {
+       "race": 129,
+       "fight": "170",
+       "weight": 0.3
+      },
+      {
+       "race": 30,
+       "fight": "174",
+       "weight": 0.2
+      },
+      {
+       "race": 75,
+       "fight": "36",
+       "weight": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  "StandbyRoom": {
+   "monsters": [
+    {
+     "race": 108,
+     "name": "C60分万岁鸡",
+     "weight": 0.4
+    },
+    {
+     "race": 144,
+     "name": "D错字笔",
+     "weight": 0.2
+    },
+    {
+     "race": 146,
+     "name": "B走神",
+     "weight": 0.2
+    },
+    {
+     "race": 213,
+     "name": "B星期一",
+     "weight": 0.2
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "妖怪课堂",
+     "point": "0#0#1610#1115",
+     "monsters": [
+      {
+       "race": 144,
+       "fight": "166",
+       "weight": 0.2
+      },
+      {
+       "race": 108,
+       "fight": "143",
+       "weight": 0.4
+      },
+      {
+       "race": 146,
+       "fight": "176",
+       "weight": 0.2
+      },
+      {
+       "race": 213,
+       "fight": "206",
+       "weight": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  "DiningRoom": {
+   "monsters": [
+    {
+     "race": 170,
+     "name": "C出汗馒头",
+     "weight": 0.6
+    },
+    {
+     "race": 72,
+     "name": "D懒鬼",
+     "weight": 0.2
+    },
+    {
+     "race": 28,
+     "name": "B零食鼠",
+     "weight": 0.2
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "食堂",
+     "point": "89#328#1429#715",
+     "monsters": [
+      {
+       "race": 72,
+       "fight": "6",
+       "weight": 0.2
+      },
+      {
+       "race": 170,
+       "fight": "189",
+       "weight": 0.6
+      },
+      {
+       "race": 28,
+       "fight": "23",
+       "weight": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  "TempleFair": {
+   "monsters": [
+    {
+     "race": 190,
+     "name": "C粘人怪",
+     "weight": 0.6
+    },
+    {
+     "race": 71,
+     "name": "D吊死鬼",
+     "weight": 0.2
+    },
+    {
+     "race": 191,
+     "name": "B水货",
+     "weight": 0.12
+    },
+    {
+     "race": 70,
+     "name": "B冤大头",
+     "weight": 0.08
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "庙会牌坊",
+     "point": "9#1214#2227#779",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "197",
+       "weight": 0.2
+      },
+      {
+       "race": 190,
+       "fight": "192",
+       "weight": 0.6
+      },
+      {
+       "race": 191,
+       "fight": "190",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "龙王像",
+     "point": "1616#520#769#865",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "197",
+       "weight": 0.2
+      },
+      {
+       "race": 190,
+       "fight": "192",
+       "weight": 0.6
+      },
+      {
+       "race": 191,
+       "fight": "190",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "北桥",
+     "point": "864#114#1067#589",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "197",
+       "weight": 0.2
+      },
+      {
+       "race": 190,
+       "fight": "192",
+       "weight": 0.6
+      },
+      {
+       "race": 70,
+       "fight": "199",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "古井",
+     "point": "13#132#1107#820",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "197",
+       "weight": 0.2
+      },
+      {
+       "race": 190,
+       "fight": "192",
+       "weight": 0.6
+      },
+      {
+       "race": 70,
+       "fight": "199",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "南桥",
+     "point": "58#678#1392#662",
+     "monsters": [
+      {
+       "race": 71,
+       "fight": "197",
+       "weight": 0.2
+      },
+      {
+       "race": 190,
+       "fight": "192",
+       "weight": 0.6
+      },
+      {
+       "race": 191,
+       "fight": "190",
+       "weight": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  "BuildingSite": {
+   "monsters": [
+    {
+     "race": 111,
+     "name": "C红灯冲冲牛",
+     "weight": 0.6
+    },
+    {
+     "race": 79,
+     "name": "D搬砖强",
+     "weight": 0.2
+    },
+    {
+     "race": 157,
+     "name": "B大力士",
+     "weight": 0.1
+    },
+    {
+     "race": 194,
+     "name": "B汽车怪",
+     "weight": 0.1
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "左片区",
+     "point": "13#964#1247#1018",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "202",
+       "weight": 0.2
+      },
+      {
+       "race": 111,
+       "fight": "204",
+       "weight": 0.6
+      },
+      {
+       "race": 157,
+       "fight": "205",
+       "weight": 0.2
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "右片区",
+     "point": "1259#744#1215#1239",
+     "monsters": [
+      {
+       "race": 79,
+       "fight": "202",
+       "weight": 0.2
+      },
+      {
+       "race": 111,
+       "fight": "204",
+       "weight": 0.6
+      },
+      {
+       "race": 194,
+       "fight": "212",
+       "weight": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  "HotSpring": {
+   "monsters": [
+    {
+     "race": 145,
+     "name": "C吃瓜群众",
+     "weight": 0.6
+    },
+    {
+     "race": 114,
+     "name": "D丑鬼",
+     "weight": 0.2
+    },
+    {
+     "race": 223,
+     "name": "B鲲",
+     "weight": 0.2
+    }
+   ],
+   "domains": [
+    {
+     "id": "1",
+     "name": "山脚路",
+     "point": "12#1528#1099#427",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.2
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.2
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "小径",
+     "point": "991#882#675#806",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.2
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.2
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "室外温泉",
+     "point": "123#618#1053#468",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.2
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.2
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "旅馆",
+     "point": "107#1034#1327#594",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.2
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.2
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "浴池",
+     "point": "1390#723#1099#1033",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.2
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.2
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.6
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "别墅",
+     "point": "636#285#1447#651",
+     "monsters": [
+      {
+       "race": 114,
+       "fight": "208",
+       "weight": 0.2
+      },
+      {
+       "race": 223,
+       "fight": "210",
+       "weight": 0.2
+      },
+      {
+       "race": 145,
+       "fight": "209",
+       "weight": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
